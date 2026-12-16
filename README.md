@@ -35,3 +35,12 @@ Keep the OrbitTrade name, logo, and creator attribution intact in forks. See [LI
 
 ---
 © 2026 Shayan Roy · OrbitTrade
+
+## Enable GitHub Pages
+This standalone dashboard is served from the repository root:
+1. Open repository Settings → Pages.
+2. Under Build and deployment, choose Deploy from a branch.
+3. Select branch `main` and folder `/(root)`, then Save.
+4. Wait for the deployment and visit https://shayanroyxyz.github.io/OrbitTrade/.
+
+The dashboard is independent of the private OrbitTrade-Core repository. All values are illustrative, not live quotes.
