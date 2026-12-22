@@ -81,9 +81,9 @@ def run():
     if not isinstance(old_cache,list): old_cache=[]
     try:
         fresh=fetch_form4_trades(config.STOCK_UNIVERSE,config.SEC_LOOKBACK_DAYS)
-        by_key={(x.get("accession"),x.get("transaction_date"),x.get("transaction_code"),x.get("symbol")):x for x in old_cache}
+        by_key={(x.get("accession"),x.get("transaction_date"),x.get("transaction_code"),x.get("symbol"),x.get("insider"),x.get("shares"),x.get("price")):x for x in old_cache}
         for item in fresh:
-            key=(item.get("accession"),item.get("transaction_date"),item.get("transaction_code"),item.get("symbol"))
+            key=(item.get("accession"),item.get("transaction_date"),item.get("transaction_code"),item.get("symbol"),item.get("insider"),item.get("shares"),item.get("price"))
             by_key[key]=item
         insiders=list(by_key.values())
         atomic_write_json(config.INSIDER_CACHE_FILE,insiders)
@@ -94,7 +94,12 @@ def run():
     signals=[]
     for symbol,frame in prepared.items():
         try:
-            signals.append(_score_symbol(symbol,frame,insiders,modules))
+            signal=_score_symbol(symbol,frame,insiders,modules)
+            if len(frame)>=2:
+                previous=float(frame["Close"].iloc[-2]);latest=float(frame["Close"].iloc[-1])
+                signal["day_change_pct"]=round((latest/previous-1)*100,3) if previous>0 else 0.0
+                signal["last_close"]=latest
+            signals.append(signal)
         except Exception:
             log.exception("Signal scoring failed for %s; skipping",symbol)
     # Crypto is watch-only, even if its signal is BUY.
