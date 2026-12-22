@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-22T19:57:28.337737+05:30 IST | 2026-12-22T14:27:28.337737+00:00 UTC
+Generated: 2026-12-22T19:59:57.043309+05:30 IST | 2026-12-22T14:29:57.043309+00:00 UTC
 
 - Portfolio value: USD 100,000.00
 - P&L: 0.00%
@@ -11,12 +11,12 @@ Generated: 2026-12-22T19:57:28.337737+05:30 IST | 2026-12-22T14:27:28.337737+00:
 |---|---:|---|---|---|
 | AAPL | -19.33 | AVOID | supertrend | Weighted score -19.3 from 15 active strategies; strongest contributor: supertrend. |
 | MSFT | -7.33 | AVOID | supertrend | Weighted score -7.3 from 15 active strategies; strongest contributor: supertrend. |
-| NVDA | -16.67 | AVOID | ema_stack | Weighted score -16.7 from 15 active strategies; strongest contributor: ema_stack. |
-| AMZN | 39.33 | AVOID | bollinger_squeeze | Weighted score 39.3 from 15 active strategies; strongest contributor: bollinger_squeeze. |
+| NVDA | -21.0 | AVOID | ema_stack | Weighted score -21.0 from 15 active strategies; strongest contributor: ema_stack. |
+| AMZN | 35.0 | AVOID | bollinger_squeeze | Weighted score 35.0 from 15 active strategies; strongest contributor: bollinger_squeeze. |
 | GOOGL | -0.67 | AVOID | parabolic_sar | Weighted score -0.7 from 15 active strategies; strongest contributor: parabolic_sar. |
-| META | 33.33 | AVOID | donchian_breakout | Weighted score 33.3 from 15 active strategies; strongest contributor: donchian_breakout. |
+| META | 30.0 | AVOID | donchian_breakout | Weighted score 30.0 from 15 active strategies; strongest contributor: donchian_breakout. |
 | TSLA | -2.0 | AVOID | supertrend | Weighted score -2.0 from 15 active strategies; strongest contributor: supertrend. |
-| AMD | 6.0 | AVOID | supertrend | Weighted score 6.0 from 15 active strategies; strongest contributor: supertrend. |
+| AMD | 3.33 | AVOID | insider_form4 | Weighted score 3.3 from 15 active strategies; strongest contributor: insider_form4. |
 | NFLX | 11.67 | AVOID | parabolic_sar | Weighted score 11.7 from 15 active strategies; strongest contributor: parabolic_sar. |
 | RELIANCE | -16.67 | AVOID | ema_stack | Weighted score -16.7 from 15 active strategies; strongest contributor: ema_stack. |
 | TCS | -9.33 | AVOID | supertrend | Weighted score -9.3 from 15 active strategies; strongest contributor: supertrend. |
@@ -24,22 +24,36 @@ Generated: 2026-12-22T19:57:28.337737+05:30 IST | 2026-12-22T14:27:28.337737+00:
 | HDFCBANK | 21.33 | AVOID | ema_stack | Weighted score 21.3 from 15 active strategies; strongest contributor: ema_stack. |
 | SBIN | -15.67 | AVOID | supertrend | Weighted score -15.7 from 15 active strategies; strongest contributor: supertrend. |
 | BTC-USD | -15.67 | AVOID | ema_stack | Weighted score -15.7 from 15 active strategies; strongest contributor: ema_stack. Crypto is watch-only; virtual equity entries are disabled. |
-| ETH-USD | 2.33 | AVOID | ema_stack | Weighted score 2.3 from 15 active strategies; strongest contributor: ema_stack. Crypto is watch-only; virtual equity entries are disabled. |
+| ETH-USD | -2.33 | AVOID | ema_stack | Weighted score -2.3 from 15 active strategies; strongest contributor: ema_stack. Crypto is watch-only; virtual equity entries are disabled. |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target |
 |---|---:|---:|---:|---:|---:|
 
+## Top daily gainers
+- GOOGL: +2.71%
+- NFLX: +2.50%
+- AMZN: +1.98%
+- MSFT: +1.46%
+- META: +1.41%
+
+## Top daily losers
+- AMD: -1.54%
+- ETH-USD: -0.98%
+- TSLA: -0.46%
+- HDFCBANK: -0.43%
+- RELIANCE: -0.04%
+
 ## Top OrbitScores
-- AMZN: 39.33 (AVOID)
-- META: 33.33 (AVOID)
+- AMZN: 35.0 (AVOID)
+- META: 30.0 (AVOID)
 - HDFCBANK: 21.33 (AVOID)
 - NFLX: 11.67 (AVOID)
-- AMD: 6.0 (AVOID)
+- AMD: 3.33 (AVOID)
 
 ## Lowest OrbitScores
+- NVDA: -21.0 (AVOID)
 - AAPL: -19.33 (AVOID)
-- NVDA: -16.67 (AVOID)
 - RELIANCE: -16.67 (AVOID)
 - SBIN: -15.67 (AVOID)
 - BTC-USD: -15.67 (AVOID)
@@ -76,3 +90,4 @@ Generated: 2026-12-22T19:57:28.337737+05:30 IST | 2026-12-22T14:27:28.337737+00:
 | AMD | Su Lisa T | SELL | 32080.0 | 411.08 | 2026-12-17 |
 | AMD | Norrod Forrest Eugene | SELL | 200.0 | 419.68 | 2026-12-17 |
 | AMD | GRASBY PAUL DARREN | SELL | 7500.0 | 422.79 | 2026-12-15 |
+| NVDA | Teter Timothy S. | SELL | 4629.0 | 127.2796 | 2026-12-16 |
