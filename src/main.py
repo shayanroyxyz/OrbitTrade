@@ -124,7 +124,6 @@ def run():
         generate_reports(state,signals,insiders,prices,backtest,meta)
     except Exception:
         log.exception("Report generation failed; writing minimal dashboard payload")
-        from src.utils.storage import atomic_write_json
         atomic_write_json(config.DASHBOARD_DATA_FILE,{"project":"OrbitTrade","mode":"VIRTUAL_ONLY","updated_utc":datetime.now(timezone.utc).isoformat(),"portfolio":snapshot(state,prices),"signals":signals,"insiders":insiders[:100],"data_health":meta,"reports":{}})
     log.info("Run complete: fetched=%d failed=%d signals=%d positions=%d",len(prepared),len(failed),len(signals),len(state.get("positions",{})))
     return meta

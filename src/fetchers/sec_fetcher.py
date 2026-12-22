@@ -136,9 +136,12 @@ def _filing_xml_url(cik: str, accession: str, primary_document: str) -> str:
     accession_compact = accession.replace("-", "")
     cik_int = str(int(cik))
     if primary_document:
+        # SEC's xslF345X05/ownership.xml is rendered HTML despite its .xml
+        # suffix. The raw ownership XML is stored at the accession root.
+        raw_document = primary_document.rsplit("/", 1)[-1]
         return (
             f"{config.SEC_BASE_URL}/Archives/edgar/data/"
-            f"{cik_int}/{accession_compact}/{primary_document}"
+            f"{cik_int}/{accession_compact}/{raw_document}"
         )
     return (
         f"{config.SEC_BASE_URL}/Archives/edgar/data/"
