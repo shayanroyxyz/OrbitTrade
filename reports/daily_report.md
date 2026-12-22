@@ -1,12 +1,13 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-22T20:27:26.822654+05:30 IST | 2026-12-22T14:57:26.822654+00:00 UTC
+Generated: 2026-12-22T20:33:26.968056+05:30 IST | 2026-12-22T15:03:26.968056+00:00 UTC
 
-- Portfolio value: USD 100,000.00
+- Portfolio value: USD 99,969.73
 - Cash: USD 80,000.00
-- Unrealized P&L: USD 0.00
+- Unrealized P&L: USD -30.27
 - Realized P&L: USD 0.00
-- Total return: 0.00%
+- Total return: -0.03%
 - Open positions: 2
+- Total P&L: USD -30.27
 
 ## Latest signals
 | Symbol | Score | Signal | Bullish | Bearish | Neutral |
@@ -29,24 +30,30 @@ Generated: 2026-12-22T20:27:26.822654+05:30 IST | 2026-12-22T14:57:26.822654+00:
 | ETH-USD | 48.06 | AVOID | 5 | 4 | 6 |
 
 ## Open positions
-| Symbol | Qty | Entry | Last | Stop | Target | Value |
-|---|---:|---:|---:|---:|---:|---:|
-| AMZN | 36.93444 | 270.75 | 270.75 | 255.19 | 324.90 | 10000.00 |
-| META | 13.73400 | 728.12 | 728.12 | 679.71 | 873.74 | 10000.00 |
+| Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| AMZN | 36.93444 | 270.75 | 270.41 | 255.19 | 324.90 | 9987.44 | -12.56 |
+| META | 13.73400 | 728.12 | 726.83 | 679.71 | 873.74 | 9982.28 | -17.72 |
 
 ## Top daily gainers
-- BTC-USD: +0.86%
-- META: +0.78%
+- BTC-USD: +0.98%
 - TCS: +0.77%
-- NFLX: +0.60%
-- AMZN: +0.42%
+- NFLX: +0.61%
+- META: +0.60%
+- AAPL: +0.41%
 
 ## Top daily losers
-- AMD: -7.52%
-- NVDA: -3.85%
-- ETH-USD: -0.96%
-- TSLA: -0.90%
-- GOOGL: -0.64%
+- AMD: -7.81%
+- NVDA: -3.92%
+- ETH-USD: -0.98%
+- TSLA: -0.69%
+- GOOGL: -0.67%
+
+## Insider warning flags
+- WARNING: AAPL cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.
+- WARNING: NVDA cluster selling (6 sells, 0 buys); position unchanged by warning-only rule.
+- WARNING: META cluster selling (4 sells, 0 buys); position unchanged by warning-only rule.
+- WARNING: AMD cluster selling (12 sells, 0 buys); position unchanged by warning-only rule.
 
 ## Recent Form 4 activity
 | Symbol | Insider | Side | Shares | Price | Filing |

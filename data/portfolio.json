@@ -4,9 +4,9 @@
   "positions": {
     "AMZN": {
       "entry_price": 270.75,
-      "last_price": 270.75,
+      "last_price": 270.4100036621094,
       "qty": 36.93444136657433,
-      "position_value": 10000.0,
+      "position_value": 9987.44,
       "allocation_pct": 10.0,
       "risk_budget": 1000.0,
       "stop_price": 255.1917541678097,
@@ -22,9 +22,9 @@
     },
     "META": {
       "entry_price": 728.1199951171875,
-      "last_price": 728.1199951171875,
+      "last_price": 726.8300170898438,
       "qty": 13.733999982228955,
-      "position_value": 10000.0,
+      "position_value": 9982.28,
       "allocation_pct": 10.0,
       "risk_budget": 1000.0,
       "stop_price": 679.7050795391052,
@@ -56,6 +56,10 @@
     {
       "time": "2026-12-22T14:56:55.356021+00:00",
       "equity": 100000.0
+    },
+    {
+      "time": "2026-12-22T15:02:55.575153+00:00",
+      "equity": 99969.73
     }
   ],
   "created_at": "2026-12-22T14:24:49.801420+00:00",
