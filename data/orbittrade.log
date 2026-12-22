@@ -1,0 +1,157 @@
+2026-12-22 19:54:49 | INFO | orbittrade.main | OrbitTrade run started; virtual-only; symbols=16
+2026-12-22 19:54:50 | WARNING | src.fetchers.price_fetcher | AAPL fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:50 | INFO | src.fetchers.price_fetcher | Fetched AAPL: 500 bars from yahoo
+2026-12-22 19:54:50 | WARNING | src.fetchers.price_fetcher | MSFT fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:51 | INFO | src.fetchers.price_fetcher | Fetched MSFT: 500 bars from yahoo
+2026-12-22 19:54:51 | WARNING | src.fetchers.price_fetcher | NVDA fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:51 | INFO | src.fetchers.price_fetcher | Fetched NVDA: 500 bars from yahoo
+2026-12-22 19:54:51 | WARNING | src.fetchers.price_fetcher | AMZN fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:52 | INFO | src.fetchers.price_fetcher | Fetched AMZN: 500 bars from yahoo
+2026-12-22 19:54:52 | WARNING | src.fetchers.price_fetcher | GOOGL fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:52 | INFO | src.fetchers.price_fetcher | Fetched GOOGL: 500 bars from yahoo
+2026-12-22 19:54:52 | WARNING | src.fetchers.price_fetcher | META fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:52 | INFO | src.fetchers.price_fetcher | Fetched META: 500 bars from yahoo
+2026-12-22 19:54:52 | WARNING | src.fetchers.price_fetcher | TSLA fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:53 | INFO | src.fetchers.price_fetcher | Fetched TSLA: 500 bars from yahoo
+2026-12-22 19:54:53 | WARNING | src.fetchers.price_fetcher | AMD fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:53 | INFO | src.fetchers.price_fetcher | Fetched AMD: 500 bars from yahoo
+2026-12-22 19:54:53 | WARNING | src.fetchers.price_fetcher | NFLX fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:54 | INFO | src.fetchers.price_fetcher | Fetched NFLX: 500 bars from yahoo
+2026-12-22 19:54:54 | WARNING | src.fetchers.price_fetcher | RELIANCE fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:54 | INFO | src.fetchers.price_fetcher | Fetched RELIANCE: 495 bars from yahoo
+2026-12-22 19:54:54 | WARNING | src.fetchers.price_fetcher | TCS fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:55 | INFO | src.fetchers.price_fetcher | Fetched TCS: 495 bars from yahoo
+2026-12-22 19:54:55 | WARNING | src.fetchers.price_fetcher | INFY fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:55 | INFO | src.fetchers.price_fetcher | Fetched INFY: 495 bars from yahoo
+2026-12-22 19:54:55 | WARNING | src.fetchers.price_fetcher | HDFCBANK fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:55 | INFO | src.fetchers.price_fetcher | Fetched HDFCBANK: 495 bars from yahoo
+2026-12-22 19:54:56 | WARNING | src.fetchers.price_fetcher | SBIN fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:56 | INFO | src.fetchers.price_fetcher | Fetched SBIN: 495 bars from yahoo
+2026-12-22 19:54:56 | WARNING | src.fetchers.price_fetcher | BTC-USD fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:56 | INFO | src.fetchers.price_fetcher | Fetched BTC-USD: 731 bars from yahoo
+2026-12-22 19:54:56 | WARNING | src.fetchers.price_fetcher | ETH-USD fetch failed: stooq response lacks required OHLC columns
+2026-12-22 19:54:57 | INFO | src.fetchers.price_fetcher | Fetched ETH-USD: 731 bars from yahoo
+2026-12-22 19:54:58 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001140361-26-048649 for AAPL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:54:58 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001140361-26-048647 for AAPL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:54:58 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001140361-26-047716 for AAPL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:54:58 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001140361-26-046868 for AAPL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:54:58 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001140361-26-046128 for AAPL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:54:59 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001140361-26-045775 for AAPL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:54:59 | INFO | src.fetchers.sec_fetcher | SEC Form 4: AAPL returned 0 open-market records
+2026-12-22 19:54:59 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000292 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:54:59 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000291 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:54:59 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000286 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:00 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000285 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:00 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000284 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:00 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000283 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:00 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000282 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:00 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000281 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:01 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000280 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:01 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000279 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:01 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000278 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:01 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000277 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:01 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000276 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:02 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000264 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:02 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000263 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:02 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000262 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:02 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000261 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:02 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000260 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:03 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000259 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:03 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000258 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:03 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000257 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:03 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000256 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:03 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000255 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:04 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000254 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:04 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000253 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:04 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000240 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:04 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000789019-26-000239 for MSFT: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:04 | INFO | src.fetchers.sec_fetcher | SEC Form 4: MSFT returned 0 open-market records
+2026-12-22 19:55:05 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001696841-26-000022 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:05 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001243821-26-000011 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:05 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001588670-26-000018 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:05 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0002152188-26-000012 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:05 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001283854-26-000014 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:06 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001696841-26-000020 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:06 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001243821-26-000009 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:06 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001696841-26-000018 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:06 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001283854-26-000012 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:07 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0002152188-26-000009 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:07 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001588670-26-000016 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:07 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001818224-26-000008 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:07 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001197647-26-000015 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:07 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001696841-26-000016 for NVDA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:07 | INFO | src.fetchers.sec_fetcher | SEC Form 4: NVDA returned 0 open-market records
+2026-12-22 19:55:08 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001018724-26-000060 for AMZN: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:08 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001374545-26-000012 for AMZN: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:08 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0002024813-26-000012 for AMZN: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:08 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001936006-26-000032 for AMZN: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:08 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001557979-26-000010 for AMZN: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:09 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001639902-26-000010 for AMZN: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:09 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001018724-26-000058 for AMZN: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:09 | INFO | src.fetchers.sec_fetcher | SEC Form 4: AMZN returned 0 open-market records
+2026-12-22 19:55:09 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-501737 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:09 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-501733 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:10 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-500203 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:10 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-500189 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:10 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-500186 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:10 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-500169 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:10 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-500129 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:11 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-500080 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:11 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-499990 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:11 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-499949 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:11 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-499948 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:11 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-499947 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:12 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-499945 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:12 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-485643 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:12 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-485640 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:12 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-482552 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:13 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-482550 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:13 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-482548 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:13 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-482547 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:13 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-482545 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:13 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-482544 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:13 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001193125-26-472910 for GOOGL: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:13 | INFO | src.fetchers.sec_fetcher | SEC Form 4: GOOGL returned 0 open-market records
+2026-12-22 19:55:14 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000950103-26-019375 for META: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:14 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000950103-26-019066 for META: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:14 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000950103-26-018755 for META: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:14 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000950103-26-018246 for META: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:14 | INFO | src.fetchers.sec_fetcher | SEC Form 4: META returned 0 open-market records
+2026-12-22 19:55:15 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001104659-26-139278 for TSLA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:15 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001104659-26-137966 for TSLA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:15 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001104659-26-137459 for TSLA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:15 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001104659-26-135696 for TSLA: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:15 | INFO | src.fetchers.sec_fetcher | SEC Form 4: TSLA returned 0 open-market records
+2026-12-22 19:55:16 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000002488-26-000231 for AMD: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:16 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000002488-26-000229 for AMD: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:16 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000002488-26-000227 for AMD: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:17 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0000002488-26-000225 for AMD: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:17 | INFO | src.fetchers.sec_fetcher | SEC Form 4: AMD returned 0 open-market records
+2026-12-22 19:55:17 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001065280-26-000340 for NFLX: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:17 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001065280-26-000338 for NFLX: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:17 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001065280-26-000336 for NFLX: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:17 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001065280-26-000334 for NFLX: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:18 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001065280-26-000332 for NFLX: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:18 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001065280-26-000330 for NFLX: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:18 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001065280-26-000328 for NFLX: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:18 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001065280-26-000326 for NFLX: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:18 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001065280-26-000324 for NFLX: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:19 | WARNING | src.fetchers.sec_fetcher | Could not parse Form 4 0001104659-26-133806 for NFLX: Invalid Form 4 XML: mismatched tag: line 29, column 16
+2026-12-22 19:55:19 | INFO | src.fetchers.sec_fetcher | SEC Form 4: NFLX returned 0 open-market records
+2026-12-22 19:55:19 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for RELIANCE
+2026-12-22 19:55:19 | INFO | src.fetchers.sec_fetcher | SEC Form 4: RELIANCE returned 0 open-market records
+2026-12-22 19:55:19 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for TCS
+2026-12-22 19:55:19 | INFO | src.fetchers.sec_fetcher | SEC Form 4: TCS returned 0 open-market records
+2026-12-22 19:55:19 | INFO | src.fetchers.sec_fetcher | SEC Form 4: INFY returned 0 open-market records
+2026-12-22 19:55:19 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for HDFCBANK
+2026-12-22 19:55:19 | INFO | src.fetchers.sec_fetcher | SEC Form 4: HDFCBANK returned 0 open-market records
+2026-12-22 19:55:19 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for SBIN
+2026-12-22 19:55:19 | INFO | src.fetchers.sec_fetcher | SEC Form 4: SBIN returned 0 open-market records
+2026-12-22 19:55:19 | ERROR | orbittrade.main | SEC Form 4 fetch failed; using cached records: cannot access local variable 'atomic_write_json' where it is not associated with a value
+Traceback (most recent call last):
+  File "/home/runner/work/OrbitTrade/OrbitTrade/src/main.py", line 89, in run
+    atomic_write_json(config.INSIDER_CACHE_FILE,insiders)
+    ^^^^^^^^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'atomic_write_json' where it is not associated with a value
+2026-12-22 19:55:19 | INFO | src.engine.report | Reports and dashboard JSON generated
+2026-12-22 19:55:19 | INFO | orbittrade.main | Run complete: fetched=16 failed=0 signals=16 positions=0
