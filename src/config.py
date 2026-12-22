@@ -145,6 +145,11 @@ STRATEGIES = {
     "parabolic_sar": {"enabled": True, "weight": 1.0},
     "insider_form4": {"enabled": True, "weight": 1.0},
     "momentum_breakout": {"enabled": True, "weight": 1.0},
+    "supertrend": {"enabled": True, "weight": 1.0},
+    "ichimoku": {"enabled": True, "weight": 1.0},
+    "stochastic_rsi": {"enabled": True, "weight": 1.0},
+    "donchian_breakout": {"enabled": True, "weight": 1.0},
+    "obv_volume": {"enabled": True, "weight": 1.0},
 }
 
 # Technical indicator parameters
