@@ -1,8 +1,8 @@
 {
   "project": "OrbitTrade",
   "mode": "VIRTUAL_ONLY",
-  "updated_utc": "2026-12-22T14:25:19.866668+00:00",
-  "updated_ist": "2026-12-22T19:55:19.866668+05:30",
+  "updated_utc": "2026-12-22T14:27:28.337737+00:00",
+  "updated_ist": "2026-12-22T19:57:28.337737+05:30",
   "portfolio": {
     "portfolio_value": 100000.0,
     "cash": 100000.0,
@@ -15,9 +15,9 @@
   "signals": [
     {
       "symbol": "AAPL",
-      "orbit_score": -17.0,
+      "orbit_score": -19.33,
       "signal": "AVOID",
-      "reason": "Weighted score -17.0 from 15 active strategies; strongest contributor: supertrend.",
+      "reason": "Weighted score -19.3 from 15 active strategies; strongest contributor: supertrend.",
       "leading_strategy": "supertrend",
       "strategy_breakdown": {
         "rsi_macd_combo": {
@@ -118,13 +118,53 @@
           }
         },
         "insider_form4": {
-          "score": 0.0,
+          "score": -35.0,
           "signal": "AVOID",
-          "reason": "Recent Form 4 activity: 0 open-market insider buys and 0 sells in the cluster window.",
+          "reason": "Recent Form 4 activity: 0 open-market insider buys and 3 sells in the cluster window.",
           "details": {
             "buy_count": 0,
-            "sell_count": 0,
-            "transactions": [],
+            "sell_count": 3,
+            "transactions": [
+              {
+                "symbol": "AAPL",
+                "issuer": "Apple Inc.",
+                "insider": "Borders Ben",
+                "filing_date": "2026-12-17",
+                "transaction_date": "2026-12-16",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 114.0,
+                "price": 326.64,
+                "accession": "0001140361-26-048649",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/form4.xml"
+              },
+              {
+                "symbol": "AAPL",
+                "issuer": "Apple Inc.",
+                "insider": "Newstead Jennifer",
+                "filing_date": "2026-12-17",
+                "transaction_date": "2026-12-15",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 2398.0,
+                "price": 332.42,
+                "accession": "0001140361-26-048647",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/form4.xml"
+              },
+              {
+                "symbol": "AAPL",
+                "issuer": "Apple Inc.",
+                "insider": "Newstead Jennifer",
+                "filing_date": "2026-12-10",
+                "transaction_date": "2026-12-08",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 2398.0,
+                "price": 350.37,
+                "accession": "0001140361-26-047716",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126047716/form4.xml"
+              }
+            ],
             "window_days": 14
           }
         },
@@ -196,7 +236,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.577284+00:00"
+      "date": "2026-12-22T14:27:27.954448+00:00"
     },
     {
       "symbol": "MSFT",
@@ -381,7 +421,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.589454+00:00"
+      "date": "2026-12-22T14:27:27.971278+00:00"
     },
     {
       "symbol": "NVDA",
@@ -490,11 +530,38 @@
         "insider_form4": {
           "score": 0.0,
           "signal": "AVOID",
-          "reason": "Recent Form 4 activity: 0 open-market insider buys and 0 sells in the cluster window.",
+          "reason": "Recent Form 4 activity: 0 open-market insider buys and 2 sells in the cluster window.",
           "details": {
             "buy_count": 0,
-            "sell_count": 0,
-            "transactions": [],
+            "sell_count": 2,
+            "transactions": [
+              {
+                "symbol": "NVDA",
+                "issuer": "NVIDIA CORP",
+                "insider": "Teter Timothy S.",
+                "filing_date": "2026-12-16",
+                "transaction_date": "2026-12-14",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 9134.0,
+                "price": 129.1612,
+                "accession": "0001696841-26-000022",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml"
+              },
+              {
+                "symbol": "NVDA",
+                "issuer": "NVIDIA CORP",
+                "insider": "Kress Colette",
+                "filing_date": "2026-12-11",
+                "transaction_date": "2026-12-10",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 899.0,
+                "price": 132.2792,
+                "accession": "0001588670-26-000018",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/wk-form4_1797026684.xml"
+              }
+            ],
             "window_days": 14
           }
         },
@@ -566,7 +633,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.601117+00:00"
+      "date": "2026-12-22T14:27:27.987938+00:00"
     },
     {
       "symbol": "AMZN",
@@ -751,7 +818,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.612836+00:00"
+      "date": "2026-12-22T14:27:28.004594+00:00"
     },
     {
       "symbol": "GOOGL",
@@ -936,7 +1003,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.624875+00:00"
+      "date": "2026-12-22T14:27:28.021200+00:00"
     },
     {
       "symbol": "META",
@@ -1045,11 +1112,25 @@
         "insider_form4": {
           "score": 0.0,
           "signal": "AVOID",
-          "reason": "Recent Form 4 activity: 0 open-market insider buys and 0 sells in the cluster window.",
+          "reason": "Recent Form 4 activity: 0 open-market insider buys and 1 sells in the cluster window.",
           "details": {
             "buy_count": 0,
-            "sell_count": 0,
-            "transactions": [],
+            "sell_count": 1,
+            "transactions": [
+              {
+                "symbol": "META",
+                "issuer": "Meta Platforms, Inc.",
+                "insider": "Olivan Javier",
+                "filing_date": "2026-12-16",
+                "transaction_date": "2026-12-14",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 408.0,
+                "price": 686.82,
+                "accession": "0000950103-26-019375",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/ownership.xml"
+              }
+            ],
             "window_days": 14
           }
         },
@@ -1121,7 +1202,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.637191+00:00"
+      "date": "2026-12-22T14:27:28.037944+00:00"
     },
     {
       "symbol": "TSLA",
@@ -1230,11 +1311,25 @@
         "insider_form4": {
           "score": 0.0,
           "signal": "AVOID",
-          "reason": "Recent Form 4 activity: 0 open-market insider buys and 0 sells in the cluster window.",
+          "reason": "Recent Form 4 activity: 0 open-market insider buys and 1 sells in the cluster window.",
           "details": {
             "buy_count": 0,
-            "sell_count": 0,
-            "transactions": [],
+            "sell_count": 1,
+            "transactions": [
+              {
+                "symbol": "TSLA",
+                "issuer": "Tesla, Inc.",
+                "insider": "Zhu Xiaotong",
+                "filing_date": "2026-12-16",
+                "transaction_date": "2026-12-14",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 13000.0,
+                "price": 366.149,
+                "accession": "0001104659-26-137966",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/tm2632077-1_4seq1.xml"
+              }
+            ],
             "window_days": 14
           }
         },
@@ -1306,13 +1401,13 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.649236+00:00"
+      "date": "2026-12-22T14:27:28.054701+00:00"
     },
     {
       "symbol": "AMD",
-      "orbit_score": 8.33,
+      "orbit_score": 6.0,
       "signal": "AVOID",
-      "reason": "Weighted score 8.3 from 15 active strategies; strongest contributor: supertrend.",
+      "reason": "Weighted score 6.0 from 15 active strategies; strongest contributor: supertrend.",
       "leading_strategy": "supertrend",
       "strategy_breakdown": {
         "rsi_macd_combo": {
@@ -1413,13 +1508,53 @@
           }
         },
         "insider_form4": {
-          "score": 0.0,
+          "score": -35.0,
           "signal": "AVOID",
-          "reason": "Recent Form 4 activity: 0 open-market insider buys and 0 sells in the cluster window.",
+          "reason": "Recent Form 4 activity: 0 open-market insider buys and 3 sells in the cluster window.",
           "details": {
             "buy_count": 0,
-            "sell_count": 0,
-            "transactions": [],
+            "sell_count": 3,
+            "transactions": [
+              {
+                "symbol": "AMD",
+                "issuer": "ADVANCED MICRO DEVICES INC",
+                "insider": "Su Lisa T",
+                "filing_date": "2026-12-17",
+                "transaction_date": "2026-12-15",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 32080.0,
+                "price": 411.08,
+                "accession": "0000002488-26-000231",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/wk-form4_1797542491.xml"
+              },
+              {
+                "symbol": "AMD",
+                "issuer": "ADVANCED MICRO DEVICES INC",
+                "insider": "Norrod Forrest Eugene",
+                "filing_date": "2026-12-17",
+                "transaction_date": "2026-12-15",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 200.0,
+                "price": 419.68,
+                "accession": "0000002488-26-000229",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000229/wk-form4_1797542349.xml"
+              },
+              {
+                "symbol": "AMD",
+                "issuer": "ADVANCED MICRO DEVICES INC",
+                "insider": "GRASBY PAUL DARREN",
+                "filing_date": "2026-12-15",
+                "transaction_date": "2026-12-11",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 7500.0,
+                "price": 422.79,
+                "accession": "0000002488-26-000225",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000225/wk-form4_1797369095.xml"
+              }
+            ],
             "window_days": 14
           }
         },
@@ -1491,7 +1626,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.661780+00:00"
+      "date": "2026-12-22T14:27:28.071950+00:00"
     },
     {
       "symbol": "NFLX",
@@ -1676,7 +1811,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.673912+00:00"
+      "date": "2026-12-22T14:27:28.089020+00:00"
     },
     {
       "symbol": "RELIANCE",
@@ -1861,7 +1996,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.685830+00:00"
+      "date": "2026-12-22T14:27:28.105912+00:00"
     },
     {
       "symbol": "TCS",
@@ -2046,7 +2181,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.697682+00:00"
+      "date": "2026-12-22T14:27:28.126106+00:00"
     },
     {
       "symbol": "INFY",
@@ -2231,7 +2366,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.709817+00:00"
+      "date": "2026-12-22T14:27:28.143034+00:00"
     },
     {
       "symbol": "HDFCBANK",
@@ -2416,7 +2551,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.722132+00:00"
+      "date": "2026-12-22T14:27:28.164299+00:00"
     },
     {
       "symbol": "SBIN",
@@ -2601,7 +2736,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.734119+00:00"
+      "date": "2026-12-22T14:27:28.184989+00:00"
     },
     {
       "symbol": "BTC-USD",
@@ -2615,9 +2750,9 @@
           "signal": "HOLD",
           "reason": "RSI is 35.0; MACD is above its signal line.",
           "details": {
-            "rsi": 34.9696155784701,
-            "macd": -3668.652614310471,
-            "signal_line": -4357.44358858506,
+            "rsi": 34.96243227174884,
+            "macd": -3668.81215847002,
+            "signal_line": -4357.47549741697,
             "cross_up": false,
             "cross_down": false
           }
@@ -2627,10 +2762,10 @@
           "signal": "AVOID",
           "reason": "Bearish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 45901.28892486433,
-            "ema21": 48586.456654226095,
-            "ema50": 56465.1982874636,
-            "ema200": 68725.04612123106,
+            "ema9": 45900.88892486434,
+            "ema21": 48586.27483604427,
+            "ema50": 56465.11985609105,
+            "ema200": 68725.02622073355,
             "golden_cross": false,
             "death_cross": false
           }
@@ -2640,9 +2775,9 @@
           "signal": "AVOID",
           "reason": "Close is below the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 45283.48828125,
-            "vwap_approx": 47518.11957431826,
-            "volume": 22428864512.0,
+            "close": 45281.48828125,
+            "vwap_approx": 47518.05862051092,
+            "volume": 22443390976.0,
             "average_volume": 39158295214.35,
             "volume_spike": false,
             "daily_vwap_approximation": true
@@ -2655,8 +2790,8 @@
           "details": {
             "proxy_high": 60655.29296875,
             "proxy_low": 40863.9296875,
-            "close": 45283.48828125,
-            "rsi": 34.9696155784701,
+            "close": 45281.48828125,
+            "rsi": 34.96243227174884,
             "daily_approximation": true,
             "retest_confirmed": false
           }
@@ -2666,12 +2801,12 @@
           "signal": "AVOID",
           "reason": "Upside breakout after a volatility squeeze.",
           "details": {
-            "bandwidth": 0.18450012811695818,
+            "bandwidth": 0.18450536563914569,
             "squeeze_threshold": 0.3470203755851011,
             "prior_squeeze": true,
-            "upper": 50777.52426936684,
-            "lower": 42200.31284000816,
-            "close": 45283.48828125
+            "upper": 50777.53678746976,
+            "lower": 42200.10032190524,
+            "close": 45281.48828125
           }
         },
         "rsi_divergence": {
@@ -2700,9 +2835,9 @@
           "signal": "AVOID",
           "reason": "SAR direction is down without a fresh confirmed flip; RSI 35.0.",
           "details": {
-            "close": 45283.48828125,
+            "close": 45281.48828125,
             "sar": 48705.38623601774,
-            "rsi": 34.9696155784701,
+            "rsi": 34.96243227174884,
             "bullish_flip": false,
             "bearish_flip": false
           }
@@ -2723,12 +2858,12 @@
           "signal": "AVOID",
           "reason": "Price is 51.8% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 45283.48828125,
+            "close": 45281.48828125,
             "high_52w": 87363.7578125,
-            "proximity": 0.5183326520642275,
+            "proximity": 0.5183097592760728,
             "atr": 2677.565139514726,
             "volume_spike": false,
-            "suggested_atr_stop": 39928.35800222055
+            "suggested_atr_stop": 39926.35800222055
           }
         },
         "supertrend": {
@@ -2757,8 +2892,8 @@
           "signal": "AVOID",
           "reason": "Stochastic RSI %K is 76.6 and %D is 85.7; no extreme confirmed cross.",
           "details": {
-            "k": 76.60027665630697,
-            "d": 85.6650403136867,
+            "k": 76.5775359135285,
+            "d": 85.65746006609386,
             "bullish_cross": false,
             "bearish_cross": false
           }
@@ -2770,7 +2905,7 @@
           "details": {
             "upper": 60655.29296875,
             "lower": 40863.9296875,
-            "close": 45283.48828125,
+            "close": 45281.48828125,
             "lookback": 20
           }
         },
@@ -2779,21 +2914,21 @@
           "signal": "AVOID",
           "reason": "OBV and price trends are both falling; volume participation confirms direction.",
           "details": {
-            "obv_fast": -1765197054580.6,
-            "obv_slow": -1750623211133.5,
+            "obv_fast": -1765195601934.2,
+            "obv_slow": -1750622484810.3,
             "price_trend_up": false,
             "obv_trend_up": false
           }
         }
       },
-      "date": "2026-12-22T14:25:19.749410+00:00",
+      "date": "2026-12-22T14:27:28.205796+00:00",
       "watch_only": true
     },
     {
       "symbol": "ETH-USD",
-      "orbit_score": -2.33,
+      "orbit_score": 2.33,
       "signal": "AVOID",
-      "reason": "Weighted score -2.3 from 15 active strategies; strongest contributor: ema_stack. Crypto is watch-only; virtual equity entries are disabled.",
+      "reason": "Weighted score 2.3 from 15 active strategies; strongest contributor: ema_stack. Crypto is watch-only; virtual equity entries are disabled.",
       "leading_strategy": "ema_stack",
       "strategy_breakdown": {
         "rsi_macd_combo": {
@@ -2801,9 +2936,9 @@
           "signal": "AVOID",
           "reason": "RSI is 43.3; MACD is above its signal line.",
           "details": {
-            "rsi": 43.332567270391706,
-            "macd": -57.991392360363534,
-            "signal_line": -85.24306448110602,
+            "rsi": 43.34939616357764,
+            "macd": -57.97304634006446,
+            "signal_line": -85.2393952770462,
             "cross_up": false,
             "cross_down": false
           }
@@ -2813,10 +2948,10 @@
           "signal": "AVOID",
           "reason": "Bearish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 1480.8867084483716,
-            "ema21": 1510.5352315737048,
-            "ema50": 1696.6623361623815,
-            "ema200": 2062.0158517031045,
+            "ema9": 1480.9327045421214,
+            "ema21": 1510.5561388890458,
+            "ema50": 1696.6713550042932,
+            "ema200": 2062.018140065978,
             "golden_cross": false,
             "death_cross": false
           }
@@ -2826,9 +2961,9 @@
           "signal": "AVOID",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 1471.780029296875,
-            "vwap_approx": 1454.5921388595968,
-            "volume": 8596414464.0,
+            "close": 1472.010009765625,
+            "vwap_approx": 1454.6083155272972,
+            "volume": 8764001280.0,
             "average_volume": 13504215568.75,
             "volume_spike": false,
             "daily_vwap_approximation": true
@@ -2841,8 +2976,8 @@
           "details": {
             "proxy_high": 1695.7779541015625,
             "proxy_low": 1245.5218505859375,
-            "close": 1471.780029296875,
-            "rsi": 43.332567270391706,
+            "close": 1472.010009765625,
+            "rsi": 43.34939616357764,
             "daily_approximation": true,
             "retest_confirmed": false
           }
@@ -2852,12 +2987,12 @@
           "signal": "AVOID",
           "reason": "Upside breakout after a volatility squeeze.",
           "details": {
-            "bandwidth": 0.18553722111739393,
+            "bandwidth": 0.18554319309866307,
             "squeeze_threshold": 0.23868788413733955,
             "prior_squeeze": true,
-            "upper": 1591.0595116519507,
-            "lower": 1320.919284734768,
-            "close": 1471.780029296875
+            "upper": 1591.0764250288582,
+            "lower": 1320.9253694047354,
+            "close": 1472.010009765625
           }
         },
         "rsi_divergence": {
@@ -2886,9 +3021,9 @@
           "signal": "AVOID",
           "reason": "SAR direction is up without a fresh confirmed flip; RSI 43.3.",
           "details": {
-            "close": 1471.780029296875,
+            "close": 1472.010009765625,
             "sar": 1290.1158009321873,
-            "rsi": 43.332567270391706,
+            "rsi": 43.34939616357764,
             "bullish_flip": false,
             "bearish_flip": false
           }
@@ -2909,12 +3044,12 @@
           "signal": "AVOID",
           "reason": "Price is 52.5% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 1471.780029296875,
+            "close": 1472.010009765625,
             "high_52w": 2805.4990234375,
-            "proximity": 0.5246054327595323,
+            "proximity": 0.5246874076477175,
             "atr": 94.65175956697513,
             "volume_spike": false,
-            "suggested_atr_stop": 1282.4765101629248
+            "suggested_atr_stop": 1282.7064906316748
           }
         },
         "supertrend": {
@@ -2928,9 +3063,9 @@
           }
         },
         "ichimoku": {
-          "score": -70.0,
+          "score": 0.0,
           "signal": "AVOID",
-          "reason": "Price is below the Ichimoku cloud; Tenkan is below Kijun.",
+          "reason": "Price is inside the Ichimoku cloud; Tenkan is below Kijun.",
           "details": {
             "tenkan": 1445.70947265625,
             "kijun": 1498.003173828125,
@@ -2941,10 +3076,10 @@
         "stochastic_rsi": {
           "score": 0.0,
           "signal": "AVOID",
-          "reason": "Stochastic RSI %K is 76.3 and %D is 87.1; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 76.4 and %D is 87.1; no extreme confirmed cross.",
           "details": {
-            "k": 76.33903864840325,
-            "d": 87.10194380090672,
+            "k": 76.36590469176673,
+            "d": 87.11089914869456,
             "bullish_cross": false,
             "bearish_cross": false
           }
@@ -2956,7 +3091,7 @@
           "details": {
             "upper": 1695.7779541015625,
             "lower": 1245.5218505859375,
-            "close": 1471.780029296875,
+            "close": 1472.010009765625,
             "lookback": 20
           }
         },
@@ -2965,14 +3100,14 @@
           "signal": "HOLD",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": -576767718609.4,
-            "obv_slow": -578487421955.4,
+            "obv_fast": -576784477291.0,
+            "obv_slow": -578495801296.2,
             "price_trend_up": true,
             "obv_trend_up": true
           }
         }
       },
-      "date": "2026-12-22T14:25:19.764916+00:00",
+      "date": "2026-12-22T14:27:28.227024+00:00",
       "watch_only": true
     }
   ],
@@ -3160,7 +3295,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.612836+00:00"
+      "date": "2026-12-22T14:27:28.004594+00:00"
     },
     {
       "symbol": "META",
@@ -3269,11 +3404,25 @@
         "insider_form4": {
           "score": 0.0,
           "signal": "AVOID",
-          "reason": "Recent Form 4 activity: 0 open-market insider buys and 0 sells in the cluster window.",
+          "reason": "Recent Form 4 activity: 0 open-market insider buys and 1 sells in the cluster window.",
           "details": {
             "buy_count": 0,
-            "sell_count": 0,
-            "transactions": [],
+            "sell_count": 1,
+            "transactions": [
+              {
+                "symbol": "META",
+                "issuer": "Meta Platforms, Inc.",
+                "insider": "Olivan Javier",
+                "filing_date": "2026-12-16",
+                "transaction_date": "2026-12-14",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 408.0,
+                "price": 686.82,
+                "accession": "0000950103-26-019375",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/ownership.xml"
+              }
+            ],
             "window_days": 14
           }
         },
@@ -3345,7 +3494,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.637191+00:00"
+      "date": "2026-12-22T14:27:28.037944+00:00"
     },
     {
       "symbol": "HDFCBANK",
@@ -3530,7 +3679,7 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.722132+00:00"
+      "date": "2026-12-22T14:27:28.164299+00:00"
     },
     {
       "symbol": "NFLX",
@@ -3715,13 +3864,13 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.673912+00:00"
+      "date": "2026-12-22T14:27:28.089020+00:00"
     },
     {
       "symbol": "AMD",
-      "orbit_score": 8.33,
+      "orbit_score": 6.0,
       "signal": "AVOID",
-      "reason": "Weighted score 8.3 from 15 active strategies; strongest contributor: supertrend.",
+      "reason": "Weighted score 6.0 from 15 active strategies; strongest contributor: supertrend.",
       "leading_strategy": "supertrend",
       "strategy_breakdown": {
         "rsi_macd_combo": {
@@ -3822,13 +3971,53 @@
           }
         },
         "insider_form4": {
-          "score": 0.0,
+          "score": -35.0,
           "signal": "AVOID",
-          "reason": "Recent Form 4 activity: 0 open-market insider buys and 0 sells in the cluster window.",
+          "reason": "Recent Form 4 activity: 0 open-market insider buys and 3 sells in the cluster window.",
           "details": {
             "buy_count": 0,
-            "sell_count": 0,
-            "transactions": [],
+            "sell_count": 3,
+            "transactions": [
+              {
+                "symbol": "AMD",
+                "issuer": "ADVANCED MICRO DEVICES INC",
+                "insider": "Su Lisa T",
+                "filing_date": "2026-12-17",
+                "transaction_date": "2026-12-15",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 32080.0,
+                "price": 411.08,
+                "accession": "0000002488-26-000231",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/wk-form4_1797542491.xml"
+              },
+              {
+                "symbol": "AMD",
+                "issuer": "ADVANCED MICRO DEVICES INC",
+                "insider": "Norrod Forrest Eugene",
+                "filing_date": "2026-12-17",
+                "transaction_date": "2026-12-15",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 200.0,
+                "price": 419.68,
+                "accession": "0000002488-26-000229",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000229/wk-form4_1797542349.xml"
+              },
+              {
+                "symbol": "AMD",
+                "issuer": "ADVANCED MICRO DEVICES INC",
+                "insider": "GRASBY PAUL DARREN",
+                "filing_date": "2026-12-15",
+                "transaction_date": "2026-12-11",
+                "transaction_code": "S",
+                "side": "SELL",
+                "shares": 7500.0,
+                "price": 422.79,
+                "accession": "0000002488-26-000225",
+                "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000225/wk-form4_1797369095.xml"
+              }
+            ],
             "window_days": 14
           }
         },
@@ -3900,10 +4089,388 @@
           }
         }
       },
-      "date": "2026-12-22T14:25:19.661780+00:00"
+      "date": "2026-12-22T14:27:28.071950+00:00"
     }
   ],
-  "insiders": [],
+  "insiders": [
+    {
+      "symbol": "AAPL",
+      "issuer": "Apple Inc.",
+      "insider": "Borders Ben",
+      "filing_date": "2026-12-17",
+      "transaction_date": "2026-12-16",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 114.0,
+      "price": 326.64,
+      "accession": "0001140361-26-048649",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/form4.xml"
+    },
+    {
+      "symbol": "AAPL",
+      "issuer": "Apple Inc.",
+      "insider": "Newstead Jennifer",
+      "filing_date": "2026-12-17",
+      "transaction_date": "2026-12-15",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 2398.0,
+      "price": 332.42,
+      "accession": "0001140361-26-048647",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/form4.xml"
+    },
+    {
+      "symbol": "AAPL",
+      "issuer": "Apple Inc.",
+      "insider": "Newstead Jennifer",
+      "filing_date": "2026-12-10",
+      "transaction_date": "2026-12-08",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 2398.0,
+      "price": 350.37,
+      "accession": "0001140361-26-047716",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126047716/form4.xml"
+    },
+    {
+      "symbol": "AAPL",
+      "issuer": "Apple Inc.",
+      "insider": "Newstead Jennifer",
+      "filing_date": "2026-12-03",
+      "transaction_date": "2026-12-01",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 2398.0,
+      "price": 350.93,
+      "accession": "0001140361-26-046868",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046868/form4.xml"
+    },
+    {
+      "symbol": "AAPL",
+      "issuer": "Apple Inc.",
+      "insider": "Khan Sabih",
+      "filing_date": "2026-11-30",
+      "transaction_date": "2026-11-25",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 55000.0,
+      "price": 349.38,
+      "accession": "0001140361-26-046128",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/form4.xml"
+    },
+    {
+      "symbol": "AAPL",
+      "issuer": "Apple Inc.",
+      "insider": "Khan Sabih",
+      "filing_date": "2026-11-30",
+      "transaction_date": "2026-11-27",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 55000.0,
+      "price": 356.26,
+      "accession": "0001140361-26-046128",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/form4.xml"
+    },
+    {
+      "symbol": "AAPL",
+      "issuer": "Apple Inc.",
+      "insider": "Newstead Jennifer",
+      "filing_date": "2026-11-25",
+      "transaction_date": "2026-11-24",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 2398.0,
+      "price": 347.56,
+      "accession": "0001140361-26-045775",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126045775/form4.xml"
+    },
+    {
+      "symbol": "NVDA",
+      "issuer": "NVIDIA CORP",
+      "insider": "Teter Timothy S.",
+      "filing_date": "2026-12-16",
+      "transaction_date": "2026-12-14",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 9134.0,
+      "price": 129.1612,
+      "accession": "0001696841-26-000022",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml"
+    },
+    {
+      "symbol": "NVDA",
+      "issuer": "NVIDIA CORP",
+      "insider": "Kress Colette",
+      "filing_date": "2026-12-11",
+      "transaction_date": "2026-12-10",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 899.0,
+      "price": 132.2792,
+      "accession": "0001588670-26-000018",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/wk-form4_1797026684.xml"
+    },
+    {
+      "symbol": "NVDA",
+      "issuer": "NVIDIA CORP",
+      "insider": "Dabiri John",
+      "filing_date": "2026-12-09",
+      "transaction_date": "2026-12-07",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 439.0,
+      "price": 129.72,
+      "accession": "0001818224-26-000008",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/wk-form4_1796852890.xml"
+    },
+    {
+      "symbol": "NVDA",
+      "issuer": "NVIDIA CORP",
+      "insider": "Teter Timothy S.",
+      "filing_date": "2026-11-23",
+      "transaction_date": "2026-11-19",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 1410.0,
+      "price": 157.4947,
+      "accession": "0001696841-26-000016",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/wk-form4_1795470863.xml"
+    },
+    {
+      "symbol": "AMZN",
+      "issuer": "AMAZON COM INC",
+      "insider": "Herrington Douglas J",
+      "filing_date": "2026-12-03",
+      "transaction_date": "2026-12-01",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 1000.0,
+      "price": 254.52,
+      "accession": "0001018724-26-000060",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/wk-form4_1796333012.xml"
+    },
+    {
+      "symbol": "AMZN",
+      "issuer": "AMAZON COM INC",
+      "insider": "Jassy Andrew R",
+      "filing_date": "2026-11-24",
+      "transaction_date": "2026-11-23",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 196.0,
+      "price": 260.0294,
+      "accession": "0001374545-26-000012",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000137454526000012/wk-form4_1795563957.xml"
+    },
+    {
+      "symbol": "AMZN",
+      "issuer": "AMAZON COM INC",
+      "insider": "Garman Matthew S",
+      "filing_date": "2026-11-24",
+      "transaction_date": "2026-11-23",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 264.0,
+      "price": 260.68,
+      "accession": "0002024813-26-000012",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000202481326000012/wk-form4_1795563607.xml"
+    },
+    {
+      "symbol": "AMZN",
+      "issuer": "AMAZON COM INC",
+      "insider": "Herrington Douglas J",
+      "filing_date": "2026-11-24",
+      "transaction_date": "2026-11-23",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 120.0,
+      "price": 260.47,
+      "accession": "0001936006-26-000032",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000193600626000032/wk-form4_1795563271.xml"
+    },
+    {
+      "symbol": "AMZN",
+      "issuer": "AMAZON COM INC",
+      "insider": "Zapolsky David",
+      "filing_date": "2026-11-24",
+      "transaction_date": "2026-11-23",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 147.0,
+      "price": 260.2563,
+      "accession": "0001557979-26-000010",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000155797926000010/wk-form4_1795562881.xml"
+    },
+    {
+      "symbol": "AMZN",
+      "issuer": "AMAZON COM INC",
+      "insider": "Zapolsky David",
+      "filing_date": "2026-11-24",
+      "transaction_date": "2026-11-24",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 9258.0,
+      "price": 252.23,
+      "accession": "0001557979-26-000010",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000155797926000010/wk-form4_1795562881.xml"
+    },
+    {
+      "symbol": "AMZN",
+      "issuer": "AMAZON COM INC",
+      "insider": "Olsavsky Brian T",
+      "filing_date": "2026-11-24",
+      "transaction_date": "2026-11-23",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 6172.0,
+      "price": 260.0,
+      "accession": "0001639902-26-000010",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000163990226000010/wk-form4_1795562447.xml"
+    },
+    {
+      "symbol": "AMZN",
+      "issuer": "AMAZON COM INC",
+      "insider": "Reynolds Shelley",
+      "filing_date": "2026-11-24",
+      "transaction_date": "2026-11-23",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 40.0,
+      "price": 261.52,
+      "accession": "0001018724-26-000058",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000058/wk-form4_1795562035.xml"
+    },
+    {
+      "symbol": "GOOGL",
+      "issuer": "Alphabet Inc.",
+      "insider": "ARNOLD FRANCES",
+      "filing_date": "2026-12-02",
+      "transaction_date": "2026-12-01",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 82.0,
+      "price": 291.67,
+      "accession": "0001193125-26-485640",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485640/ownership.xml"
+    },
+    {
+      "symbol": "META",
+      "issuer": "Meta Platforms, Inc.",
+      "insider": "Olivan Javier",
+      "filing_date": "2026-12-16",
+      "transaction_date": "2026-12-14",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 408.0,
+      "price": 686.82,
+      "accession": "0000950103-26-019375",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/ownership.xml"
+    },
+    {
+      "symbol": "META",
+      "issuer": "Meta Platforms, Inc.",
+      "insider": "Olivan Javier",
+      "filing_date": "2026-12-09",
+      "transaction_date": "2026-12-07",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 408.0,
+      "price": 638.48,
+      "accession": "0000950103-26-019066",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/ownership.xml"
+    },
+    {
+      "symbol": "META",
+      "issuer": "Meta Platforms, Inc.",
+      "insider": "Olivan Javier",
+      "filing_date": "2026-12-02",
+      "transaction_date": "2026-11-30",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 408.0,
+      "price": 630.99,
+      "accession": "0000950103-26-018755",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/ownership.xml"
+    },
+    {
+      "symbol": "META",
+      "issuer": "Meta Platforms, Inc.",
+      "insider": "Olivan Javier",
+      "filing_date": "2026-11-25",
+      "transaction_date": "2026-11-23",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 408.0,
+      "price": 600.0,
+      "accession": "0000950103-26-018246",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018246/ownership.xml"
+    },
+    {
+      "symbol": "TSLA",
+      "issuer": "Tesla, Inc.",
+      "insider": "Zhu Xiaotong",
+      "filing_date": "2026-12-16",
+      "transaction_date": "2026-12-14",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 13000.0,
+      "price": 366.149,
+      "accession": "0001104659-26-137966",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/tm2632077-1_4seq1.xml"
+    },
+    {
+      "symbol": "TSLA",
+      "issuer": "Tesla, Inc.",
+      "insider": "Taneja Vaibhav",
+      "filing_date": "2026-12-08",
+      "transaction_date": "2026-12-07",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 2897.5,
+      "price": 364.722,
+      "accession": "0001104659-26-135696",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926135696/tm2631517-1_4seq1.xml"
+    },
+    {
+      "symbol": "AMD",
+      "issuer": "ADVANCED MICRO DEVICES INC",
+      "insider": "Su Lisa T",
+      "filing_date": "2026-12-17",
+      "transaction_date": "2026-12-15",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 32080.0,
+      "price": 411.08,
+      "accession": "0000002488-26-000231",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/wk-form4_1797542491.xml"
+    },
+    {
+      "symbol": "AMD",
+      "issuer": "ADVANCED MICRO DEVICES INC",
+      "insider": "Norrod Forrest Eugene",
+      "filing_date": "2026-12-17",
+      "transaction_date": "2026-12-15",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 200.0,
+      "price": 419.68,
+      "accession": "0000002488-26-000229",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000229/wk-form4_1797542349.xml"
+    },
+    {
+      "symbol": "AMD",
+      "issuer": "ADVANCED MICRO DEVICES INC",
+      "insider": "GRASBY PAUL DARREN",
+      "filing_date": "2026-12-15",
+      "transaction_date": "2026-12-11",
+      "transaction_code": "S",
+      "side": "SELL",
+      "shares": 7500.0,
+      "price": 422.79,
+      "accession": "0000002488-26-000225",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000225/wk-form4_1797369095.xml"
+    }
+  ],
   "strategy_leaderboard": [],
   "reports": {
     "daily": "../reports/daily_report.md",
@@ -3932,11 +4499,11 @@
       "donchian_breakout",
       "obv_volume"
     ],
-    "insider_records": 0,
-    "new_form4_records": 0,
+    "insider_records": 29,
+    "new_form4_records": 110,
     "virtual_entries_this_run": 0,
-    "run_started_utc": "2026-12-22T14:24:49.801177+00:00",
-    "run_finished_utc": "2026-12-22T14:25:19.866650+00:00",
+    "run_started_utc": "2026-12-22T14:26:58.148293+00:00",
+    "run_finished_utc": "2026-12-22T14:27:28.337716+00:00",
     "data_sources": {
       "AAPL": "yahoo",
       "MSFT": "yahoo",
@@ -3968,8 +4535,8 @@
     "method": "EMA50/EMA200 trend + RSI>52 entry; EMA/RSI/8% stop/20% target exit; equal-weight trade compounding; 0.1% slippage per side. This is a benchmark, not a strategy-module portfolio backtest."
   },
   "report_text": {
-    "daily": "# OrbitTrade Daily Report\nGenerated: 2026-12-22T19:55:19.866668+05:30 IST | 2026-12-22T14:25:19.866668+00:00 UTC\n\n- Portfolio value: USD 100,000.00\n- P&L: 0.00%\n- Open positions: 0\n- Closed trades: 0\n\n## Latest signals\n| Symbol | OrbitScore | Signal | Lead strategy | Reason |\n|---|---:|---|---|---|\n| AAPL | -17.0 | AVOID | supertrend | Weighted score -17.0 from 15 active strategies; strongest contributor: supertrend. |\n| MSFT | -7.33 | AVOID | supertrend | Weighted score -7.3 from 15 active strategies; strongest contributor: supertrend. |\n| NVDA | -16.67 | AVOID | ema_stack | Weighted score -16.7 from 15 active strategies; strongest contributor: ema_stack. |\n| AMZN | 39.33 | AVOID | bollinger_squeeze | Weighted score 39.3 from 15 active strategies; strongest contributor: bollinger_squeeze. |\n| GOOGL | -0.67 | AVOID | parabolic_sar | Weighted score -0.7 from 15 active strategies; strongest contributor: parabolic_sar. |\n| META | 33.33 | AVOID | donchian_breakout | Weighted score 33.3 from 15 active strategies; strongest contributor: donchian_breakout. |\n| TSLA | -2.0 | AVOID | supertrend | Weighted score -2.0 from 15 active strategies; strongest contributor: supertrend. |\n| AMD | 8.33 | AVOID | supertrend | Weighted score 8.3 from 15 active strategies; strongest contributor: supertrend. |\n| NFLX | 11.67 | AVOID | parabolic_sar | Weighted score 11.7 from 15 active strategies; strongest contributor: parabolic_sar. |\n| RELIANCE | -16.67 | AVOID | ema_stack | Weighted score -16.7 from 15 active strategies; strongest contributor: ema_stack. |\n| TCS | -9.33 | AVOID | supertrend | Weighted score -9.3 from 15 active strategies; strongest contributor: supertrend. |\n| INFY | -11.0 | AVOID | supertrend | Weighted score -11.0 from 15 active strategies; strongest contributor: supertrend. |\n| HDFCBANK | 21.33 | AVOID | ema_stack | Weighted score 21.3 from 15 active strategies; strongest contributor: ema_stack. |\n| SBIN | -15.67 | AVOID | supertrend | Weighted score -15.7 from 15 active strategies; strongest contributor: supertrend. |\n| BTC-USD | -15.67 | AVOID | ema_stack | Weighted score -15.7 from 15 active strategies; strongest contributor: ema_stack. Crypto is watch-only; virtual equity entries are disabled. |\n| ETH-USD | -2.33 | AVOID | ema_stack | Weighted score -2.3 from 15 active strategies; strongest contributor: ema_stack. Crypto is watch-only; virtual equity entries are disabled. |\n\n## Open positions\n| Symbol | Qty | Entry | Last | Stop | Target |\n|---|---:|---:|---:|---:|---:|\n\n## Top OrbitScores\n- AMZN: 39.33 (AVOID)\n- META: 33.33 (AVOID)\n- HDFCBANK: 21.33 (AVOID)\n- NFLX: 11.67 (AVOID)\n- AMD: 8.33 (AVOID)\n\n## Lowest OrbitScores\n- AAPL: -17.0 (AVOID)\n- NVDA: -16.67 (AVOID)\n- RELIANCE: -16.67 (AVOID)\n- SBIN: -15.67 (AVOID)\n- BTC-USD: -15.67 (AVOID)\n\n## Recent Form 4 activity\n| Symbol | Insider | Side | Shares | Price | Filing |\n|---|---|---|---:|---:|---|\n",
-    "weekly": "# OrbitTrade Weekly Report\nGenerated: 2026-12-22T19:55:19.866668+05:30\n\n- Closed trades, 7d: 0\n- Win rate: n/a\n- Realized P&L: USD 0.00\n- Best: n/a\n- Worst: n/a\n\n## Strategy leaderboard\n| Strategy | Trades | Win rate | P&L |\n|---|---:|---:|---:|\n| No closed trades yet | 0 | n/a | USD 0 |\n",
+    "daily": "# OrbitTrade Daily Report\nGenerated: 2026-12-22T19:57:28.337737+05:30 IST | 2026-12-22T14:27:28.337737+00:00 UTC\n\n- Portfolio value: USD 100,000.00\n- P&L: 0.00%\n- Open positions: 0\n- Closed trades: 0\n\n## Latest signals\n| Symbol | OrbitScore | Signal | Lead strategy | Reason |\n|---|---:|---|---|---|\n| AAPL | -19.33 | AVOID | supertrend | Weighted score -19.3 from 15 active strategies; strongest contributor: supertrend. |\n| MSFT | -7.33 | AVOID | supertrend | Weighted score -7.3 from 15 active strategies; strongest contributor: supertrend. |\n| NVDA | -16.67 | AVOID | ema_stack | Weighted score -16.7 from 15 active strategies; strongest contributor: ema_stack. |\n| AMZN | 39.33 | AVOID | bollinger_squeeze | Weighted score 39.3 from 15 active strategies; strongest contributor: bollinger_squeeze. |\n| GOOGL | -0.67 | AVOID | parabolic_sar | Weighted score -0.7 from 15 active strategies; strongest contributor: parabolic_sar. |\n| META | 33.33 | AVOID | donchian_breakout | Weighted score 33.3 from 15 active strategies; strongest contributor: donchian_breakout. |\n| TSLA | -2.0 | AVOID | supertrend | Weighted score -2.0 from 15 active strategies; strongest contributor: supertrend. |\n| AMD | 6.0 | AVOID | supertrend | Weighted score 6.0 from 15 active strategies; strongest contributor: supertrend. |\n| NFLX | 11.67 | AVOID | parabolic_sar | Weighted score 11.7 from 15 active strategies; strongest contributor: parabolic_sar. |\n| RELIANCE | -16.67 | AVOID | ema_stack | Weighted score -16.7 from 15 active strategies; strongest contributor: ema_stack. |\n| TCS | -9.33 | AVOID | supertrend | Weighted score -9.3 from 15 active strategies; strongest contributor: supertrend. |\n| INFY | -11.0 | AVOID | supertrend | Weighted score -11.0 from 15 active strategies; strongest contributor: supertrend. |\n| HDFCBANK | 21.33 | AVOID | ema_stack | Weighted score 21.3 from 15 active strategies; strongest contributor: ema_stack. |\n| SBIN | -15.67 | AVOID | supertrend | Weighted score -15.7 from 15 active strategies; strongest contributor: supertrend. |\n| BTC-USD | -15.67 | AVOID | ema_stack | Weighted score -15.7 from 15 active strategies; strongest contributor: ema_stack. Crypto is watch-only; virtual equity entries are disabled. |\n| ETH-USD | 2.33 | AVOID | ema_stack | Weighted score 2.3 from 15 active strategies; strongest contributor: ema_stack. Crypto is watch-only; virtual equity entries are disabled. |\n\n## Open positions\n| Symbol | Qty | Entry | Last | Stop | Target |\n|---|---:|---:|---:|---:|---:|\n\n## Top OrbitScores\n- AMZN: 39.33 (AVOID)\n- META: 33.33 (AVOID)\n- HDFCBANK: 21.33 (AVOID)\n- NFLX: 11.67 (AVOID)\n- AMD: 6.0 (AVOID)\n\n## Lowest OrbitScores\n- AAPL: -19.33 (AVOID)\n- NVDA: -16.67 (AVOID)\n- RELIANCE: -16.67 (AVOID)\n- SBIN: -15.67 (AVOID)\n- BTC-USD: -15.67 (AVOID)\n\n## Recent Form 4 activity\n| Symbol | Insider | Side | Shares | Price | Filing |\n|---|---|---|---:|---:|---|\n| AAPL | Borders Ben | SELL | 114.0 | 326.64 | 2026-12-17 |\n| AAPL | Newstead Jennifer | SELL | 2398.0 | 332.42 | 2026-12-17 |\n| AAPL | Newstead Jennifer | SELL | 2398.0 | 350.37 | 2026-12-10 |\n| AAPL | Newstead Jennifer | SELL | 2398.0 | 350.93 | 2026-12-03 |\n| AAPL | Khan Sabih | SELL | 55000.0 | 349.38 | 2026-11-30 |\n| AAPL | Khan Sabih | SELL | 55000.0 | 356.26 | 2026-11-30 |\n| AAPL | Newstead Jennifer | SELL | 2398.0 | 347.56 | 2026-11-25 |\n| NVDA | Teter Timothy S. | SELL | 9134.0 | 129.1612 | 2026-12-16 |\n| NVDA | Kress Colette | SELL | 899.0 | 132.2792 | 2026-12-11 |\n| NVDA | Dabiri John | SELL | 439.0 | 129.72 | 2026-12-09 |\n| NVDA | Teter Timothy S. | SELL | 1410.0 | 157.4947 | 2026-11-23 |\n| AMZN | Herrington Douglas J | SELL | 1000.0 | 254.52 | 2026-12-03 |\n| AMZN | Jassy Andrew R | SELL | 196.0 | 260.0294 | 2026-11-24 |\n| AMZN | Garman Matthew S | SELL | 264.0 | 260.68 | 2026-11-24 |\n| AMZN | Herrington Douglas J | SELL | 120.0 | 260.47 | 2026-11-24 |\n| AMZN | Zapolsky David | SELL | 147.0 | 260.2563 | 2026-11-24 |\n| AMZN | Zapolsky David | SELL | 9258.0 | 252.23 | 2026-11-24 |\n| AMZN | Olsavsky Brian T | SELL | 6172.0 | 260.0 | 2026-11-24 |\n| AMZN | Reynolds Shelley | SELL | 40.0 | 261.52 | 2026-11-24 |\n| GOOGL | ARNOLD FRANCES | SELL | 82.0 | 291.67 | 2026-12-02 |\n| META | Olivan Javier | SELL | 408.0 | 686.82 | 2026-12-16 |\n| META | Olivan Javier | SELL | 408.0 | 638.48 | 2026-12-09 |\n| META | Olivan Javier | SELL | 408.0 | 630.99 | 2026-12-02 |\n| META | Olivan Javier | SELL | 408.0 | 600.0 | 2026-11-25 |\n| TSLA | Zhu Xiaotong | SELL | 13000.0 | 366.149 | 2026-12-16 |\n| TSLA | Taneja Vaibhav | SELL | 2897.5 | 364.722 | 2026-12-08 |\n| AMD | Su Lisa T | SELL | 32080.0 | 411.08 | 2026-12-17 |\n| AMD | Norrod Forrest Eugene | SELL | 200.0 | 419.68 | 2026-12-17 |\n| AMD | GRASBY PAUL DARREN | SELL | 7500.0 | 422.79 | 2026-12-15 |\n",
+    "weekly": "# OrbitTrade Weekly Report\nGenerated: 2026-12-22T19:57:28.337737+05:30\n\n- Closed trades, 7d: 0\n- Win rate: n/a\n- Realized P&L: USD 0.00\n- Best: n/a\n- Worst: n/a\n\n## Strategy leaderboard\n| Strategy | Trades | Win rate | P&L |\n|---|---:|---:|---:|\n| No closed trades yet | 0 | n/a | USD 0 |\n",
     "backtest": "# OrbitTrade Backtest Report\n\n- Period: 365 days\n- Total return: -70.43%\n- Max drawdown: -79.20%\n- Approx. Sharpe: -1.32\n- Win rate: 26.88%\n- Profit factor: 0.8\n- Trades: 93\n\nMethod: EMA50/EMA200 trend + RSI>52 entry; EMA/RSI/8% stop/20% target exit; equal-weight trade compounding; 0.1% slippage per side. This is a benchmark, not a strategy-module portfolio backtest.\n\nSimplified historical research only. Excludes taxes, market impact, dividends, survivorship bias and execution constraints.\n"
   }
 }
