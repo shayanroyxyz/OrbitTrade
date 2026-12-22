@@ -1,7 +1,44 @@
 {
   "initial_capital": 100000.0,
-  "cash": 100000.0,
-  "positions": {},
+  "cash": 80000.0,
+  "positions": {
+    "AMZN": {
+      "entry_price": 270.75,
+      "last_price": 270.75,
+      "qty": 36.93444136657433,
+      "position_value": 10000.0,
+      "allocation_pct": 10.0,
+      "risk_budget": 1000.0,
+      "stop_price": 255.1917541678097,
+      "initial_stop_price": 255.1917541678097,
+      "target_price": 324.9,
+      "high_watermark": 270.75,
+      "atr": 7.779122916095147,
+      "opened_at": "2026-12-22T14:56:55.356021+00:00",
+      "orbit_score": 75.0,
+      "strategy_name": "donchian_breakout",
+      "reason": "Score 75.00; bullish 9, bearish 1, neutral 5, no-data 0.",
+      "trade_mode": "BUY"
+    },
+    "META": {
+      "entry_price": 728.1199951171875,
+      "last_price": 728.1199951171875,
+      "qty": 13.733999982228955,
+      "position_value": 10000.0,
+      "allocation_pct": 10.0,
+      "risk_budget": 1000.0,
+      "stop_price": 679.7050795391052,
+      "initial_stop_price": 679.7050795391052,
+      "target_price": 873.743994140625,
+      "high_watermark": 728.1199951171875,
+      "atr": 24.207457789041143,
+      "opened_at": "2026-12-22T14:56:55.356021+00:00",
+      "orbit_score": 67.95,
+      "strategy_name": "ema_stack",
+      "reason": "Score 67.95; bullish 9, bearish 2, neutral 4, no-data 0.",
+      "trade_mode": "BUY"
+    }
+  },
   "closed_trades": [],
   "equity_history": [
     {
@@ -14,6 +51,10 @@
     },
     {
       "time": "2026-12-22T14:29:26.167475+00:00",
+      "equity": 100000.0
+    },
+    {
+      "time": "2026-12-22T14:56:55.356021+00:00",
       "equity": 100000.0
     }
   ],

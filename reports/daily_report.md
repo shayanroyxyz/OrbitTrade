@@ -1,62 +1,52 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-22T19:59:57.043309+05:30 IST | 2026-12-22T14:29:57.043309+00:00 UTC
+Generated: 2026-12-22T20:27:26.822654+05:30 IST | 2026-12-22T14:57:26.822654+00:00 UTC
 
 - Portfolio value: USD 100,000.00
-- P&L: 0.00%
-- Open positions: 0
-- Closed trades: 0
+- Cash: USD 80,000.00
+- Unrealized P&L: USD 0.00
+- Realized P&L: USD 0.00
+- Total return: 0.00%
+- Open positions: 2
 
 ## Latest signals
-| Symbol | OrbitScore | Signal | Lead strategy | Reason |
-|---|---:|---|---|---|
-| AAPL | -19.33 | AVOID | supertrend | Weighted score -19.3 from 15 active strategies; strongest contributor: supertrend. |
-| MSFT | -7.33 | AVOID | supertrend | Weighted score -7.3 from 15 active strategies; strongest contributor: supertrend. |
-| NVDA | -21.0 | AVOID | ema_stack | Weighted score -21.0 from 15 active strategies; strongest contributor: ema_stack. |
-| AMZN | 35.0 | AVOID | bollinger_squeeze | Weighted score 35.0 from 15 active strategies; strongest contributor: bollinger_squeeze. |
-| GOOGL | -0.67 | AVOID | parabolic_sar | Weighted score -0.7 from 15 active strategies; strongest contributor: parabolic_sar. |
-| META | 30.0 | AVOID | donchian_breakout | Weighted score 30.0 from 15 active strategies; strongest contributor: donchian_breakout. |
-| TSLA | -2.0 | AVOID | supertrend | Weighted score -2.0 from 15 active strategies; strongest contributor: supertrend. |
-| AMD | 3.33 | AVOID | insider_form4 | Weighted score 3.3 from 15 active strategies; strongest contributor: insider_form4. |
-| NFLX | 11.67 | AVOID | parabolic_sar | Weighted score 11.7 from 15 active strategies; strongest contributor: parabolic_sar. |
-| RELIANCE | -16.67 | AVOID | ema_stack | Weighted score -16.7 from 15 active strategies; strongest contributor: ema_stack. |
-| TCS | -9.33 | AVOID | supertrend | Weighted score -9.3 from 15 active strategies; strongest contributor: supertrend. |
-| INFY | -11.0 | AVOID | supertrend | Weighted score -11.0 from 15 active strategies; strongest contributor: supertrend. |
-| HDFCBANK | 21.33 | AVOID | ema_stack | Weighted score 21.3 from 15 active strategies; strongest contributor: ema_stack. |
-| SBIN | -15.67 | AVOID | supertrend | Weighted score -15.7 from 15 active strategies; strongest contributor: supertrend. |
-| BTC-USD | -15.67 | AVOID | ema_stack | Weighted score -15.7 from 15 active strategies; strongest contributor: ema_stack. Crypto is watch-only; virtual equity entries are disabled. |
-| ETH-USD | -2.33 | AVOID | ema_stack | Weighted score -2.3 from 15 active strategies; strongest contributor: ema_stack. Crypto is watch-only; virtual equity entries are disabled. |
+| Symbol | Score | Signal | Bullish | Bearish | Neutral |
+|---|---:|---|---:|---:|---:|
+| AAPL | 42.81 | AVOID | 3 | 5 | 7 |
+| MSFT | 50.5 | WATCH | 3 | 2 | 10 |
+| NVDA | 31.25 | AVOID | 3 | 7 | 5 |
+| AMZN | 75.0 | BUY | 9 | 1 | 5 |
+| GOOGL | 45.36 | AVOID | 4 | 3 | 8 |
+| META | 67.95 | BUY | 9 | 2 | 4 |
+| TSLA | 44.5 | AVOID | 3 | 2 | 10 |
+| AMD | 50.94 | WATCH | 5 | 3 | 7 |
+| NFLX | 58.57 | WATCH | 5 | 2 | 8 |
+| RELIANCE | 34.38 | AVOID | 2 | 6 | 7 |
+| TCS | 42.22 | AVOID | 3 | 6 | 6 |
+| INFY | 38.21 | AVOID | 2 | 5 | 8 |
+| HDFCBANK | 66.0 | BUY | 8 | 2 | 5 |
+| SBIN | 33.21 | AVOID | 1 | 6 | 8 |
+| BTC-USD | 38.25 | AVOID | 3 | 7 | 5 |
+| ETH-USD | 48.06 | AVOID | 5 | 4 | 6 |
 
 ## Open positions
-| Symbol | Qty | Entry | Last | Stop | Target |
-|---|---:|---:|---:|---:|---:|
+| Symbol | Qty | Entry | Last | Stop | Target | Value |
+|---|---:|---:|---:|---:|---:|---:|
+| AMZN | 36.93444 | 270.75 | 270.75 | 255.19 | 324.90 | 10000.00 |
+| META | 13.73400 | 728.12 | 728.12 | 679.71 | 873.74 | 10000.00 |
 
 ## Top daily gainers
-- GOOGL: +2.71%
-- NFLX: +2.50%
-- AMZN: +1.98%
-- MSFT: +1.46%
-- META: +1.41%
+- BTC-USD: +0.86%
+- META: +0.78%
+- TCS: +0.77%
+- NFLX: +0.60%
+- AMZN: +0.42%
 
 ## Top daily losers
-- AMD: -1.54%
-- ETH-USD: -0.98%
-- TSLA: -0.46%
-- HDFCBANK: -0.43%
-- RELIANCE: -0.04%
-
-## Top OrbitScores
-- AMZN: 35.0 (AVOID)
-- META: 30.0 (AVOID)
-- HDFCBANK: 21.33 (AVOID)
-- NFLX: 11.67 (AVOID)
-- AMD: 3.33 (AVOID)
-
-## Lowest OrbitScores
-- NVDA: -21.0 (AVOID)
-- AAPL: -19.33 (AVOID)
-- RELIANCE: -16.67 (AVOID)
-- SBIN: -15.67 (AVOID)
-- BTC-USD: -15.67 (AVOID)
+- AMD: -7.52%
+- NVDA: -3.85%
+- ETH-USD: -0.96%
+- TSLA: -0.90%
+- GOOGL: -0.64%
 
 ## Recent Form 4 activity
 | Symbol | Insider | Side | Shares | Price | Filing |

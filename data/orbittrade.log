@@ -261,3 +261,58 @@ UnboundLocalError: cannot access local variable 'atomic_write_json' where it is 
 2026-12-22 19:59:56 | INFO | src.fetchers.sec_fetcher | SEC Form 4: SBIN returned 0 open-market records
 2026-12-22 19:59:57 | INFO | src.engine.report | Reports and dashboard JSON generated
 2026-12-22 19:59:57 | INFO | orbittrade.main | Run complete: fetched=16 failed=0 signals=16 positions=0
+2026-12-22 20:26:55 | INFO | orbittrade.main | OrbitTrade multi-agent run started; virtual-only; symbols=16
+2026-12-22 20:26:56 | WARNING | src.fetchers.price_fetcher | AAPL fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:26:56 | INFO | src.fetchers.price_fetcher | Fetched AAPL: 501 bars from yahoo
+2026-12-22 20:26:56 | WARNING | src.fetchers.price_fetcher | MSFT fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:26:56 | INFO | src.fetchers.price_fetcher | Fetched MSFT: 501 bars from yahoo
+2026-12-22 20:26:57 | WARNING | src.fetchers.price_fetcher | NVDA fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:26:57 | INFO | src.fetchers.price_fetcher | Fetched NVDA: 501 bars from yahoo
+2026-12-22 20:26:57 | WARNING | src.fetchers.price_fetcher | AMZN fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:26:57 | INFO | src.fetchers.price_fetcher | Fetched AMZN: 501 bars from yahoo
+2026-12-22 20:26:58 | WARNING | src.fetchers.price_fetcher | GOOGL fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:26:58 | INFO | src.fetchers.price_fetcher | Fetched GOOGL: 501 bars from yahoo
+2026-12-22 20:26:58 | WARNING | src.fetchers.price_fetcher | META fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:26:58 | INFO | src.fetchers.price_fetcher | Fetched META: 501 bars from yahoo
+2026-12-22 20:26:59 | WARNING | src.fetchers.price_fetcher | TSLA fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:26:59 | INFO | src.fetchers.price_fetcher | Fetched TSLA: 501 bars from yahoo
+2026-12-22 20:26:59 | WARNING | src.fetchers.price_fetcher | AMD fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:26:59 | INFO | src.fetchers.price_fetcher | Fetched AMD: 501 bars from yahoo
+2026-12-22 20:27:00 | WARNING | src.fetchers.price_fetcher | NFLX fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:27:00 | INFO | src.fetchers.price_fetcher | Fetched NFLX: 501 bars from yahoo
+2026-12-22 20:27:00 | WARNING | src.fetchers.price_fetcher | RELIANCE fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:27:00 | INFO | src.fetchers.price_fetcher | Fetched RELIANCE: 495 bars from yahoo
+2026-12-22 20:27:01 | WARNING | src.fetchers.price_fetcher | TCS fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:27:01 | INFO | src.fetchers.price_fetcher | Fetched TCS: 495 bars from yahoo
+2026-12-22 20:27:01 | WARNING | src.fetchers.price_fetcher | INFY fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:27:01 | INFO | src.fetchers.price_fetcher | Fetched INFY: 495 bars from yahoo
+2026-12-22 20:27:02 | WARNING | src.fetchers.price_fetcher | HDFCBANK fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:27:02 | INFO | src.fetchers.price_fetcher | Fetched HDFCBANK: 495 bars from yahoo
+2026-12-22 20:27:02 | WARNING | src.fetchers.price_fetcher | SBIN fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:27:03 | INFO | src.fetchers.price_fetcher | Fetched SBIN: 495 bars from yahoo
+2026-12-22 20:27:03 | WARNING | src.fetchers.price_fetcher | BTC-USD fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:27:03 | INFO | src.fetchers.price_fetcher | Fetched BTC-USD: 731 bars from yahoo
+2026-12-22 20:27:03 | WARNING | src.fetchers.price_fetcher | ETH-USD fetch failed: stooq response lacks required OHLC columns
+2026-12-22 20:27:04 | INFO | src.fetchers.price_fetcher | Fetched ETH-USD: 731 bars from yahoo
+2026-12-22 20:27:05 | INFO | src.fetchers.sec_fetcher | SEC Form 4: AAPL returned 7 open-market records
+2026-12-22 20:27:11 | INFO | src.fetchers.sec_fetcher | SEC Form 4: MSFT returned 0 open-market records
+2026-12-22 20:27:14 | INFO | src.fetchers.sec_fetcher | SEC Form 4: NVDA returned 19 open-market records
+2026-12-22 20:27:15 | INFO | src.fetchers.sec_fetcher | SEC Form 4: AMZN returned 48 open-market records
+2026-12-22 20:27:20 | INFO | src.fetchers.sec_fetcher | SEC Form 4: GOOGL returned 1 open-market records
+2026-12-22 20:27:21 | INFO | src.fetchers.sec_fetcher | SEC Form 4: META returned 20 open-market records
+2026-12-22 20:27:22 | INFO | src.fetchers.sec_fetcher | SEC Form 4: TSLA returned 3 open-market records
+2026-12-22 20:27:23 | INFO | src.fetchers.sec_fetcher | SEC Form 4: AMD returned 12 open-market records
+2026-12-22 20:27:26 | INFO | src.fetchers.sec_fetcher | SEC Form 4: NFLX returned 0 open-market records
+2026-12-22 20:27:26 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for RELIANCE
+2026-12-22 20:27:26 | INFO | src.fetchers.sec_fetcher | SEC Form 4: RELIANCE returned 0 open-market records
+2026-12-22 20:27:26 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for TCS
+2026-12-22 20:27:26 | INFO | src.fetchers.sec_fetcher | SEC Form 4: TCS returned 0 open-market records
+2026-12-22 20:27:26 | INFO | src.fetchers.sec_fetcher | SEC Form 4: INFY returned 0 open-market records
+2026-12-22 20:27:26 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for HDFCBANK
+2026-12-22 20:27:26 | INFO | src.fetchers.sec_fetcher | SEC Form 4: HDFCBANK returned 0 open-market records
+2026-12-22 20:27:26 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for SBIN
+2026-12-22 20:27:26 | INFO | src.fetchers.sec_fetcher | SEC Form 4: SBIN returned 0 open-market records
+2026-12-22 20:27:26 | INFO | src.engine.portfolio | Opened virtual AMZN qty 36.93444 at 270.75; cost 10000.00; risk 1000.00
+2026-12-22 20:27:26 | INFO | src.engine.portfolio | Opened virtual META qty 13.73400 at 728.12; cost 10000.00; risk 1000.00
+2026-12-22 20:27:26 | INFO | src.engine.report | Reports and dashboard JSON generated
+2026-12-22 20:27:26 | INFO | orbittrade.main | Run complete: fetched=16 failed=0 signals=16 positions=2
