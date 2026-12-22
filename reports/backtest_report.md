@@ -1,9 +1,9 @@
 # OrbitTrade Backtest Report
 
 - Period: 365 days
-- Total return: -72.49%
-- Max drawdown: -79.01%
-- Approx. Sharpe: -1.43
+- Total return: -71.91%
+- Max drawdown: -78.77%
+- Approx. Sharpe: -1.39
 - Win rate: 26.88%
 - Profit factor: 0.79
 - Trades: 93
