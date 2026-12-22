@@ -41,4 +41,9 @@ def generate_reports(state,signals,insiders,prices,backtest,run_meta=None):
     b=["# OrbitTrade Backtest Report","",f"- Period: {backtest.get('period_days',365)} days",f"- Total return: {backtest.get('total_return_pct',0):.2f}%",f"- Max drawdown: {backtest.get('max_drawdown_pct',0):.2f}%",f"- Approx. Sharpe: {backtest.get('sharpe_approx',0):.2f}",f"- Win rate: {backtest.get('win_rate_pct',0):.2f}%",f"- Profit factor: {backtest.get('profit_factor',0)}",f"- Trades: {backtest.get('total_trades',0)}","",f"Method: {backtest.get('method','')}","", "Simplified historical research only. Excludes taxes, market impact, dividends, survivorship bias and execution constraints."]
     _write(config.REPORTS_DIR/"backtest_report.md","\n".join(b)+"\n")
     payload={"project":"OrbitTrade","mode":"VIRTUAL_ONLY","updated_utc":now.isoformat(),"updated_ist":ist.isoformat(),"portfolio":snap,"positions":[{"symbol":s,**p,"last_price":prices.get(s,p["last_price"])} for s,p in positions.items()],"signals":signals,"top_signals":top,"insiders":insiders[:100],"strategy_leaderboard":leader,"reports":{"daily":"../reports/daily_report.md","weekly":"../reports/weekly_report.md","backtest":"../reports/backtest_report.md"},"data_health":run_meta or {},"backtest":{k:v for k,v in backtest.items() if k!="trades"}}
+    report_text={}
+    for report_name,filename in (("daily","daily_report.md"),("weekly","weekly_report.md"),("backtest","backtest_report.md")):
+        try: report_text[report_name]=(config.REPORTS_DIR/filename).read_text(encoding="utf-8")
+        except OSError: report_text[report_name]="Report not available yet."
+    payload["report_text"]=report_text
     atomic_write_json(config.DASHBOARD_DATA_FILE,payload);log.info("Reports and dashboard JSON generated");return payload
