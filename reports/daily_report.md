@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-23T12:02:57.064129+05:30 IST | 2026-12-23T06:32:57.064129+00:00 UTC
+Generated: 2026-12-23T19:50:36.170568+05:30 IST | 2026-12-23T14:20:36.170568+00:00 UTC
 
 - Portfolio value: USD 99,880.94
 - Cash: USD 70,011.91
@@ -21,12 +21,12 @@ Generated: 2026-12-23T12:02:57.064129+05:30 IST | 2026-12-23T06:32:57.064129+00:
 | TSLA | 47.0 | AVOID | 3 | 2 | 10 |
 | AMD | 53.57 | WATCH | 5 | 2 | 8 |
 | NFLX | 62.5 | BUY | 5 | 2 | 8 |
-| RELIANCE | 33.89 | AVOID | 2 | 7 | 6 |
-| TCS | 41.43 | AVOID | 2 | 5 | 8 |
+| RELIANCE | 34.38 | AVOID | 2 | 6 | 7 |
+| TCS | 32.92 | AVOID | 1 | 5 | 9 |
 | INFY | 35.62 | AVOID | 2 | 6 | 7 |
-| HDFCBANK | 60.0 | WATCH | 5 | 3 | 7 |
+| HDFCBANK | 62.5 | BUY | 6 | 3 | 6 |
 | SBIN | 33.21 | AVOID | 1 | 6 | 8 |
-| BTC-USD | 37.27 | AVOID | 3 | 8 | 4 |
+| BTC-USD | 40.75 | AVOID | 4 | 6 | 5 |
 | ETH-USD | 50.83 | WATCH | 5 | 4 | 6 |
 
 ## Open positions
@@ -37,18 +37,18 @@ Generated: 2026-12-23T12:02:57.064129+05:30 IST | 2026-12-23T06:32:57.064129+00:
 | NFLX | 158.36522 | 63.07 | 63.07 | 59.09 | 75.68 | 9988.09 | +0.00 |
 
 ## Top daily gainers
-- BTC-USD: +4.57%
 - GOOGL: +2.71%
 - NFLX: +2.50%
-- ETH-USD: +2.25%
 - AMZN: +1.98%
+- MSFT: +1.46%
+- META: +1.41%
 
 ## Top daily losers
+- ETH-USD: -2.46%
+- BTC-USD: -2.40%
 - AMD: -1.54%
-- INFY: -1.35%
-- HDFCBANK: -0.95%
-- TCS: -0.84%
-- RELIANCE: -0.70%
+- TCS: -1.30%
+- INFY: -1.08%
 
 ## Insider warning flags
 - WARNING: NVDA cluster selling (6 sells, 0 buys); position unchanged by warning-only rule.
