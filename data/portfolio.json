@@ -4,9 +4,9 @@
   "positions": {
     "AMZN": {
       "entry_price": 270.75,
-      "last_price": 269.6199951171875,
+      "last_price": 272.6849975585937,
       "qty": 36.93444136657433,
-      "position_value": 9958.26,
+      "position_value": 10071.47,
       "allocation_pct": 10.0,
       "risk_budget": 1000.0,
       "stop_price": 255.1917541678097,
@@ -22,9 +22,9 @@
     },
     "META": {
       "entry_price": 728.1199951171875,
-      "last_price": 722.489990234375,
+      "last_price": 730.4149780273438,
       "qty": 13.733999982228955,
-      "position_value": 9922.68,
+      "position_value": 10031.52,
       "allocation_pct": 10.0,
       "risk_budget": 1000.0,
       "stop_price": 679.7050795391052,
@@ -40,15 +40,15 @@
     },
     "NFLX": {
       "entry_price": 63.06999969482422,
-      "last_price": 63.06999969482422,
+      "last_price": 64.47899627685547,
       "qty": 158.36521626326876,
-      "position_value": 9988.09,
+      "position_value": 10211.23,
       "allocation_pct": 10.0,
       "risk_budget": 998.81,
       "stop_price": 59.09081406123374,
       "initial_stop_price": 59.09081406123374,
       "target_price": 75.68399963378906,
-      "high_watermark": 63.06999969482422,
+      "high_watermark": 64.47899627685547,
       "trailing_active": false,
       "atr": 1.9895928167952386,
       "opened_at": "2026-12-23T06:32:27.113072+00:00",
@@ -95,6 +95,10 @@
     {
       "time": "2026-12-23T14:20:05.189701+00:00",
       "equity": 99880.94
+    },
+    {
+      "time": "2026-12-23T20:02:19.380343+00:00",
+      "equity": 100326.12
     }
   ],
   "created_at": "2026-12-22T14:24:49.801420+00:00",
