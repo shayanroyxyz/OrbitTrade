@@ -1,50 +1,50 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-23T01:54:58.655546+05:30 IST | 2026-12-22T20:24:58.655546+00:00 UTC
+Generated: 2026-12-23T06:07:28.413161+05:30 IST | 2026-12-23T00:37:28.413161+00:00 UTC
 
-- Portfolio value: USD 100,086.70
+- Portfolio value: USD 100,130.66
 - Cash: USD 80,000.00
-- Unrealized P&L: USD 86.70
+- Unrealized P&L: USD 130.66
 - Realized P&L: USD 0.00
-- Total return: 0.09%
+- Total return: 0.13%
 - Open positions: 2
-- Total P&L: USD +86.70
+- Total P&L: USD +130.66
 
 ## Latest signals
 | Symbol | Score | Signal | Bullish | Bearish | Neutral |
 |---|---:|---|---:|---:|---:|
 | AAPL | 30.83 | AVOID | 1 | 5 | 9 |
-| MSFT | 38.75 | AVOID | 2 | 4 | 9 |
+| MSFT | 50.5 | WATCH | 3 | 2 | 10 |
 | NVDA | 31.25 | AVOID | 3 | 7 | 5 |
 | AMZN | 75.0 | BUY | 9 | 1 | 5 |
 | GOOGL | 45.36 | AVOID | 4 | 3 | 8 |
 | META | 67.95 | BUY | 9 | 2 | 4 |
 | TSLA | 44.5 | AVOID | 3 | 2 | 10 |
 | AMD | 52.22 | WATCH | 6 | 3 | 6 |
-| NFLX | 58.57 | WATCH | 5 | 2 | 8 |
+| NFLX | 53.33 | WATCH | 4 | 2 | 9 |
 | RELIANCE | 39.72 | AVOID | 3 | 6 | 6 |
 | TCS | 48.75 | AVOID | 3 | 5 | 7 |
 | INFY | 51.79 | WATCH | 3 | 4 | 8 |
 | HDFCBANK | 64.75 | BUY | 8 | 2 | 5 |
 | SBIN | 41.07 | AVOID | 2 | 5 | 8 |
-| BTC-USD | 38.25 | AVOID | 3 | 7 | 5 |
-| ETH-USD | 52.19 | WATCH | 5 | 3 | 7 |
+| BTC-USD | 37.27 | AVOID | 3 | 8 | 4 |
+| ETH-USD | 50.83 | WATCH | 5 | 4 | 6 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| AMZN | 36.93444 | 270.75 | 272.06 | 255.19 | 324.90 | 10048.38 | +48.38 |
-| META | 13.73400 | 728.12 | 730.91 | 679.71 | 873.74 | 10038.32 | +38.32 |
+| AMZN | 36.93444 | 270.75 | 272.83 | 255.19 | 324.90 | 10076.82 | +76.82 |
+| META | 13.73400 | 728.12 | 732.04 | 679.71 | 873.74 | 10053.84 | +53.84 |
 
 ## Top daily gainers
+- BTC-USD: +5.31%
+- ETH-USD: +2.75%
 - INFY: +1.47%
-- META: +1.17%
-- BTC-USD: +1.09%
-- AMZN: +0.91%
-- NFLX: +0.40%
+- META: +1.32%
+- AMZN: +1.19%
 
 ## Top daily losers
-- AMD: -7.08%
-- NVDA: -4.58%
+- AMD: -5.80%
+- NVDA: -4.60%
 - SBIN: -2.61%
 - TCS: -1.03%
 - HDFCBANK: -0.91%
