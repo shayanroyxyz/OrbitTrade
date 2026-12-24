@@ -4,15 +4,15 @@
   "positions": {
     "AMZN": {
       "entry_price": 270.75,
-      "last_price": 273.239990234375,
+      "last_price": 274.2099914550781,
       "qty": 36.93444136657433,
-      "position_value": 10091.97,
+      "position_value": 10127.79,
       "allocation_pct": 10.0,
       "risk_budget": 1000.0,
       "stop_price": 255.1917541678097,
       "initial_stop_price": 255.1917541678097,
       "target_price": 324.9,
-      "high_watermark": 273.239990234375,
+      "high_watermark": 274.2099914550781,
       "atr": 7.779122916095147,
       "opened_at": "2026-12-22T14:56:55.356021+00:00",
       "orbit_score": 75.0,
@@ -22,15 +22,15 @@
     },
     "META": {
       "entry_price": 728.1199951171875,
-      "last_price": 730.219970703125,
+      "last_price": 736.8900146484375,
       "qty": 13.733999982228955,
-      "position_value": 10028.84,
+      "position_value": 10120.45,
       "allocation_pct": 10.0,
       "risk_budget": 1000.0,
       "stop_price": 679.7050795391052,
       "initial_stop_price": 679.7050795391052,
       "target_price": 873.743994140625,
-      "high_watermark": 732.0399780273438,
+      "high_watermark": 736.8900146484375,
       "atr": 24.207457789041143,
       "opened_at": "2026-12-22T14:56:55.356021+00:00",
       "orbit_score": 67.95,
@@ -40,15 +40,15 @@
     },
     "NFLX": {
       "entry_price": 63.06999969482422,
-      "last_price": 64.75,
+      "last_price": 65.58999633789062,
       "qty": 158.36521626326876,
-      "position_value": 10254.15,
+      "position_value": 10387.17,
       "allocation_pct": 10.0,
       "risk_budget": 998.81,
       "stop_price": 59.09081406123374,
       "initial_stop_price": 59.09081406123374,
       "target_price": 75.68399963378906,
-      "high_watermark": 64.75,
+      "high_watermark": 65.58999633789062,
       "trailing_active": false,
       "atr": 1.9895928167952386,
       "opened_at": "2026-12-23T06:32:27.113072+00:00",
@@ -111,6 +111,10 @@
     {
       "time": "2026-12-24T13:43:54.589947+00:00",
       "equity": 100386.86
+    },
+    {
+      "time": "2026-12-24T19:41:19.829099+00:00",
+      "equity": 100647.32
     }
   ],
   "created_at": "2026-12-22T14:24:49.801420+00:00",
