@@ -1,13 +1,13 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-24T11:35:48.604409+05:30 IST | 2026-12-24T06:05:48.604409+00:00 UTC
+Generated: 2026-12-24T19:14:25.326397+05:30 IST | 2026-12-24T13:44:25.326397+00:00 UTC
 
-- Portfolio value: USD 100,411.86
+- Portfolio value: USD 100,386.86
 - Cash: USD 70,011.91
-- Unrealized P&L: USD 411.86
+- Unrealized P&L: USD 386.86
 - Realized P&L: USD 0.00
-- Total return: 0.41%
+- Total return: 0.39%
 - Open positions: 3
-- Total P&L: USD +411.86
+- Total P&L: USD +386.86
 
 ## Latest signals
 | Symbol | Score | Signal | Bullish | Bearish | Neutral |
@@ -17,7 +17,7 @@ Generated: 2026-12-24T11:35:48.604409+05:30 IST | 2026-12-24T06:05:48.604409+00:
 | NVDA | 34.5 | AVOID | 4 | 6 | 5 |
 | AMZN | 76.5 | BUY | 9 | 1 | 5 |
 | GOOGL | 45.36 | AVOID | 4 | 3 | 8 |
-| META | 66.59 | BUY | 9 | 2 | 4 |
+| META | 60.45 | WATCH | 8 | 3 | 4 |
 | TSLA | 44.5 | AVOID | 3 | 2 | 10 |
 | AMD | 57.5 | WATCH | 5 | 2 | 8 |
 | NFLX | 59.72 | WATCH | 6 | 3 | 6 |
@@ -26,29 +26,29 @@ Generated: 2026-12-24T11:35:48.604409+05:30 IST | 2026-12-24T06:05:48.604409+00:
 | INFY | 25.0 | AVOID | 1 | 7 | 7 |
 | HDFCBANK | 62.19 | BUY | 5 | 3 | 7 |
 | SBIN | 33.21 | AVOID | 1 | 6 | 8 |
-| BTC-USD | 40.83 | AVOID | 4 | 5 | 6 |
-| ETH-USD | 52.19 | WATCH | 5 | 3 | 7 |
+| BTC-USD | 44.06 | AVOID | 4 | 4 | 7 |
+| ETH-USD | 53.33 | WATCH | 6 | 3 | 6 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | AMZN | 36.93444 | 270.75 | 273.24 | 255.19 | 324.90 | 10091.97 | +91.97 |
-| META | 13.73400 | 728.12 | 732.04 | 679.71 | 873.74 | 10053.84 | +53.84 |
+| META | 13.73400 | 728.12 | 730.22 | 679.71 | 873.74 | 10028.84 | +28.84 |
 | NFLX | 158.36522 | 63.07 | 64.75 | 59.09 | 75.68 | 10254.15 | +266.05 |
 
 ## Top daily gainers
 - NVDA: +4.36%
+- BTC-USD: +3.46%
+- ETH-USD: +3.00%
 - AMD: +2.52%
 - NFLX: +2.45%
-- META: +1.32%
-- TSLA: +0.47%
 
 ## Top daily losers
-- INFY: -1.80%
-- TCS: -0.80%
-- BTC-USD: -0.58%
-- HDFCBANK: -0.57%
-- RELIANCE: -0.56%
+- INFY: -2.03%
+- TCS: -1.00%
+- HDFCBANK: -0.60%
+- RELIANCE: -0.50%
+- META: -0.25%
 
 ## Insider warning flags
 - WARNING: AAPL cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.
