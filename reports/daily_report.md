@@ -1,23 +1,23 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-24T01:43:29.955482+05:30 IST | 2026-12-23T20:13:29.955482+00:00 UTC
+Generated: 2026-12-24T05:55:44.180555+05:30 IST | 2026-12-24T00:25:44.180555+00:00 UTC
 
-- Portfolio value: USD 100,326.12
+- Portfolio value: USD 100,386.86
 - Cash: USD 70,011.91
-- Unrealized P&L: USD 326.12
+- Unrealized P&L: USD 386.86
 - Realized P&L: USD 0.00
-- Total return: 0.33%
+- Total return: 0.39%
 - Open positions: 3
-- Total P&L: USD +326.12
+- Total P&L: USD +386.86
 
 ## Latest signals
 | Symbol | Score | Signal | Bullish | Bearish | Neutral |
 |---|---:|---|---:|---:|---:|
-| AAPL | 36.79 | AVOID | 2 | 5 | 8 |
+| AAPL | 36.25 | AVOID | 2 | 6 | 7 |
 | MSFT | 50.5 | WATCH | 3 | 2 | 10 |
 | NVDA | 36.94 | AVOID | 4 | 5 | 6 |
 | AMZN | 75.0 | BUY | 9 | 1 | 5 |
 | GOOGL | 45.36 | AVOID | 4 | 3 | 8 |
-| META | 67.95 | BUY | 9 | 2 | 4 |
+| META | 66.59 | BUY | 9 | 2 | 4 |
 | TSLA | 44.5 | AVOID | 3 | 2 | 10 |
 | AMD | 51.88 | WATCH | 5 | 3 | 7 |
 | NFLX | 59.69 | WATCH | 5 | 3 | 7 |
@@ -32,27 +32,28 @@ Generated: 2026-12-24T01:43:29.955482+05:30 IST | 2026-12-23T20:13:29.955482+00:
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| AMZN | 36.93444 | 270.75 | 272.68 | 255.19 | 324.90 | 10071.47 | +71.47 |
-| META | 13.73400 | 728.12 | 730.41 | 679.71 | 873.74 | 10031.52 | +31.52 |
-| NFLX | 158.36522 | 63.07 | 64.48 | 59.09 | 75.68 | 10211.23 | +223.14 |
+| AMZN | 36.93444 | 270.75 | 273.24 | 255.19 | 324.90 | 10091.97 | +91.97 |
+| META | 13.73400 | 728.12 | 730.22 | 679.71 | 873.74 | 10028.84 | +28.84 |
+| NFLX | 158.36522 | 63.07 | 64.75 | 59.09 | 75.68 | 10254.15 | +266.05 |
 
 ## Top daily gainers
-- NFLX: +2.23%
-- AMZN: +1.14%
-- META: +1.10%
+- NFLX: +2.66%
+- AMZN: +1.34%
+- META: +1.07%
 - TCS: +0.77%
-- TSLA: +0.46%
+- TSLA: +0.63%
 
 ## Top daily losers
-- AMD: -4.77%
-- BTC-USD: -1.97%
-- ETH-USD: -1.96%
-- NVDA: -1.16%
+- AMD: -3.43%
+- BTC-USD: -1.95%
+- ETH-USD: -1.01%
+- NVDA: -0.45%
 - HDFCBANK: -0.43%
 
 ## Insider warning flags
+- WARNING: AAPL cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.
 - WARNING: NVDA cluster selling (6 sells, 0 buys); position unchanged by warning-only rule.
-- WARNING: META cluster selling (4 sells, 0 buys); position unchanged by warning-only rule.
+- WARNING: META cluster selling (8 sells, 0 buys); position unchanged by warning-only rule.
 - WARNING: AMD cluster selling (12 sells, 0 buys); position unchanged by warning-only rule.
 
 ## Recent Form 4 activity

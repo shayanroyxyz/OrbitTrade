@@ -1,12 +1,12 @@
 # OrbitTrade Backtest Report
 
 - Period: 365 days
-- Total return: -70.93%
-- Max drawdown: -78.73%
+- Total return: -70.84%
+- Max drawdown: -79.03%
 - Approx. Sharpe: -1.34
-- Win rate: 26.88%
+- Win rate: 26.60%
 - Profit factor: 0.8
-- Trades: 93
+- Trades: 94
 
 Method: EMA50/EMA200 trend + RSI>52 entry; EMA/RSI/8% stop/20% target exit; equal-weight trade compounding; 0.1% slippage per side. This is a benchmark, not a strategy-module portfolio backtest.
 
