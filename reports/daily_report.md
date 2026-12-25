@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-25T09:16:25.287546+05:30 IST | 2026-12-25T03:46:25.287546+00:00 UTC
+Generated: 2026-12-25T16:44:32.997884+05:30 IST | 2026-12-25T11:14:32.997884+00:00 UTC
 
 - Portfolio value: USD 100,647.32
 - Cash: USD 70,011.91
@@ -27,7 +27,7 @@ Generated: 2026-12-25T09:16:25.287546+05:30 IST | 2026-12-25T03:46:25.287546+00:
 | HDFCBANK | 62.19 | BUY | 5 | 3 | 7 |
 | SBIN | 33.21 | AVOID | 1 | 6 | 8 |
 | BTC-USD | 44.06 | AVOID | 4 | 4 | 7 |
-| ETH-USD | 53.33 | WATCH | 6 | 3 | 6 |
+| ETH-USD | 68.06 | WATCH | 8 | 1 | 6 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
@@ -37,8 +37,8 @@ Generated: 2026-12-25T09:16:25.287546+05:30 IST | 2026-12-25T03:46:25.287546+00:
 | NFLX | 158.36522 | 63.07 | 65.59 | 59.09 | 75.68 | 10387.17 | +399.08 |
 
 ## Top daily gainers
-- BTC-USD: +5.05%
-- ETH-USD: +2.60%
+- ETH-USD: +2.96%
+- BTC-USD: +1.89%
 - MSFT: +1.40%
 - NFLX: +1.30%
 - GOOGL: +1.21%
