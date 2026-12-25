@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-25T05:17:10.585339+05:30 IST | 2026-12-24T23:47:10.585339+00:00 UTC
+Generated: 2026-12-25T09:16:25.287546+05:30 IST | 2026-12-25T03:46:25.287546+00:00 UTC
 
 - Portfolio value: USD 100,647.32
 - Cash: USD 70,011.91
@@ -21,10 +21,10 @@ Generated: 2026-12-25T05:17:10.585339+05:30 IST | 2026-12-24T23:47:10.585339+00:
 | TSLA | 44.5 | AVOID | 3 | 2 | 10 |
 | AMD | 57.19 | WATCH | 6 | 2 | 7 |
 | NFLX | 67.22 | BUY | 7 | 2 | 6 |
-| RELIANCE | 34.38 | AVOID | 2 | 6 | 7 |
+| RELIANCE | 35.62 | AVOID | 2 | 6 | 7 |
 | TCS | 32.92 | AVOID | 1 | 5 | 9 |
-| INFY | 35.62 | AVOID | 2 | 6 | 7 |
-| HDFCBANK | 62.5 | BUY | 6 | 3 | 6 |
+| INFY | 25.0 | AVOID | 1 | 7 | 7 |
+| HDFCBANK | 62.19 | BUY | 5 | 3 | 7 |
 | SBIN | 33.21 | AVOID | 1 | 6 | 8 |
 | BTC-USD | 44.06 | AVOID | 4 | 4 | 7 |
 | ETH-USD | 53.33 | WATCH | 6 | 3 | 6 |
@@ -37,18 +37,18 @@ Generated: 2026-12-25T05:17:10.585339+05:30 IST | 2026-12-24T23:47:10.585339+00:
 | NFLX | 158.36522 | 63.07 | 65.59 | 59.09 | 75.68 | 10387.17 | +399.08 |
 
 ## Top daily gainers
-- BTC-USD: +4.82%
-- ETH-USD: +2.45%
+- BTC-USD: +5.05%
+- ETH-USD: +2.60%
 - MSFT: +1.40%
 - NFLX: +1.30%
 - GOOGL: +1.21%
 
 ## Top daily losers
+- INFY: -2.03%
 - AMD: -1.34%
-- TCS: -1.30%
-- INFY: -1.08%
-- TSLA: -0.13%
-- RELIANCE: +0.00%
+- TCS: -1.00%
+- HDFCBANK: -0.60%
+- RELIANCE: -0.50%
 
 ## Insider warning flags
 - WARNING: AAPL cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.
