@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-25T23:15:57.727196+05:30 IST | 2026-12-25T17:45:57.727196+00:00 UTC
+Generated: 2026-12-26T03:47:46.855911+05:30 IST | 2026-12-25T22:17:46.855911+00:00 UTC
 
 - Portfolio value: USD 100,647.32
 - Cash: USD 70,011.91
@@ -27,7 +27,7 @@ Generated: 2026-12-25T23:15:57.727196+05:30 IST | 2026-12-25T17:45:57.727196+00:
 | HDFCBANK | 62.19 | BUY | 5 | 3 | 7 |
 | SBIN | 33.21 | AVOID | 1 | 6 | 8 |
 | BTC-USD | 44.06 | AVOID | 4 | 4 | 7 |
-| ETH-USD | 59.44 | WATCH | 7 | 2 | 6 |
+| ETH-USD | 65.31 | WATCH | 7 | 1 | 7 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
@@ -37,11 +37,11 @@ Generated: 2026-12-25T23:15:57.727196+05:30 IST | 2026-12-25T17:45:57.727196+00:
 | NFLX | 158.36522 | 63.07 | 65.59 | 59.09 | 75.68 | 10387.17 | +399.08 |
 
 ## Top daily gainers
+- ETH-USD: +2.40%
+- BTC-USD: +1.81%
 - MSFT: +1.40%
 - NFLX: +1.30%
 - GOOGL: +1.21%
-- AAPL: +0.95%
-- META: +0.91%
 
 ## Top daily losers
 - INFY: -2.03%
@@ -54,7 +54,7 @@ Generated: 2026-12-25T23:15:57.727196+05:30 IST | 2026-12-25T17:45:57.727196+00:
 - WARNING: AAPL cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.
 - WARNING: NVDA cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.
 - WARNING: META cluster selling (8 sells, 0 buys); position unchanged by warning-only rule.
-- WARNING: AMD cluster selling (12 sells, 0 buys); position unchanged by warning-only rule.
+- WARNING: AMD cluster selling (11 sells, 0 buys); position unchanged by warning-only rule.
 
 ## Recent Form 4 activity
 | Symbol | Insider | Side | Shares | Price | Filing |
