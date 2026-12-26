@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-26T14:36:11.509862+05:30 IST | 2026-12-26T09:06:11.509862+00:00 UTC
+Generated: 2026-12-26T20:54:44.745669+05:30 IST | 2026-12-26T15:24:44.745669+00:00 UTC
 
 - Portfolio value: USD 100,647.32
 - Cash: USD 70,011.91
@@ -26,7 +26,7 @@ Generated: 2026-12-26T14:36:11.509862+05:30 IST | 2026-12-26T09:06:11.509862+00:
 | INFY | 25.0 | AVOID | 1 | 7 | 7 |
 | HDFCBANK | 62.19 | BUY | 5 | 3 | 7 |
 | SBIN | 33.21 | AVOID | 1 | 6 | 8 |
-| BTC-USD | 43.75 | AVOID | 4 | 4 | 7 |
+| BTC-USD | 47.86 | AVOID | 4 | 3 | 8 |
 | ETH-USD | 65.31 | WATCH | 7 | 1 | 7 |
 
 ## Open positions
@@ -45,10 +45,10 @@ Generated: 2026-12-26T14:36:11.509862+05:30 IST | 2026-12-26T09:06:11.509862+00:
 
 ## Top daily losers
 - INFY: -2.03%
-- BTC-USD: -1.56%
-- ETH-USD: -1.36%
 - AMD: -1.34%
 - TCS: -1.00%
+- BTC-USD: -0.93%
+- ETH-USD: -0.61%
 
 ## Insider warning flags
 - WARNING: AAPL cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.
