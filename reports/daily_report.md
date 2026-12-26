@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-27T01:01:18.346037+05:30 IST | 2026-12-26T19:31:18.346037+00:00 UTC
+Generated: 2026-12-27T04:30:27.514373+05:30 IST | 2026-12-26T23:00:27.514373+00:00 UTC
 
 - Portfolio value: USD 100,647.32
 - Cash: USD 70,011.91
@@ -46,9 +46,9 @@ Generated: 2026-12-27T01:01:18.346037+05:30 IST | 2026-12-26T19:31:18.346037+00:
 ## Top daily losers
 - INFY: -2.03%
 - AMD: -1.34%
+- BTC-USD: -1.28%
 - TCS: -1.00%
-- BTC-USD: -0.82%
-- HDFCBANK: -0.60%
+- ETH-USD: -0.82%
 
 ## Insider warning flags
 - WARNING: AAPL cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.
