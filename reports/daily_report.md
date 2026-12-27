@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-27T07:49:58.162666+05:30 IST | 2026-12-27T02:19:58.162666+00:00 UTC
+Generated: 2026-12-27T14:35:41.502728+05:30 IST | 2026-12-27T09:05:41.502728+00:00 UTC
 
 - Portfolio value: USD 100,647.32
 - Cash: USD 70,011.91
@@ -26,8 +26,8 @@ Generated: 2026-12-27T07:49:58.162666+05:30 IST | 2026-12-27T02:19:58.162666+00:
 | INFY | 25.0 | AVOID | 1 | 7 | 7 |
 | HDFCBANK | 62.19 | BUY | 5 | 3 | 7 |
 | SBIN | 33.21 | AVOID | 1 | 6 | 8 |
-| BTC-USD | 43.75 | AVOID | 4 | 4 | 7 |
-| ETH-USD | 65.31 | WATCH | 7 | 1 | 7 |
+| BTC-USD | 52.19 | WATCH | 5 | 3 | 7 |
+| ETH-USD | 63.12 | WATCH | 7 | 1 | 7 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
@@ -40,15 +40,15 @@ Generated: 2026-12-27T07:49:58.162666+05:30 IST | 2026-12-27T02:19:58.162666+00:
 - MSFT: +1.40%
 - NFLX: +1.30%
 - GOOGL: +1.21%
+- ETH-USD: +1.14%
 - AAPL: +0.95%
-- META: +0.91%
 
 ## Top daily losers
 - INFY: -2.03%
-- BTC-USD: -1.44%
 - AMD: -1.34%
 - TCS: -1.00%
-- ETH-USD: -0.78%
+- HDFCBANK: -0.60%
+- RELIANCE: -0.50%
 
 ## Insider warning flags
 - WARNING: AAPL cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.
