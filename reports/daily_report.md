@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-27T14:35:41.502728+05:30 IST | 2026-12-27T09:05:41.502728+00:00 UTC
+Generated: 2026-12-27T21:35:38.196925+05:30 IST | 2026-12-27T16:05:38.196925+00:00 UTC
 
 - Portfolio value: USD 100,647.32
 - Cash: USD 70,011.91
@@ -38,10 +38,10 @@ Generated: 2026-12-27T14:35:41.502728+05:30 IST | 2026-12-27T09:05:41.502728+00:
 
 ## Top daily gainers
 - MSFT: +1.40%
+- BTC-USD: +1.38%
+- ETH-USD: +1.37%
 - NFLX: +1.30%
 - GOOGL: +1.21%
-- ETH-USD: +1.14%
-- AAPL: +0.95%
 
 ## Top daily losers
 - INFY: -2.03%
