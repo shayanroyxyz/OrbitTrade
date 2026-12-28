@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-28T05:45:56.964702+05:30 IST | 2026-12-28T00:15:56.964702+00:00 UTC
+Generated: 2026-12-28T12:36:57.225173+05:30 IST | 2026-12-28T07:06:57.225173+00:00 UTC
 
 - Portfolio value: USD 100,647.32
 - Cash: USD 70,011.91
@@ -22,12 +22,12 @@ Generated: 2026-12-28T05:45:56.964702+05:30 IST | 2026-12-28T00:15:56.964702+00:
 | AMD | 57.19 | WATCH | 6 | 2 | 7 |
 | NFLX | 67.22 | BUY | 7 | 2 | 6 |
 | RELIANCE | 35.62 | AVOID | 2 | 6 | 7 |
-| TCS | 32.92 | AVOID | 1 | 5 | 9 |
-| INFY | 25.0 | AVOID | 1 | 7 | 7 |
-| HDFCBANK | 62.19 | BUY | 5 | 3 | 7 |
-| SBIN | 33.21 | AVOID | 1 | 6 | 8 |
+| TCS | 26.67 | AVOID | 0 | 6 | 9 |
+| INFY | 28.33 | AVOID | 1 | 5 | 9 |
+| HDFCBANK | 51.07 | WATCH | 3 | 4 | 8 |
+| SBIN | 32.5 | AVOID | 1 | 5 | 9 |
 | BTC-USD | 44.5 | AVOID | 5 | 5 | 5 |
-| ETH-USD | 57.5 | WATCH | 7 | 2 | 6 |
+| ETH-USD | 56.88 | WATCH | 6 | 2 | 7 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
@@ -44,11 +44,11 @@ Generated: 2026-12-28T05:45:56.964702+05:30 IST | 2026-12-28T00:15:56.964702+00:
 - META: +0.91%
 
 ## Top daily losers
-- INFY: -2.03%
+- ETH-USD: -2.01%
+- BTC-USD: -1.88%
 - AMD: -1.34%
-- TCS: -1.00%
-- HDFCBANK: -0.60%
-- BTC-USD: -0.51%
+- HDFCBANK: -0.54%
+- TSLA: -0.13%
 
 ## Insider warning flags
 - WARNING: AAPL cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.
