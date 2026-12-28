@@ -1,54 +1,54 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-28T12:36:57.225173+05:30 IST | 2026-12-28T07:06:57.225173+00:00 UTC
+Generated: 2026-12-28T23:12:39.490887+05:30 IST | 2026-12-28T17:42:39.490887+00:00 UTC
 
-- Portfolio value: USD 100,647.32
+- Portfolio value: USD 100,378.01
 - Cash: USD 70,011.91
-- Unrealized P&L: USD 647.32
+- Unrealized P&L: USD 378.01
 - Realized P&L: USD 0.00
-- Total return: 0.65%
+- Total return: 0.38%
 - Open positions: 3
-- Total P&L: USD +647.32
+- Total P&L: USD +378.01
 
 ## Latest signals
 | Symbol | Score | Signal | Bullish | Bearish | Neutral |
 |---|---:|---|---:|---:|---:|
-| AAPL | 47.14 | AVOID | 4 | 3 | 8 |
-| MSFT | 54.17 | WATCH | 4 | 2 | 9 |
-| NVDA | 38.61 | AVOID | 4 | 5 | 6 |
-| AMZN | 75.0 | BUY | 9 | 1 | 5 |
-| GOOGL | 50.83 | WATCH | 4 | 2 | 9 |
-| META | 64.38 | BUY | 9 | 3 | 3 |
-| TSLA | 44.5 | AVOID | 3 | 2 | 10 |
+| AAPL | 45.36 | AVOID | 4 | 3 | 8 |
+| MSFT | 53.33 | WATCH | 4 | 2 | 9 |
+| NVDA | 41.25 | AVOID | 4 | 4 | 7 |
+| AMZN | 65.83 | BUY | 7 | 2 | 6 |
+| GOOGL | 42.86 | AVOID | 4 | 3 | 8 |
+| META | 64.55 | BUY | 8 | 3 | 4 |
+| TSLA | 44.0 | AVOID | 3 | 2 | 10 |
 | AMD | 57.19 | WATCH | 6 | 2 | 7 |
-| NFLX | 67.22 | BUY | 7 | 2 | 6 |
-| RELIANCE | 35.62 | AVOID | 2 | 6 | 7 |
-| TCS | 26.67 | AVOID | 0 | 6 | 9 |
-| INFY | 28.33 | AVOID | 1 | 5 | 9 |
-| HDFCBANK | 51.07 | WATCH | 3 | 4 | 8 |
-| SBIN | 32.5 | AVOID | 1 | 5 | 9 |
-| BTC-USD | 44.5 | AVOID | 5 | 5 | 5 |
-| ETH-USD | 56.88 | WATCH | 6 | 2 | 7 |
+| NFLX | 49.64 | AVOID | 4 | 3 | 8 |
+| RELIANCE | 40.28 | AVOID | 3 | 6 | 6 |
+| TCS | 30.71 | AVOID | 1 | 6 | 8 |
+| INFY | 26.25 | AVOID | 0 | 6 | 9 |
+| HDFCBANK | 55.31 | WATCH | 4 | 4 | 7 |
+| SBIN | 48.57 | AVOID | 3 | 4 | 8 |
+| BTC-USD | 46.39 | AVOID | 4 | 5 | 6 |
+| ETH-USD | 54.38 | WATCH | 5 | 3 | 7 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| AMZN | 36.93444 | 270.75 | 274.21 | 255.19 | 324.90 | 10127.79 | +127.79 |
-| META | 13.73400 | 728.12 | 736.89 | 679.71 | 873.74 | 10120.45 | +120.45 |
-| NFLX | 158.36522 | 63.07 | 65.59 | 59.09 | 75.68 | 10387.17 | +399.08 |
+| AMZN | 36.93444 | 270.75 | 273.50 | 255.19 | 324.90 | 10101.57 | +101.57 |
+| META | 13.73400 | 728.12 | 728.43 | 679.71 | 873.74 | 10004.26 | +4.26 |
+| NFLX | 158.36522 | 63.07 | 64.79 | 59.09 | 75.68 | 10260.28 | +272.18 |
 
 ## Top daily gainers
-- MSFT: +1.40%
-- NFLX: +1.30%
-- GOOGL: +1.21%
-- AAPL: +0.95%
-- META: +0.91%
+- INFY: +0.90%
+- SBIN: +0.90%
+- TCS: +0.71%
+- RELIANCE: +0.13%
+- AMZN: -0.26%
 
 ## Top daily losers
-- ETH-USD: -2.01%
-- BTC-USD: -1.88%
-- AMD: -1.34%
-- HDFCBANK: -0.54%
-- TSLA: -0.13%
+- TSLA: -2.74%
+- ETH-USD: -2.19%
+- AMD: -2.18%
+- BTC-USD: -1.36%
+- NVDA: -1.24%
 
 ## Insider warning flags
 - WARNING: AAPL cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.

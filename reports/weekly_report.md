@@ -1,5 +1,5 @@
 # OrbitTrade Weekly Report
-Generated: 2026-12-28T12:36:57.225173+05:30
+Generated: 2026-12-28T23:12:39.490887+05:30
 
 - Closed trades, 7d: 0
 - Win rate: n/a
