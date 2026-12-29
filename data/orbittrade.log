@@ -2010,3 +2010,59 @@ UnboundLocalError: cannot access local variable 'atomic_write_json' where it is 
 2026-12-29 22:17:14 | INFO | src.engine.portfolio | DUPLICATE_BLOCK META already has an open virtual position
 2026-12-29 22:17:14 | INFO | src.engine.report | Reports and dashboard JSON generated
 2026-12-29 22:17:14 | INFO | orbittrade.main | Run complete: fetched=16 failed=0 signals=16 positions=3
+2026-12-30 04:01:45 | INFO | orbittrade.main | OrbitTrade multi-agent run started; virtual-only; symbols=16
+2026-12-30 04:02:25 | WARNING | src.fetchers.price_fetcher | AAPL fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=aapl.us&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0e95b0990>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:02:25 | INFO | src.fetchers.price_fetcher | Fetched AAPL: 501 bars from yahoo
+2026-12-30 04:03:06 | WARNING | src.fetchers.price_fetcher | MSFT fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=msft.us&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da7ab850>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:03:06 | INFO | src.fetchers.price_fetcher | Fetched MSFT: 501 bars from yahoo
+2026-12-30 04:03:46 | WARNING | src.fetchers.price_fetcher | NVDA fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=nvda.us&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0dc5c2d50>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:03:47 | INFO | src.fetchers.price_fetcher | Fetched NVDA: 501 bars from yahoo
+2026-12-30 04:04:27 | WARNING | src.fetchers.price_fetcher | AMZN fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=amzn.us&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da7aa150>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:04:27 | INFO | src.fetchers.price_fetcher | Fetched AMZN: 501 bars from yahoo
+2026-12-30 04:05:07 | WARNING | src.fetchers.price_fetcher | GOOGL fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=googl.us&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da7aa8d0>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:05:08 | INFO | src.fetchers.price_fetcher | Fetched GOOGL: 501 bars from yahoo
+2026-12-30 04:05:48 | WARNING | src.fetchers.price_fetcher | META fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=meta.us&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da7ab390>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:05:48 | INFO | src.fetchers.price_fetcher | Fetched META: 501 bars from yahoo
+2026-12-30 04:06:28 | WARNING | src.fetchers.price_fetcher | TSLA fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=tsla.us&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da5bf3d0>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:06:29 | INFO | src.fetchers.price_fetcher | Fetched TSLA: 501 bars from yahoo
+2026-12-30 04:07:09 | WARNING | src.fetchers.price_fetcher | AMD fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=amd.us&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da780550>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:07:09 | INFO | src.fetchers.price_fetcher | Fetched AMD: 501 bars from yahoo
+2026-12-30 04:07:49 | WARNING | src.fetchers.price_fetcher | NFLX fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=nflx.us&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da786890>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:07:50 | INFO | src.fetchers.price_fetcher | Fetched NFLX: 501 bars from yahoo
+2026-12-30 04:08:30 | WARNING | src.fetchers.price_fetcher | RELIANCE fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=reliance.in&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da784510>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:08:30 | INFO | src.fetchers.price_fetcher | Fetched RELIANCE: 494 bars from yahoo
+2026-12-30 04:09:10 | WARNING | src.fetchers.price_fetcher | TCS fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=tcs.in&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da5c6790>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:09:11 | INFO | src.fetchers.price_fetcher | Fetched TCS: 494 bars from yahoo
+2026-12-30 04:09:51 | WARNING | src.fetchers.price_fetcher | INFY fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=infy.in&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da785c10>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:09:51 | INFO | src.fetchers.price_fetcher | Fetched INFY: 494 bars from yahoo
+2026-12-30 04:10:32 | WARNING | src.fetchers.price_fetcher | HDFCBANK fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=hdfcbank.in&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da5ca910>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:10:32 | INFO | src.fetchers.price_fetcher | Fetched HDFCBANK: 494 bars from yahoo
+2026-12-30 04:11:12 | WARNING | src.fetchers.price_fetcher | SBIN fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=sbin.in&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da784510>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:11:12 | INFO | src.fetchers.price_fetcher | Fetched SBIN: 494 bars from yahoo
+2026-12-30 04:11:53 | WARNING | src.fetchers.price_fetcher | BTC-USD fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=btc-usd&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da7835d0>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:11:53 | INFO | src.fetchers.price_fetcher | Fetched BTC-USD: 731 bars from yahoo
+2026-12-30 04:12:33 | WARNING | src.fetchers.price_fetcher | ETH-USD fetch failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=eth-usd&i=d&d1=20241020&d2=20261229 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7ff0da742e10>, 'Connection to stooq.com timed out. (connect timeout=20)'))
+2026-12-30 04:12:34 | INFO | src.fetchers.price_fetcher | Fetched ETH-USD: 731 bars from yahoo
+2026-12-30 04:12:35 | INFO | src.fetchers.sec_fetcher | SEC Form 4: AAPL returned 7 open-market records
+2026-12-30 04:12:41 | INFO | src.fetchers.sec_fetcher | SEC Form 4: MSFT returned 0 open-market records
+2026-12-30 04:12:44 | INFO | src.fetchers.sec_fetcher | SEC Form 4: NVDA returned 7 open-market records
+2026-12-30 04:12:44 | INFO | src.fetchers.sec_fetcher | SEC Form 4: AMZN returned 1 open-market records
+2026-12-30 04:12:49 | INFO | src.fetchers.sec_fetcher | SEC Form 4: GOOGL returned 1 open-market records
+2026-12-30 04:12:50 | INFO | src.fetchers.sec_fetcher | SEC Form 4: META returned 20 open-market records
+2026-12-30 04:12:51 | INFO | src.fetchers.sec_fetcher | SEC Form 4: TSLA returned 3 open-market records
+2026-12-30 04:12:52 | INFO | src.fetchers.sec_fetcher | SEC Form 4: AMD returned 12 open-market records
+2026-12-30 04:12:54 | INFO | src.fetchers.sec_fetcher | SEC Form 4: NFLX returned 0 open-market records
+2026-12-30 04:12:54 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for RELIANCE
+2026-12-30 04:12:54 | INFO | src.fetchers.sec_fetcher | SEC Form 4: RELIANCE returned 0 open-market records
+2026-12-30 04:12:54 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for TCS
+2026-12-30 04:12:54 | INFO | src.fetchers.sec_fetcher | SEC Form 4: TCS returned 0 open-market records
+2026-12-30 04:12:54 | INFO | src.fetchers.sec_fetcher | SEC Form 4: INFY returned 0 open-market records
+2026-12-30 04:12:54 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for HDFCBANK
+2026-12-30 04:12:54 | INFO | src.fetchers.sec_fetcher | SEC Form 4: HDFCBANK returned 0 open-market records
+2026-12-30 04:12:54 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for SBIN
+2026-12-30 04:12:54 | INFO | src.fetchers.sec_fetcher | SEC Form 4: SBIN returned 0 open-market records
+2026-12-30 04:12:54 | INFO | src.engine.portfolio | DUPLICATE_BLOCK AMZN already has an open virtual position
+2026-12-30 04:12:54 | INFO | src.engine.portfolio | DUPLICATE_BLOCK META already has an open virtual position
+2026-12-30 04:12:54 | INFO | src.engine.portfolio | Opened virtual AMD qty 20.97290 at 476.95; cost 10003.02; risk 1000.30
+2026-12-30 04:12:55 | INFO | src.engine.report | Reports and dashboard JSON generated
+2026-12-30 04:12:55 | INFO | orbittrade.main | Run complete: fetched=16 failed=0 signals=16 positions=4
