@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-28T23:12:39.490887+05:30 IST | 2026-12-28T17:42:39.490887+00:00 UTC
+Generated: 2026-12-29T06:49:46.029899+05:30 IST | 2026-12-29T01:19:46.029899+00:00 UTC
 
 - Portfolio value: USD 100,378.01
 - Cash: USD 70,011.91
@@ -12,22 +12,8 @@ Generated: 2026-12-28T23:12:39.490887+05:30 IST | 2026-12-28T17:42:39.490887+00:
 ## Latest signals
 | Symbol | Score | Signal | Bullish | Bearish | Neutral |
 |---|---:|---|---:|---:|---:|
-| AAPL | 45.36 | AVOID | 4 | 3 | 8 |
-| MSFT | 53.33 | WATCH | 4 | 2 | 9 |
-| NVDA | 41.25 | AVOID | 4 | 4 | 7 |
-| AMZN | 65.83 | BUY | 7 | 2 | 6 |
-| GOOGL | 42.86 | AVOID | 4 | 3 | 8 |
-| META | 64.55 | BUY | 8 | 3 | 4 |
-| TSLA | 44.0 | AVOID | 3 | 2 | 10 |
-| AMD | 57.19 | WATCH | 6 | 2 | 7 |
-| NFLX | 49.64 | AVOID | 4 | 3 | 8 |
-| RELIANCE | 40.28 | AVOID | 3 | 6 | 6 |
-| TCS | 30.71 | AVOID | 1 | 6 | 8 |
-| INFY | 26.25 | AVOID | 0 | 6 | 9 |
-| HDFCBANK | 55.31 | WATCH | 4 | 4 | 7 |
-| SBIN | 48.57 | AVOID | 3 | 4 | 8 |
-| BTC-USD | 46.39 | AVOID | 4 | 5 | 6 |
-| ETH-USD | 54.38 | WATCH | 5 | 3 | 7 |
+| BTC-USD | 50.31 | WATCH | 4 | 4 | 7 |
+| ETH-USD | 57.81 | WATCH | 6 | 2 | 7 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
@@ -37,24 +23,17 @@ Generated: 2026-12-28T23:12:39.490887+05:30 IST | 2026-12-28T17:42:39.490887+00:
 | NFLX | 158.36522 | 63.07 | 64.79 | 59.09 | 75.68 | 10260.28 | +272.18 |
 
 ## Top daily gainers
-- INFY: +0.90%
-- SBIN: +0.90%
-- TCS: +0.71%
-- RELIANCE: +0.13%
-- AMZN: -0.26%
+- ETH-USD: -0.01%
+- BTC-USD: -0.32%
 
 ## Top daily losers
-- TSLA: -2.74%
-- ETH-USD: -2.19%
-- AMD: -2.18%
-- BTC-USD: -1.36%
-- NVDA: -1.24%
+- BTC-USD: -0.32%
+- ETH-USD: -0.01%
 
 ## Insider warning flags
 - WARNING: AAPL cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.
-- WARNING: NVDA cluster selling (3 sells, 0 buys); position unchanged by warning-only rule.
-- WARNING: META cluster selling (8 sells, 0 buys); position unchanged by warning-only rule.
 - WARNING: AMD cluster selling (11 sells, 0 buys); position unchanged by warning-only rule.
+- WARNING: META cluster selling (4 sells, 0 buys); position unchanged by warning-only rule.
 
 ## Recent Form 4 activity
 | Symbol | Insider | Side | Shares | Price | Filing |
