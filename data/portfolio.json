@@ -1,12 +1,12 @@
 {
   "initial_capital": 100000.0,
-  "cash": 60008.88166425882,
+  "cash": 40092.34497939532,
   "positions": {
     "AMZN": {
       "entry_price": 270.75,
-      "last_price": 273.989990234375,
+      "last_price": 272.1256103515625,
       "qty": 36.93444136657433,
-      "position_value": 10119.67,
+      "position_value": 10050.81,
       "allocation_pct": 10.0,
       "risk_budget": 1000.0,
       "stop_price": 255.1917541678097,
@@ -22,9 +22,9 @@
     },
     "META": {
       "entry_price": 728.1199951171875,
-      "last_price": 722.0700073242188,
+      "last_price": 704.52001953125,
       "qty": 13.733999982228955,
-      "position_value": 9916.91,
+      "position_value": 9675.88,
       "allocation_pct": 10.0,
       "risk_budget": 1000.0,
       "stop_price": 679.7050795391052,
@@ -40,9 +40,9 @@
     },
     "NFLX": {
       "entry_price": 63.06999969482422,
-      "last_price": 63.02999877929688,
+      "last_price": 62.70500183105469,
       "qty": 158.36521626326876,
-      "position_value": 9981.76,
+      "position_value": 9930.29,
       "allocation_pct": 10.0,
       "risk_budget": 998.81,
       "stop_price": 59.09081406123374,
@@ -59,9 +59,9 @@
     },
     "AMD": {
       "entry_price": 476.9500122070313,
-      "last_price": 476.9500122070313,
+      "last_price": 472.8399963378906,
       "qty": 20.972898497388023,
-      "position_value": 10003.02,
+      "position_value": 9916.83,
       "allocation_pct": 10.0,
       "risk_budget": 1000.3,
       "stop_price": 438.7940112304688,
@@ -74,6 +74,44 @@
       "orbit_score": 63.57,
       "strategy_name": "supertrend",
       "reason": "Score 63.57; bullish 6, bearish 1, neutral 8, no-data 0.",
+      "trade_mode": "BUY"
+    },
+    "MSFT": {
+      "entry_price": 461.6099853515625,
+      "last_price": 461.6099853515625,
+      "qty": 21.572904959686976,
+      "position_value": 9958.27,
+      "allocation_pct": 10.0,
+      "risk_budget": 995.83,
+      "stop_price": 437.31039828770633,
+      "initial_stop_price": 437.31039828770633,
+      "target_price": 553.931982421875,
+      "high_watermark": 461.6099853515625,
+      "trailing_active": false,
+      "atr": 12.149793531928081,
+      "opened_at": "2026-12-30T17:51:22.312443+00:00",
+      "orbit_score": 65.0,
+      "strategy_name": "supertrend",
+      "reason": "Score 65.00; bullish 5, bearish 1, neutral 9, no-data 0.",
+      "trade_mode": "BUY"
+    },
+    "TSLA": {
+      "entry_price": 383.489990234375,
+      "last_price": 383.489990234375,
+      "qty": 25.96747919377407,
+      "position_value": 9958.27,
+      "allocation_pct": 10.0,
+      "risk_budget": 995.83,
+      "stop_price": 353.67582186993684,
+      "initial_stop_price": 353.67582186993684,
+      "target_price": 460.18798828125,
+      "high_watermark": 383.489990234375,
+      "trailing_active": false,
+      "atr": 14.907084182219092,
+      "opened_at": "2026-12-30T17:51:22.312443+00:00",
+      "orbit_score": 62.5,
+      "strategy_name": "ema_stack",
+      "reason": "Score 62.50; bullish 5, bearish 1, neutral 9, no-data 0.",
       "trade_mode": "BUY"
     }
   },
@@ -226,6 +264,10 @@
     {
       "time": "2026-12-30T10:22:57.400869+00:00",
       "equity": 100030.24
+    },
+    {
+      "time": "2026-12-30T17:51:22.312443+00:00",
+      "equity": 99582.68
     }
   ],
   "created_at": "2026-12-22T14:24:49.801420+00:00",
