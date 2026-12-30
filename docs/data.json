@@ -1,24 +1,24 @@
 {
   "project": "OrbitTrade",
   "mode": "VIRTUAL_ONLY",
-  "updated_utc": "2026-12-30T17:51:54.484442+00:00",
-  "updated_ist": "2026-12-30T23:21:54.484442+05:30",
+  "updated_utc": "2026-12-30T23:04:54.632486+00:00",
+  "updated_ist": "2026-12-31T04:34:54.632486+05:30",
   "portfolio": {
-    "portfolio_value": 99582.68,
+    "portfolio_value": 99635.68,
     "cash": 40092.34,
-    "unrealized_pnl": -417.32,
+    "unrealized_pnl": -364.32,
     "realized_pnl": 0,
-    "total_pnl": -417.32,
-    "pnl_percent": -0.42,
+    "total_pnl": -364.32,
+    "pnl_percent": -0.36,
     "open_positions": 6
   },
   "positions": [
     {
       "symbol": "AMZN",
       "entry_price": 270.75,
-      "last_price": 272.1256103515625,
+      "last_price": 271.8399963378906,
       "qty": 36.93444136657433,
-      "position_value": 10050.81,
+      "position_value": 10040.26,
       "allocation_pct": 10.0,
       "risk_budget": 1000.0,
       "stop_price": 255.1917541678097,
@@ -35,9 +35,9 @@
     {
       "symbol": "META",
       "entry_price": 728.1199951171875,
-      "last_price": 704.52001953125,
+      "last_price": 705.1900024414062,
       "qty": 13.733999982228955,
-      "position_value": 9675.88,
+      "position_value": 9685.08,
       "allocation_pct": 10.0,
       "risk_budget": 1000.0,
       "stop_price": 679.7050795391052,
@@ -54,9 +54,9 @@
     {
       "symbol": "NFLX",
       "entry_price": 63.06999969482422,
-      "last_price": 62.70500183105469,
+      "last_price": 62.27999877929688,
       "qty": 158.36521626326876,
-      "position_value": 9930.29,
+      "position_value": 9862.99,
       "allocation_pct": 10.0,
       "risk_budget": 998.81,
       "stop_price": 59.09081406123374,
@@ -74,9 +74,9 @@
     {
       "symbol": "AMD",
       "entry_price": 476.9500122070313,
-      "last_price": 472.8399963378906,
+      "last_price": 473.0499877929688,
       "qty": 20.972898497388023,
-      "position_value": 9916.83,
+      "position_value": 9921.23,
       "allocation_pct": 10.0,
       "risk_budget": 1000.3,
       "stop_price": 438.7940112304688,
@@ -94,15 +94,15 @@
     {
       "symbol": "MSFT",
       "entry_price": 461.6099853515625,
-      "last_price": 461.6099853515625,
+      "last_price": 462.1700134277344,
       "qty": 21.572904959686976,
-      "position_value": 9958.27,
+      "position_value": 9970.35,
       "allocation_pct": 10.0,
       "risk_budget": 995.83,
       "stop_price": 437.31039828770633,
       "initial_stop_price": 437.31039828770633,
       "target_price": 553.931982421875,
-      "high_watermark": 461.6099853515625,
+      "high_watermark": 462.1700134277344,
       "trailing_active": false,
       "atr": 12.149793531928081,
       "opened_at": "2026-12-30T17:51:22.312443+00:00",
@@ -114,15 +114,15 @@
     {
       "symbol": "TSLA",
       "entry_price": 383.489990234375,
-      "last_price": 383.489990234375,
+      "last_price": 387.5400085449219,
       "qty": 25.96747919377407,
-      "position_value": 9958.27,
+      "position_value": 10063.44,
       "allocation_pct": 10.0,
       "risk_budget": 995.83,
       "stop_price": 353.67582186993684,
       "initial_stop_price": 353.67582186993684,
       "target_price": 460.18798828125,
-      "high_watermark": 383.489990234375,
+      "high_watermark": 387.5400085449219,
       "trailing_active": false,
       "atr": 14.907084182219092,
       "opened_at": "2026-12-30T17:51:22.312443+00:00",
@@ -135,20 +135,20 @@
   "signals": [
     {
       "symbol": "AAPL",
-      "orbit_score": 32.92,
-      "weighted_average": -34.17,
+      "orbit_score": 43.5,
+      "weighted_average": -13.0,
       "signal": "AVOID",
-      "reason": "Score 32.92; bullish 2, bearish 4, neutral 9, no-data 0.",
+      "reason": "Score 43.50; bullish 3, bearish 2, neutral 10, no-data 0.",
       "leading_strategy": "stochastic_rsi",
       "strategy_breakdown": {
         "rsi_macd_combo": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "RSI is 45.7; MACD is above its signal line.",
+          "reason": "RSI is 46.8; MACD is above its signal line.",
           "details": {
-            "rsi": 45.72523900310864,
-            "macd": -1.4318290008801,
-            "signal_line": -1.9483724018369695,
+            "rsi": 46.81900748276442,
+            "macd": -1.3440792262406944,
+            "signal_line": -1.9308224469090882,
             "cross_up": false,
             "cross_down": false
           },
@@ -159,28 +159,28 @@
           "signal": "NEUTRAL",
           "reason": "Mixed EMA structure; no fresh 50/200 cross.",
           "details": {
-            "ema9": 341.049525748191,
-            "ema21": 342.1077120309577,
-            "ema50": 342.14107316880234,
-            "ema200": 317.58412538903315,
+            "ema9": 341.2695269688941,
+            "ema21": 342.2077125858228,
+            "ema50": 342.1842106595423,
+            "ema200": 317.5831970193996,
             "golden_cross": false,
             "death_cross": false
           },
           "direction": "NEUTRAL"
         },
         "vwap_breakout": {
-          "score": -35.0,
-          "signal": "BEARISH",
-          "reason": "Close is below the 20-bar VWAP approximation; volume does not confirm a spike.",
+          "score": 35.0,
+          "signal": "BULLISH",
+          "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 338.8800048828125,
-            "vwap_approx": 339.2962457330703,
-            "volume": 8401061.0,
-            "average_volume": 41106330.0,
+            "close": 339.9800109863281,
+            "vwap_approx": 339.3242708552955,
+            "volume": 27437720.0,
+            "average_volume": 41107790.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
-          "direction": "BEARISH"
+          "direction": "BULLISH"
         },
         "orb_rsi": {
           "score": 0.0,
@@ -189,8 +189,8 @@
           "details": {
             "proxy_high": 359.44000244140625,
             "proxy_low": 323.20001220703125,
-            "close": 338.8800048828125,
-            "rsi": 45.72523900310864,
+            "close": 339.9800109863281,
+            "rsi": 46.81900748276442,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -202,12 +202,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.09015196336326907,
-            "squeeze_threshold": 0.049034932204778364,
+            "bandwidth": 0.08995913476063867,
+            "squeeze_threshold": 0.04903493220477739,
             "prior_squeeze": false,
-            "upper": 356.92636948750607,
-            "lower": 326.136634052533,
-            "close": 338.8800048828125
+            "upper": 356.95091516149415,
+            "lower": 326.2220889888965,
+            "close": 339.9800109863281
           },
           "direction": "NEUTRAL"
         },
@@ -226,22 +226,22 @@
         "adx_trend": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "ADX 13.6: weak/sideways trend; DI direction is negative.",
+          "reason": "ADX 13.7: weak/sideways trend; DI direction is negative.",
           "details": {
-            "adx": 13.576953605438849,
-            "plus_di": 24.65305728911516,
-            "minus_di": 25.76101074330574
+            "adx": 13.688565681124132,
+            "plus_di": 24.45290203145132,
+            "minus_di": 26.36374832060159
           },
           "direction": "NEUTRAL"
         },
         "parabolic_sar": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 45.7.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 46.8.",
           "details": {
-            "close": 338.8800048828125,
+            "close": 339.9800109863281,
             "sar": 327.638507710307,
-            "rsi": 45.72523900310864,
+            "rsi": 46.81900748276442,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -250,24 +250,11 @@
         "insider_form4": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Recent Form 4 activity: 0 open-market insider buys and 2 sells in the cluster window.",
+          "reason": "Recent Form 4 activity: 0 open-market insider buys and 1 sells in the cluster window.",
           "details": {
             "buy_count": 0,
-            "sell_count": 2,
+            "sell_count": 1,
             "transactions": [
-              {
-                "symbol": "AAPL",
-                "issuer": "Apple Inc.",
-                "insider": "Borders Ben",
-                "filing_date": "2026-12-17",
-                "transaction_date": "2026-12-16",
-                "transaction_code": "S",
-                "side": "SELL",
-                "shares": 114.0,
-                "price": 326.64,
-                "accession": "0001140361-26-048649",
-                "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/form4.xml"
-              },
               {
                 "symbol": "AAPL",
                 "issuer": "Apple Inc.",
@@ -289,14 +276,14 @@
         "momentum_breakout": {
           "score": 25.0,
           "signal": "BULLISH",
-          "reason": "Price is 93.9% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 94.2% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 338.8800048828125,
+            "close": 339.9800109863281,
             "high_52w": 360.8299865722656,
-            "proximity": 0.939168077747726,
-            "atr": 6.195673047880704,
+            "proximity": 0.9422166217835619,
+            "atr": 6.246386723243427,
             "volume_spike": false,
-            "suggested_atr_stop": 326.48865878705107
+            "suggested_atr_stop": 327.48723753984126
           },
           "direction": "BULLISH"
         },
@@ -305,31 +292,31 @@
           "signal": "BEARISH",
           "reason": "Supertrend is bearish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 358.4198530386004,
+            "supertrend": 358.2778547475848,
             "atr_period": 10,
             "multiplier": 3
           },
           "direction": "BEARISH"
         },
         "ichimoku": {
-          "score": -70.0,
-          "signal": "BEARISH",
-          "reason": "Price is below the Ichimoku cloud; Tenkan is below Kijun.",
+          "score": 0.0,
+          "signal": "NEUTRAL",
+          "reason": "Price is inside the Ichimoku cloud; Tenkan is below Kijun.",
           "details": {
             "tenkan": 336.47499084472656,
             "kijun": 341.3500061035156,
             "cloud_top": 342.01499938964844,
             "cloud_bottom": 338.9124984741211
           },
-          "direction": "BEARISH"
+          "direction": "NEUTRAL"
         },
         "stochastic_rsi": {
           "score": -75.0,
           "signal": "BEARISH",
-          "reason": "Stochastic RSI %K is 77.4 and %D is 81.7; overbought bearish cross.",
+          "reason": "Stochastic RSI %K is 79.1 and %D is 82.3; overbought bearish cross.",
           "details": {
-            "k": 77.35844284782227,
-            "d": 81.73473965398905,
+            "k": 79.12477427601151,
+            "d": 82.3235167967188,
             "bullish_cross": false,
             "bearish_cross": true
           },
@@ -342,7 +329,7 @@
           "details": {
             "upper": 354.70001220703125,
             "lower": 323.20001220703125,
-            "close": 338.8800048828125,
+            "close": 339.9800109863281,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -352,8 +339,8 @@
           "signal": "NEUTRAL",
           "reason": "OBV and price trends are diverging; volume participation does not confirm direction.",
           "details": {
-            "obv_fast": 990114973.9,
-            "obv_slow": 988568586.95,
+            "obv_fast": 1027686168.0,
+            "obv_slow": 1027094534.0,
             "price_trend_up": false,
             "obv_trend_up": true
           },
@@ -361,14 +348,14 @@
         }
       },
       "strategy_counts": {
-        "bullish": 2,
-        "bearish": 4,
-        "neutral": 9,
+        "bullish": 3,
+        "bearish": 2,
+        "neutral": 10,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.134177+00:00",
-      "day_change_pct": -1.316,
-      "last_close": 338.8800048828125
+      "date": "2026-12-30T23:04:54.397008+00:00",
+      "day_change_pct": -0.996,
+      "last_close": 339.9800109863281
     },
     {
       "symbol": "MSFT",
@@ -381,11 +368,11 @@
         "rsi_macd_combo": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "RSI is 47.4; MACD is above its signal line.",
+          "reason": "RSI is 47.7; MACD is above its signal line.",
           "details": {
-            "rsi": 47.3717150129121,
-            "macd": -7.7236896490159666,
-            "signal_line": -12.381800037916454,
+            "rsi": 47.66891917802637,
+            "macd": -7.679015044648963,
+            "signal_line": -12.372865117043053,
             "cross_up": false,
             "cross_down": false
           },
@@ -396,10 +383,10 @@
           "signal": "NEUTRAL",
           "reason": "Mixed EMA structure; no fresh 50/200 cross.",
           "details": {
-            "ema9": 458.276324836694,
-            "ema21": 461.97790616350704,
-            "ema50": 478.0802155476086,
-            "ema200": 469.5193616529471,
+            "ema9": 458.3883304519284,
+            "ema21": 462.0288178067954,
+            "ema50": 478.10217742637195,
+            "ema200": 469.50272098061055,
             "golden_cross": false,
             "death_cross": false
           },
@@ -410,10 +397,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 461.6099853515625,
-            "vwap_approx": 450.38960954378956,
-            "volume": 5037071.0,
-            "average_volume": 25602625.0,
+            "close": 462.1700134277344,
+            "vwap_approx": 450.6197493393082,
+            "volume": 14652285.0,
+            "average_volume": 25603385.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -426,8 +413,8 @@
           "details": {
             "proxy_high": 495.8999938964844,
             "proxy_low": 418.6700134277344,
-            "close": 461.6099853515625,
-            "rsi": 47.3717150129121,
+            "close": 462.1700134277344,
+            "rsi": 47.66891917802637,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -439,12 +426,12 @@
           "signal": "BULLISH",
           "reason": "Upside breakout after a volatility squeeze.",
           "details": {
-            "bandwidth": 0.1389136301820112,
-            "squeeze_threshold": 0.1734460660211936,
+            "bandwidth": 0.13904096545327949,
+            "squeeze_threshold": 0.17344606602119456,
             "prior_squeeze": true,
-            "upper": 484.69387306244863,
-            "lower": 421.7361318203638,
-            "close": 461.6099853515625
+            "upper": 484.7526762650064,
+            "lower": 421.7333314254233,
+            "close": 462.1700134277344
           },
           "direction": "BULLISH"
         },
@@ -465,20 +452,20 @@
           "signal": "NEUTRAL",
           "reason": "ADX 19.0: weak/sideways trend; DI direction is negative.",
           "details": {
-            "adx": 18.99395394893722,
-            "plus_di": 26.706253260088772,
-            "minus_di": 27.697280772603346
+            "adx": 18.993953948937236,
+            "plus_di": 26.41604249641795,
+            "minus_di": 27.39630073896326
           },
           "direction": "NEUTRAL"
         },
         "parabolic_sar": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 47.4.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 47.7.",
           "details": {
-            "close": 461.6099853515625,
+            "close": 462.1700134277344,
             "sar": 433.36467934575177,
-            "rsi": 47.3717150129121,
+            "rsi": 47.66891917802637,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -499,14 +486,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 82.6% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 82.7% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 461.6099853515625,
+            "close": 462.1700134277344,
             "high_52w": 559.1500244140625,
-            "proximity": 0.8255565862404943,
-            "atr": 12.149793531928081,
+            "proximity": 0.8265581565735346,
+            "atr": 12.283273058992808,
             "volume_spike": false,
-            "suggested_atr_stop": 437.31039828770633
+            "suggested_atr_stop": 437.60346730974874
           },
           "direction": "NEUTRAL"
         },
@@ -515,7 +502,7 @@
           "signal": "BULLISH",
           "reason": "Supertrend is bullish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 430.06914535678703,
+            "supertrend": 428.57417465366206,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -536,10 +523,10 @@
         "stochastic_rsi": {
           "score": -20.0,
           "signal": "BEARISH",
-          "reason": "Stochastic RSI %K is 91.0 and %D is 94.5; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 91.5 and %D is 94.7; no extreme confirmed cross.",
           "details": {
-            "k": 91.01579610414018,
-            "d": 94.52222374972182,
+            "k": 91.4670859476667,
+            "d": 94.672653697564,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -552,7 +539,7 @@
           "details": {
             "upper": 484.7999877929688,
             "lower": 418.6700134277344,
-            "close": 461.6099853515625,
+            "close": 462.1700134277344,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -562,8 +549,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": 264073222.9,
-            "obv_slow": 234230721.45,
+            "obv_fast": 279285618.5,
+            "obv_slow": 248460169.25,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -576,9 +563,9 @@
         "neutral": 9,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.150102+00:00",
-      "day_change_pct": -0.05,
-      "last_close": 461.6099853515625
+      "date": "2026-12-30T23:04:54.408230+00:00",
+      "day_change_pct": 0.071,
+      "last_close": 462.1700134277344
     },
     {
       "symbol": "NVDA",
@@ -591,11 +578,11 @@
         "rsi_macd_combo": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "RSI is 43.7; MACD is above its signal line.",
+          "reason": "RSI is 43.8; MACD is above its signal line.",
           "details": {
-            "rsi": 43.688480675287174,
-            "macd": -5.724564026525627,
-            "signal_line": -8.671033503224699,
+            "rsi": 43.79381649294952,
+            "macd": -5.711800201628023,
+            "signal_line": -8.668480738245178,
             "cross_up": false,
             "cross_down": false
           },
@@ -606,10 +593,10 @@
           "signal": "BEARISH",
           "reason": "Bearish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 138.07090983871132,
-            "ema21": 140.81064980785348,
-            "ema50": 158.807541447809,
-            "ema200": 186.78446629540218,
+            "ema9": 138.10291057113318,
+            "ema21": 140.82519559531798,
+            "ema50": 158.8138160949049,
+            "ema200": 186.7647122908609,
             "golden_cross": false,
             "death_cross": false
           },
@@ -620,10 +607,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 136.50999450683594,
-            "vwap_approx": 134.47263574723002,
-            "volume": 79187687.0,
-            "average_volume": 253640060.0,
+            "close": 136.6699981689453,
+            "vwap_approx": 134.51384850595738,
+            "volume": 156153949.0,
+            "average_volume": 253673315.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -636,8 +623,8 @@
           "details": {
             "proxy_high": 159.97999572753906,
             "proxy_low": 118.25,
-            "close": 136.50999450683594,
-            "rsi": 43.688480675287174,
+            "close": 136.6699981689453,
+            "rsi": 43.79381649294952,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -649,12 +636,12 @@
           "signal": "BULLISH",
           "reason": "Upside breakout after a volatility squeeze.",
           "details": {
-            "bandwidth": 0.25421475163347407,
-            "squeeze_threshold": 0.3289994089182352,
+            "bandwidth": 0.25422905109187893,
+            "squeeze_threshold": 0.32899940891823476,
             "prior_squeeze": true,
-            "upper": 152.74221090209193,
-            "lower": 118.29179025757607,
-            "close": 136.50999450683594
+            "upper": 152.75219693453357,
+            "lower": 118.29780459134531,
+            "close": 136.6699981689453
           },
           "direction": "BULLISH"
         },
@@ -673,22 +660,22 @@
         "adx_trend": {
           "score": -55.0,
           "signal": "BEARISH",
-          "reason": "ADX 28.5: strong trend; DI direction is negative.",
+          "reason": "ADX 28.7: strong trend; DI direction is negative.",
           "details": {
-            "adx": 28.53121438145608,
-            "plus_di": 25.96182750025725,
-            "minus_di": 32.73429863311678
+            "adx": 28.652624240273894,
+            "plus_di": 25.66668530384964,
+            "minus_di": 33.498996220146175
           },
           "direction": "BEARISH"
         },
         "parabolic_sar": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 43.7.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 43.8.",
           "details": {
-            "close": 136.50999450683594,
+            "close": 136.6699981689453,
             "sar": 121.40988206156909,
-            "rsi": 43.688480675287174,
+            "rsi": 43.79381649294952,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -709,14 +696,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 56.1% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 56.2% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 136.50999450683594,
+            "close": 136.6699981689453,
             "high_52w": 243.3699951171875,
-            "proximity": 0.5609154671721288,
-            "atr": 7.702446847880827,
+            "proximity": 0.5615729174138168,
+            "atr": 7.791017578907613,
             "volume_spike": false,
-            "suggested_atr_stop": 121.10510081107428
+            "suggested_atr_stop": 121.08796301113009
           },
           "direction": "NEUTRAL"
         },
@@ -725,7 +712,7 @@
           "signal": "BEARISH",
           "reason": "Supertrend is bearish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 159.45173754237018,
+            "supertrend": 159.2037394954952,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -746,10 +733,10 @@
         "stochastic_rsi": {
           "score": -75.0,
           "signal": "BEARISH",
-          "reason": "Stochastic RSI %K is 90.9 and %D is 96.2; overbought bearish cross.",
+          "reason": "Stochastic RSI %K is 91.0 and %D is 96.3; overbought bearish cross.",
           "details": {
-            "k": 90.85314624271639,
-            "d": 96.19885580941404,
+            "k": 91.04841705980562,
+            "d": 96.26394608177709,
             "bullish_cross": false,
             "bearish_cross": true
           },
@@ -762,7 +749,7 @@
           "details": {
             "upper": 159.97999572753906,
             "lower": 118.25,
-            "close": 136.50999450683594,
+            "close": 136.6699981689453,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -772,8 +759,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": -964331488.7,
-            "obv_slow": -1265652939.35,
+            "obv_fast": -816501934.9,
+            "obv_slow": -1113908562.45,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -786,9 +773,9 @@
         "neutral": 5,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.165661+00:00",
-      "day_change_pct": -2.569,
-      "last_close": 136.50999450683594
+      "date": "2026-12-30T23:04:54.419073+00:00",
+      "day_change_pct": -2.455,
+      "last_close": 136.6699981689453
     },
     {
       "symbol": "AMZN",
@@ -801,11 +788,11 @@
         "rsi_macd_combo": {
           "score": -5.0,
           "signal": "BEARISH",
-          "reason": "RSI is 60.8; MACD is above its signal line.",
+          "reason": "RSI is 60.4; MACD is above its signal line.",
           "details": {
-            "rsi": 60.797344904022125,
-            "macd": 4.596150986556722,
-            "signal_line": 2.876968061367838,
+            "rsi": 60.41607876310894,
+            "macd": 4.573366962674072,
+            "signal_line": 2.872411256591308,
             "cross_up": false,
             "cross_down": false
           },
@@ -816,10 +803,10 @@
           "signal": "BULLISH",
           "reason": "Bullish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 269.60949747019885,
-            "ema21": 264.4102378323304,
-            "ema50": 260.24602161866716,
-            "ema200": 250.91932993894335,
+            "ema9": 269.5523746674645,
+            "ema21": 264.38427292199657,
+            "ema50": 260.23482106533913,
+            "ema200": 250.9037470906669,
             "golden_cross": false,
             "death_cross": false
           },
@@ -830,10 +817,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 272.1256103515625,
-            "vwap_approx": 260.52741624585155,
-            "volume": 8503020.0,
-            "average_volume": 38475055.0,
+            "close": 271.8399963378906,
+            "vwap_approx": 260.77261577937253,
+            "volume": 24244334.0,
+            "average_volume": 38476995.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -846,8 +833,8 @@
           "details": {
             "proxy_high": 275.6000061035156,
             "proxy_low": 245.55999755859372,
-            "close": 272.1256103515625,
-            "rsi": 60.797344904022125,
+            "close": 271.8399963378906,
+            "rsi": 60.41607876310894,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -859,12 +846,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.1352440220525993,
+            "bandwidth": 0.13500342056432357,
             "squeeze_threshold": 0.08521774456189711,
             "prior_squeeze": false,
-            "upper": 279.64199501636176,
-            "lower": 244.2175585114703,
-            "close": 272.1256103515625
+            "upper": 279.5952399969014,
+            "lower": 244.2357521295634,
+            "close": 271.8399963378906
           },
           "direction": "NEUTRAL"
         },
@@ -883,22 +870,22 @@
         "adx_trend": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "ADX 13.5: weak/sideways trend; DI direction is positive.",
+          "reason": "ADX 13.0: weak/sideways trend; DI direction is positive.",
           "details": {
-            "adx": 13.527855604569012,
-            "plus_di": 31.75272666904838,
-            "minus_di": 20.363102226700633
+            "adx": 12.993272769368362,
+            "plus_di": 30.142695578384203,
+            "minus_di": 22.56801658171219
           },
           "direction": "NEUTRAL"
         },
         "parabolic_sar": {
           "score": 25.0,
           "signal": "BULLISH",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 60.8.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 60.4.",
           "details": {
-            "close": 272.1256103515625,
+            "close": 271.8399963378906,
             "sar": 258.3757105125755,
-            "rsi": 60.797344904022125,
+            "rsi": 60.41607876310894,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -919,14 +906,14 @@
         "momentum_breakout": {
           "score": 25.0,
           "signal": "BULLISH",
-          "reason": "Price is 94.8% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 94.7% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 272.1256103515625,
+            "close": 271.8399963378906,
             "high_52w": 287.20001220703125,
-            "proximity": 0.9475125305893016,
-            "atr": 6.3440169172163685,
+            "proximity": 0.9465180528680891,
+            "atr": 6.493302369922842,
             "volume_spike": false,
-            "suggested_atr_stop": 259.43757651712974
+            "suggested_atr_stop": 258.85339159804494
           },
           "direction": "BULLISH"
         },
@@ -935,7 +922,7 @@
           "signal": "BULLISH",
           "reason": "Supertrend is bullish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 256.87884031483196,
+            "supertrend": 255.20684324451946,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -956,10 +943,10 @@
         "stochastic_rsi": {
           "score": -20.0,
           "signal": "BEARISH",
-          "reason": "Stochastic RSI %K is 94.1 and %D is 97.6; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 93.4 and %D is 97.4; no extreme confirmed cross.",
           "details": {
-            "k": 94.09014230778007,
-            "d": 97.61562378330042,
+            "k": 93.42625928028802,
+            "d": 97.39432944080302,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -972,7 +959,7 @@
           "details": {
             "upper": 275.6000061035156,
             "lower": 245.55999755859372,
-            "close": 272.1256103515625,
+            "close": 271.8399963378906,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -982,8 +969,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": 673754988.0,
-            "obv_slow": 612907564.0,
+            "obv_fast": 696992796.6,
+            "obv_slow": 636936318.3,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -996,9 +983,9 @@
         "neutral": 6,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.181320+00:00",
-      "day_change_pct": -0.68,
-      "last_close": 272.1256103515625
+      "date": "2026-12-30T23:04:54.429734+00:00",
+      "day_change_pct": -0.785,
+      "last_close": 271.8399963378906
     },
     {
       "symbol": "GOOGL",
@@ -1011,11 +998,11 @@
         "rsi_macd_combo": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "RSI is 46.8; MACD is above its signal line.",
+          "reason": "RSI is 47.3; MACD is above its signal line.",
           "details": {
-            "rsi": 46.84574288456702,
-            "macd": -0.7888155218686279,
-            "signal_line": -2.5494362034421765,
+            "rsi": 47.30606426105125,
+            "macd": -0.7373634068179058,
+            "signal_line": -2.539145780432032,
             "cross_up": false,
             "cross_down": false
           },
@@ -1026,10 +1013,10 @@
           "signal": "NEUTRAL",
           "reason": "Mixed EMA structure; no fresh 50/200 cross.",
           "details": {
-            "ema9": 284.88574095079855,
-            "ema21": 284.11950320988,
-            "ema50": 293.3393426552811,
-            "ema200": 314.2231200682193,
+            "ema9": 285.0147387535329,
+            "ema21": 284.1781385747593,
+            "ema50": 293.36463633826,
+            "ema200": 314.2165968409569,
             "golden_cross": false,
             "death_cross": false
           },
@@ -1040,10 +1027,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 281.4049987792969,
-            "vwap_approx": 281.10537734030873,
-            "volume": 8936307.0,
-            "average_volume": 31552665.0,
+            "close": 282.04998779296875,
+            "vwap_approx": 281.1287205405761,
+            "volume": 20935646.0,
+            "average_volume": 31558115.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -1056,8 +1043,8 @@
           "details": {
             "proxy_high": 301.67999267578125,
             "proxy_low": 259.0,
-            "close": 281.4049987792969,
-            "rsi": 46.84574288456702,
+            "close": 282.04998779296875,
+            "rsi": 47.30606426105125,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -1069,12 +1056,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.13340652860988142,
-            "squeeze_threshold": 0.1279888605176718,
+            "bandwidth": 0.1333736143461235,
+            "squeeze_threshold": 0.1279888605176722,
             "prior_squeeze": false,
-            "upper": 300.8900595978945,
-            "lower": 263.2594460173399,
-            "close": 281.4049987792969
+            "upper": 300.9198175200706,
+            "lower": 263.294186996531,
+            "close": 282.04998779296875
           },
           "direction": "NEUTRAL"
         },
@@ -1093,22 +1080,22 @@
         "adx_trend": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "ADX 13.1: weak/sideways trend; DI direction is negative.",
+          "reason": "ADX 13.2: weak/sideways trend; DI direction is negative.",
           "details": {
-            "adx": 13.104524686479618,
-            "plus_di": 29.519792721621673,
-            "minus_di": 30.873746149622793
+            "adx": 13.21634996114941,
+            "plus_di": 29.23246178505783,
+            "minus_di": 31.546586621345718
           },
           "direction": "NEUTRAL"
         },
         "parabolic_sar": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 46.8.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 47.3.",
           "details": {
-            "close": 281.4049987792969,
+            "close": 282.04998779296875,
             "sar": 263.30260094394094,
-            "rsi": 46.84574288456702,
+            "rsi": 47.30606426105125,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -1129,14 +1116,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 68.9% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 69.0% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 281.4049987792969,
+            "close": 282.04998779296875,
             "high_52w": 408.6099853515625,
-            "proximity": 0.6886885021597792,
-            "atr": 8.28426098377878,
+            "proximity": 0.6902669976366259,
+            "atr": 8.365688421697307,
             "volume_spike": false,
-            "suggested_atr_stop": 264.8364768117393
+            "suggested_atr_stop": 265.3186109495741
           },
           "direction": "NEUTRAL"
         },
@@ -1145,7 +1132,7 @@
           "signal": "BEARISH",
           "reason": "Supertrend is bearish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 305.99103571112056,
+            "supertrend": 305.7630388849487,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -1166,10 +1153,10 @@
         "stochastic_rsi": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Stochastic RSI %K is 73.5 and %D is 85.5; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 74.2 and %D is 85.7; no extreme confirmed cross.",
           "details": {
-            "k": 73.49330897113728,
-            "d": 85.48764930969378,
+            "k": 74.19457214317485,
+            "d": 85.721403700373,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -1182,7 +1169,7 @@
           "details": {
             "upper": 301.67999267578125,
             "lower": 259.0,
-            "close": 281.4049987792969,
+            "close": 282.04998779296875,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -1192,8 +1179,8 @@
           "signal": "NEUTRAL",
           "reason": "OBV and price trends are diverging; volume participation does not confirm direction.",
           "details": {
-            "obv_fast": 239056389.3,
-            "obv_slow": 247760329.65,
+            "obv_fast": 255301555.4,
+            "obv_slow": 264616362.7,
             "price_trend_up": true,
             "obv_trend_up": false
           },
@@ -1206,26 +1193,26 @@
         "neutral": 11,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.197205+00:00",
-      "day_change_pct": -1.452,
-      "last_close": 281.4049987792969
+      "date": "2026-12-30T23:04:54.440462+00:00",
+      "day_change_pct": -1.226,
+      "last_close": 282.04998779296875
     },
     {
       "symbol": "META",
-      "orbit_score": 71.56,
-      "weighted_average": 43.12,
+      "orbit_score": 69.38,
+      "weighted_average": 38.75,
       "signal": "BUY",
-      "reason": "Score 71.56; bullish 7, bearish 1, neutral 7, no-data 0.",
+      "reason": "Score 69.38; bullish 7, bearish 1, neutral 7, no-data 0.",
       "leading_strategy": "ema_stack",
       "strategy_breakdown": {
         "rsi_macd_combo": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "RSI is 56.8; MACD is above its signal line.",
+          "reason": "RSI is 57.0; MACD is above its signal line.",
           "details": {
-            "rsi": 56.753991125752115,
-            "macd": 23.205524672745128,
-            "signal_line": 20.32629516224513,
+            "rsi": 56.968564142761664,
+            "macd": 23.25897060290015,
+            "signal_line": 20.336984348276136,
             "cross_up": false,
             "cross_down": false
           },
@@ -1236,10 +1223,10 @@
           "signal": "BULLISH",
           "reason": "Bullish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 712.7606567162675,
-            "ema21": 689.6799507839678,
-            "ema50": 668.2529780583199,
-            "ema200": 647.2836757690702,
+            "ema9": 712.8946532982987,
+            "ema21": 689.7408583212548,
+            "ema50": 668.2792518866169,
+            "ema200": 647.2521197158835,
             "golden_cross": false,
             "death_cross": false
           },
@@ -1250,10 +1237,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 704.52001953125,
-            "vwap_approx": 681.1482492925345,
-            "volume": 4545441.0,
-            "average_volume": 13386660.0,
+            "close": 705.1900024414062,
+            "vwap_approx": 681.7508164837092,
+            "volume": 10554135.0,
+            "average_volume": 13387310.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -1266,8 +1253,8 @@
           "details": {
             "proxy_high": 744.6400146484375,
             "proxy_low": 621.7999877929688,
-            "close": 704.52001953125,
-            "rsi": 56.753991125752115,
+            "close": 705.1900024414062,
+            "rsi": 56.968564142761664,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -1279,12 +1266,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.21530406196506435,
-            "squeeze_threshold": 0.1411291444249616,
+            "bandwidth": 0.21540241003307112,
+            "squeeze_threshold": 0.14112914442496188,
             "prior_squeeze": false,
-            "upper": 758.0188955685899,
-            "lower": 610.6760995485977,
-            "close": 704.52001953125
+            "upper": 758.089654739551,
+            "lower": 610.6723386686522,
+            "close": 705.1900024414062
           },
           "direction": "NEUTRAL"
         },
@@ -1301,24 +1288,24 @@
           "direction": "NEUTRAL"
         },
         "adx_trend": {
-          "score": 55.0,
+          "score": 20.0,
           "signal": "BULLISH",
-          "reason": "ADX 25.2: strong trend; DI direction is positive.",
+          "reason": "ADX 24.9: developing trend; DI direction is positive.",
           "details": {
-            "adx": 25.233043038684297,
-            "plus_di": 26.769302776995428,
-            "minus_di": 18.66956346178859
+            "adx": 24.926865376589006,
+            "plus_di": 26.31782782073368,
+            "minus_di": 20.041233676165348
           },
           "direction": "BULLISH"
         },
         "parabolic_sar": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "SAR direction is down without a fresh confirmed flip; RSI 56.8.",
+          "reason": "SAR direction is down without a fresh confirmed flip; RSI 57.0.",
           "details": {
-            "close": 704.52001953125,
+            "close": 705.1900024414062,
             "sar": 744.6400146484375,
-            "rsi": 56.753991125752115,
+            "rsi": 56.968564142761664,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -1392,14 +1379,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 90.3% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 90.4% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 704.52001953125,
+            "close": 705.1900024414062,
             "high_52w": 779.8200073242188,
-            "proximity": 0.9034392717733107,
-            "atr": 21.401918096838536,
+            "proximity": 0.9042984224797092,
+            "atr": 21.76906200029836,
             "volume_spike": false,
-            "suggested_atr_stop": 661.7161833375729
+            "suggested_atr_stop": 661.6518784408096
           },
           "direction": "NEUTRAL"
         },
@@ -1408,7 +1395,7 @@
           "signal": "BULLISH",
           "reason": "Supertrend is bullish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 652.1522019947084,
+            "supertrend": 648.0401902759585,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -1429,10 +1416,10 @@
         "stochastic_rsi": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Stochastic RSI %K is 53.1 and %D is 75.1; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 53.6 and %D is 75.3; no extreme confirmed cross.",
           "details": {
-            "k": 53.14923659332633,
-            "d": 75.14875476748904,
+            "k": 53.638499109927785,
+            "d": 75.31184227302285,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -1445,7 +1432,7 @@
           "details": {
             "upper": 744.6400146484375,
             "lower": 622.4500122070312,
-            "close": 704.52001953125,
+            "close": 705.1900024414062,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -1455,8 +1442,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": 92355535.9,
-            "obv_slow": 72764852.95,
+            "obv_fast": 97771566.5,
+            "obv_slow": 78482618.25,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -1469,9 +1456,9 @@
         "neutral": 7,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.212725+00:00",
-      "day_change_pct": -2.431,
-      "last_close": 704.52001953125
+      "date": "2026-12-30T23:04:54.451050+00:00",
+      "day_change_pct": -2.338,
+      "last_close": 705.1900024414062
     },
     {
       "symbol": "TSLA",
@@ -1484,11 +1471,11 @@
         "rsi_macd_combo": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "RSI is 50.4; MACD is above its signal line.",
+          "reason": "RSI is 52.4; MACD is above its signal line.",
           "details": {
-            "rsi": 50.394421068286405,
-            "macd": 1.22019413160848,
-            "signal_line": 0.015932460285243588,
+            "rsi": 52.352821659707935,
+            "macd": 1.5432725153557953,
+            "signal_line": 0.0805481370347067,
             "cross_up": false,
             "cross_down": false
           },
@@ -1499,10 +1486,10 @@
           "signal": "BULLISH",
           "reason": "Bullish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 384.8361329554174,
-            "ema21": 383.05366625886666,
-            "ema50": 381.029368623886,
-            "ema200": 380.8979287584286,
+            "ema9": 385.64613661752674,
+            "ema21": 383.42184974164365,
+            "ema50": 381.1881928445569,
+            "ema200": 380.8477070207242,
             "golden_cross": false,
             "death_cross": false
           },
@@ -1513,10 +1500,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 383.489990234375,
-            "vwap_approx": 377.72074284444636,
-            "volume": 10008071.0,
-            "average_volume": 31988830.0,
+            "close": 387.5400085449219,
+            "vwap_approx": 377.87661858739426,
+            "volume": 19469277.0,
+            "average_volume": 31991960.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -1529,8 +1516,8 @@
           "details": {
             "proxy_high": 430.5,
             "proxy_low": 343.6000061035156,
-            "close": 383.489990234375,
-            "rsi": 50.394421068286405,
+            "close": 387.5400085449219,
+            "rsi": 52.352821659707935,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -1542,12 +1529,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.23341578612219724,
+            "bandwidth": 0.23368725854906716,
             "squeeze_threshold": 0.21493792775382756,
             "prior_squeeze": false,
-            "upper": 425.7644235505426,
-            "lower": 336.77057095629334,
-            "close": 383.489990234375
+            "upper": 426.0423372143546,
+            "lower": 336.8976591235361,
+            "close": 387.5400085449219
           },
           "direction": "NEUTRAL"
         },
@@ -1568,20 +1555,20 @@
           "signal": "NEUTRAL",
           "reason": "ADX 10.0: weak/sideways trend; DI direction is negative.",
           "details": {
-            "adx": 9.999819730069474,
-            "plus_di": 28.37688588803757,
-            "minus_di": 28.454380656062987
+            "adx": 9.999819730069476,
+            "plus_di": 28.27527334143673,
+            "minus_di": 28.352490614575697
           },
           "direction": "NEUTRAL"
         },
         "parabolic_sar": {
           "score": 25.0,
           "signal": "BULLISH",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 50.4.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 52.4.",
           "details": {
-            "close": 383.489990234375,
+            "close": 387.5400085449219,
             "sar": 357.9855717375682,
-            "rsi": 50.394421068286405,
+            "rsi": 52.352821659707935,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -1602,14 +1589,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 82.8% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 83.7% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 383.489990234375,
+            "close": 387.5400085449219,
             "high_52w": 463.1199951171875,
-            "proximity": 0.8280575105320965,
-            "atr": 14.907084182219092,
+            "proximity": 0.8368025838462428,
+            "atr": 14.960655610790521,
             "volume_spike": false,
-            "suggested_atr_stop": 353.67582186993684
+            "suggested_atr_stop": 357.6186973233408
           },
           "direction": "NEUTRAL"
         },
@@ -1618,7 +1605,7 @@
           "signal": "BEARISH",
           "reason": "Supertrend is bearish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 428.2099771274455,
+            "supertrend": 428.05997712744545,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -1627,7 +1614,7 @@
         "ichimoku": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is below the Ichimoku cloud; Tenkan is above Kijun.",
+          "reason": "Price is inside the Ichimoku cloud; Tenkan is above Kijun.",
           "details": {
             "tenkan": 388.63999938964844,
             "kijun": 387.0500030517578,
@@ -1639,10 +1626,10 @@
         "stochastic_rsi": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Stochastic RSI %K is 73.5 and %D is 82.1; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 77.3 and %D is 83.4; no extreme confirmed cross.",
           "details": {
-            "k": 73.54507672823426,
-            "d": 82.11979725437085,
+            "k": 77.28766065089737,
+            "d": 83.36732522859192,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -1655,7 +1642,7 @@
           "details": {
             "upper": 430.5,
             "lower": 343.6000061035156,
-            "close": 383.489990234375,
+            "close": 387.5400085449219,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -1665,8 +1652,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": 1231835242.9,
-            "obv_slow": 1215476441.45,
+            "obv_fast": 1311595557.7,
+            "obv_slow": 1293769148.85,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -1679,9 +1666,9 @@
         "neutral": 9,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.228478+00:00",
-      "day_change_pct": -0.195,
-      "last_close": 383.489990234375
+      "date": "2026-12-30T23:04:54.461624+00:00",
+      "day_change_pct": 0.859,
+      "last_close": 387.5400085449219
     },
     {
       "symbol": "AMD",
@@ -1696,9 +1683,9 @@
           "signal": "BULLISH",
           "reason": "RSI is 50.3; MACD is above its signal line.",
           "details": {
-            "rsi": 50.27966664253355,
-            "macd": 2.27082878265054,
-            "signal_line": -2.676743449684175,
+            "rsi": 50.32077720880799,
+            "macd": 2.287580237756515,
+            "signal_line": -2.67339315866298,
             "cross_up": false,
             "cross_down": false
           },
@@ -1709,10 +1696,10 @@
           "signal": "NEUTRAL",
           "reason": "Mixed EMA structure; no fresh 50/200 cross.",
           "details": {
-            "ema9": 476.1604994199822,
-            "ema21": 470.11255882639597,
-            "ema50": 482.67262980107563,
-            "ema200": 447.5995248074043,
+            "ema9": 476.2024977109978,
+            "ema21": 470.13164895867584,
+            "ema50": 482.6808647568393,
+            "ema200": 447.590607733524,
             "golden_cross": false,
             "death_cross": false
           },
@@ -1723,10 +1710,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 472.8399963378906,
-            "vwap_approx": 457.30913817994644,
-            "volume": 6681800.0,
-            "average_volume": 23582955.0,
+            "close": 473.0499877929688,
+            "vwap_approx": 457.56103534145257,
+            "volume": 12925713.0,
+            "average_volume": 23584335.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -1739,8 +1726,8 @@
           "details": {
             "proxy_high": 515.6400146484375,
             "proxy_low": 402.6900024414063,
-            "close": 472.8399963378906,
-            "rsi": 50.27966664253355,
+            "close": 473.0499877929688,
+            "rsi": 50.32077720880799,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -1752,12 +1739,12 @@
           "signal": "BULLISH",
           "reason": "Upside breakout after a volatility squeeze.",
           "details": {
-            "bandwidth": 0.2929011080675582,
+            "bandwidth": 0.29293027327758986,
             "squeeze_threshold": 0.29630731736513705,
             "prior_squeeze": true,
-            "upper": 527.0537058070706,
-            "lower": 392.3993032261327,
-            "close": 472.8399963378906
+            "upper": 527.0724472112132,
+            "lower": 392.40156096749786,
+            "close": 473.0499877929688
           },
           "direction": "BULLISH"
         },
@@ -1776,11 +1763,11 @@
         "adx_trend": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "ADX 13.7: weak/sideways trend; DI direction is positive.",
+          "reason": "ADX 13.4: weak/sideways trend; DI direction is positive.",
           "details": {
-            "adx": 13.697461351385153,
-            "plus_di": 26.161650143443655,
-            "minus_di": 22.788185441351512
+            "adx": 13.357183027113967,
+            "plus_di": 24.93918962820905,
+            "minus_di": 23.899998779119024
           },
           "direction": "NEUTRAL"
         },
@@ -1789,9 +1776,9 @@
           "signal": "BULLISH",
           "reason": "SAR direction is up without a fresh confirmed flip; RSI 50.3.",
           "details": {
-            "close": 472.8399963378906,
+            "close": 473.0499877929688,
             "sar": 426.1811997572811,
-            "rsi": 50.27966664253355,
+            "rsi": 50.32077720880799,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -1814,12 +1801,12 @@
           "signal": "NEUTRAL",
           "reason": "Price is 71.8% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 472.8399963378906,
+            "close": 473.0499877929688,
             "high_52w": 658.52001953125,
-            "proximity": 0.7180343532676033,
-            "atr": 29.728808042467524,
+            "proximity": 0.7183532372025635,
+            "atr": 29.971664749359263,
             "volume_spike": false,
-            "suggested_atr_stop": 413.38238025295556
+            "suggested_atr_stop": 413.1066582942503
           },
           "direction": "NEUTRAL"
         },
@@ -1828,7 +1815,7 @@
           "signal": "BULLISH",
           "reason": "Supertrend is bullish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 398.77268848881596,
+            "supertrend": 396.0526933716285,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -1849,10 +1836,10 @@
         "stochastic_rsi": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Stochastic RSI %K is 61.7 and %D is 65.3; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 61.8 and %D is 65.3; no extreme confirmed cross.",
           "details": {
-            "k": 61.69339704421902,
-            "d": 65.30570394671766,
+            "k": 61.77600010610041,
+            "d": 65.33323830067813,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -1865,7 +1852,7 @@
           "details": {
             "upper": 515.6400146484375,
             "lower": 402.6900024414063,
-            "close": 472.8399963378906,
+            "close": 473.0499877929688,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -1875,8 +1862,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": 2035397340.0,
-            "obv_slow": 2004786390.0,
+            "obv_fast": 2064970828.7,
+            "obv_slow": 2034674834.35,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -1889,9 +1876,9 @@
         "neutral": 8,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.244438+00:00",
-      "day_change_pct": -0.862,
-      "last_close": 472.8399963378906
+      "date": "2026-12-30T23:04:54.472312+00:00",
+      "day_change_pct": -0.818,
+      "last_close": 473.0499877929688
     },
     {
       "symbol": "NFLX",
@@ -1904,11 +1891,11 @@
         "rsi_macd_combo": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "RSI is 52.4; MACD is above its signal line.",
+          "reason": "RSI is 50.9; MACD is above its signal line.",
           "details": {
-            "rsi": 52.401390312456584,
-            "macd": 0.5911821276083344,
-            "signal_line": 0.11806326319614087,
+            "rsi": 50.89284555900052,
+            "macd": 0.5572787502601315,
+            "signal_line": 0.11128258772650028,
             "cross_up": false,
             "cross_down": false
           },
@@ -1919,10 +1906,10 @@
           "signal": "NEUTRAL",
           "reason": "Mixed EMA structure; no fresh 50/200 cross.",
           "details": {
-            "ema9": 62.98620283901835,
-            "ema21": 62.08187550238603,
-            "ema50": 63.26161519086942,
-            "ema200": 74.74358263690793,
+            "ema9": 62.90120222866679,
+            "ema21": 62.04323886131714,
+            "ema50": 63.244948402726735,
+            "ema200": 74.73327684175861,
             "golden_cross": false,
             "death_cross": false
           },
@@ -1933,10 +1920,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 62.70500183105469,
-            "vwap_approx": 61.01038436252267,
-            "volume": 10506581.0,
-            "average_volume": 39843520.0,
+            "close": 62.27999877929688,
+            "vwap_approx": 61.03775118405545,
+            "volume": 26306437.0,
+            "average_volume": 39845400.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -1949,8 +1936,8 @@
           "details": {
             "proxy_high": 65.75,
             "proxy_low": 57.93000030517578,
-            "close": 62.70500183105469,
-            "rsi": 52.401390312456584,
+            "close": 62.27999877929688,
+            "rsi": 50.89284555900052,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -1962,12 +1949,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.14213025830582385,
-            "squeeze_threshold": 0.08538074789370304,
+            "bandwidth": 0.14136981836700585,
+            "squeeze_threshold": 0.0853807478937037,
             "prior_squeeze": false,
-            "upper": 65.5896180571164,
-            "lower": 56.885880905285944,
-            "close": 62.70500183105469
+            "upper": 65.54358202418828,
+            "lower": 56.88941663303829,
+            "close": 62.27999877929688
           },
           "direction": "NEUTRAL"
         },
@@ -1986,22 +1973,22 @@
         "adx_trend": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "ADX 21.6: developing trend; DI direction is positive.",
+          "reason": "ADX 21.5: developing trend; DI direction is positive.",
           "details": {
-            "adx": 21.57328933514713,
-            "plus_di": 25.933137217614497,
-            "minus_di": 20.548444567782013
+            "adx": 21.51119645680843,
+            "plus_di": 25.838836251232994,
+            "minus_di": 20.837355176433046
           },
           "direction": "BULLISH"
         },
         "parabolic_sar": {
           "score": 25.0,
           "signal": "BULLISH",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 52.4.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 50.9.",
           "details": {
-            "close": 62.70500183105469,
+            "close": 62.27999877929688,
             "sar": 60.26048369859317,
-            "rsi": 52.401390312456584,
+            "rsi": 50.89284555900052,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -2022,14 +2009,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 57.6% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 57.2% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 62.70500183105469,
+            "close": 62.27999877929688,
             "high_52w": 108.9499969482422,
-            "proximity": 0.5755392711102446,
-            "atr": 1.7614568807404993,
+            "proximity": 0.5716383710307364,
+            "atr": 1.7678854630682057,
             "volume_spike": false,
-            "suggested_atr_stop": 59.18208806957369
+            "suggested_atr_stop": 58.74422785316047
           },
           "direction": "NEUTRAL"
         },
@@ -2038,7 +2025,7 @@
           "signal": "BEARISH",
           "reason": "Supertrend is bearish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 67.70707191782348,
+            "supertrend": 67.68907188730591,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -2059,10 +2046,10 @@
         "stochastic_rsi": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Stochastic RSI %K is 60.7 and %D is 77.4; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 58.5 and %D is 76.7; no extreme confirmed cross.",
           "details": {
-            "k": 60.71081505398465,
-            "d": 77.44844739484923,
+            "k": 58.49622182541066,
+            "d": 76.71024965199122,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -2075,7 +2062,7 @@
           "details": {
             "upper": 65.75,
             "lower": 57.93000030517578,
-            "close": 62.70500183105469,
+            "close": 62.27999877929688,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -2085,8 +2072,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": -525615718.1,
-            "obv_slow": -645373549.05,
+            "obv_fast": -508444223.7,
+            "obv_slow": -627408301.85,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -2099,26 +2086,26 @@
         "neutral": 9,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.259950+00:00",
-      "day_change_pct": -0.516,
-      "last_close": 62.70500183105469
+      "date": "2026-12-30T23:04:54.482853+00:00",
+      "day_change_pct": -1.19,
+      "last_close": 62.27999877929688
     },
     {
       "symbol": "RELIANCE",
-      "orbit_score": 35.62,
-      "weighted_average": -28.75,
+      "orbit_score": 38.33,
+      "weighted_average": -23.33,
       "signal": "AVOID",
-      "reason": "Score 35.62; bullish 2, bearish 6, neutral 7, no-data 0.",
+      "reason": "Score 38.33; bullish 3, bearish 6, neutral 6, no-data 0.",
       "leading_strategy": "ema_stack",
       "strategy_breakdown": {
         "rsi_macd_combo": {
           "score": 25.0,
           "signal": "BULLISH",
-          "reason": "RSI is 28.6; MACD is below its signal line.",
+          "reason": "RSI is 28.7; MACD is below its signal line.",
           "details": {
-            "rsi": 28.610469125968308,
-            "macd": -25.219703173228254,
-            "signal_line": -18.54737726826093,
+            "rsi": 28.677557722951377,
+            "macd": -24.70529125040366,
+            "signal_line": -16.8792957920191,
             "cross_up": false,
             "cross_down": false
           },
@@ -2129,10 +2116,10 @@
           "signal": "BEARISH",
           "reason": "Bearish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 1237.1251788240183,
-            "ema21": 1264.9009658305297,
-            "ema50": 1278.544720856914,
-            "ema200": 1308.460287620835,
+            "ema9": 1241.231485737054,
+            "ema21": 1269.3210672963953,
+            "ema50": 1280.9057318644666,
+            "ema200": 1309.3423010524828,
             "golden_cross": false,
             "death_cross": false
           },
@@ -2143,10 +2130,10 @@
           "signal": "BEARISH",
           "reason": "Close is below the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 1220.699951171875,
-            "vwap_approx": 1285.3694957847201,
-            "volume": 20753743.0,
-            "average_volume": 14877069.3,
+            "close": 1221.0,
+            "vwap_approx": 1296.2761978787141,
+            "volume": 9867865.0,
+            "average_volume": 15053084.4,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -2157,10 +2144,10 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed daily range breakout/retest. Opening range and retest are daily-bar approximations, not intraday confirmation.",
           "details": {
-            "proxy_high": 1391.0,
+            "proxy_high": 1398.0,
             "proxy_low": 1219.199951171875,
-            "close": 1220.699951171875,
-            "rsi": 28.610469125968308,
+            "close": 1221.0,
+            "rsi": 28.677557722951377,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -2172,12 +2159,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.14193690950199123,
+            "bandwidth": 0.14986158031057192,
             "squeeze_threshold": 0.0715523184867241,
             "prior_squeeze": false,
-            "upper": 1363.9854174341954,
-            "lower": 1183.2145703587735,
-            "close": 1220.699951171875
+            "upper": 1377.007835556039,
+            "lower": 1185.0321546783362,
+            "close": 1221.0
           },
           "direction": "NEUTRAL"
         },
@@ -2196,22 +2183,22 @@
         "adx_trend": {
           "score": -55.0,
           "signal": "BEARISH",
-          "reason": "ADX 38.1: strong trend; DI direction is negative.",
+          "reason": "ADX 36.9: strong trend; DI direction is negative.",
           "details": {
-            "adx": 38.12121720447652,
-            "plus_di": 9.108353192574505,
-            "minus_di": 30.075554958910615
+            "adx": 36.937485782541664,
+            "plus_di": 10.034743143466354,
+            "minus_di": 29.25047384679844
           },
           "direction": "BEARISH"
         },
         "parabolic_sar": {
           "score": -25.0,
           "signal": "BEARISH",
-          "reason": "SAR direction is down without a fresh confirmed flip; RSI 28.6.",
+          "reason": "SAR direction is down without a fresh confirmed flip; RSI 28.7.",
           "details": {
-            "close": 1220.699951171875,
-            "sar": 1237.699951171875,
-            "rsi": 28.610469125968308,
+            "close": 1221.0,
+            "sar": 1238.7032129115632,
+            "rsi": 28.677557722951377,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -2232,14 +2219,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 75.7% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 75.8% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 1220.699951171875,
+            "close": 1221.0,
             "high_52w": 1611.800048828125,
-            "proximity": 0.7573519755501912,
-            "atr": 23.907998063068355,
+            "proximity": 0.7575381331497911,
+            "atr": 23.37014988222265,
             "volume_spike": false,
-            "suggested_atr_stop": 1172.8839550457383
+            "suggested_atr_stop": 1174.2597002355546
           },
           "direction": "NEUTRAL"
         },
@@ -2248,7 +2235,7 @@
           "signal": "BULLISH",
           "reason": "Supertrend is bullish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 1148.2027127847593,
+            "supertrend": 1156.3696998606702,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -2259,33 +2246,33 @@
           "signal": "BEARISH",
           "reason": "Price is below the Ichimoku cloud; Tenkan is below Kijun.",
           "details": {
-            "tenkan": 1231.0,
-            "kijun": 1301.3499755859375,
-            "cloud_top": 1277.0999755859375,
-            "cloud_bottom": 1266.1749877929688
+            "tenkan": 1243.1500244140625,
+            "kijun": 1307.25,
+            "cloud_top": 1276.949951171875,
+            "cloud_bottom": 1275.2000122070312
           },
           "direction": "BEARISH"
         },
         "stochastic_rsi": {
-          "score": 0.0,
-          "signal": "NEUTRAL",
-          "reason": "Stochastic RSI %K is 1.4 and %D is 1.4; no extreme confirmed cross.",
+          "score": 20.0,
+          "signal": "BULLISH",
+          "reason": "Stochastic RSI %K is 1.4 and %D is 1.1; no extreme confirmed cross.",
           "details": {
             "k": 1.3613428600958366,
-            "d": 1.4197805744739533,
+            "d": 1.0828750498649304,
             "bullish_cross": false,
             "bearish_cross": false
           },
-          "direction": "NEUTRAL"
+          "direction": "BULLISH"
         },
         "donchian_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
           "reason": "Close is inside the prior Donchian channel.",
           "details": {
-            "upper": 1388.0,
-            "lower": 1212.800048828125,
-            "close": 1220.699951171875,
+            "upper": 1391.0,
+            "lower": 1219.199951171875,
+            "close": 1221.0,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -2295,8 +2282,8 @@
           "signal": "BEARISH",
           "reason": "OBV and price trends are both falling; volume participation confirms direction.",
           "details": {
-            "obv_fast": -125554893.0,
-            "obv_slow": -100004201.85,
+            "obv_fast": -122467431.8,
+            "obv_slow": -92419842.15,
             "price_trend_up": false,
             "obv_trend_up": false
           },
@@ -2304,31 +2291,31 @@
         }
       },
       "strategy_counts": {
-        "bullish": 2,
+        "bullish": 3,
         "bearish": 6,
-        "neutral": 7,
+        "neutral": 6,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.275437+00:00",
-      "day_change_pct": -0.025,
-      "last_close": 1220.699951171875
+      "date": "2026-12-30T23:04:54.493293+00:00",
+      "day_change_pct": -0.764,
+      "last_close": 1221.0
     },
     {
       "symbol": "TCS",
-      "orbit_score": 25.31,
-      "weighted_average": -49.38,
+      "orbit_score": 26.67,
+      "weighted_average": -46.67,
       "signal": "AVOID",
-      "reason": "Score 25.31; bullish 0, bearish 8, neutral 7, no-data 0.",
-      "leading_strategy": "donchian_breakout",
+      "reason": "Score 26.67; bullish 0, bearish 6, neutral 9, no-data 0.",
+      "leading_strategy": "supertrend",
       "strategy_breakdown": {
         "rsi_macd_combo": {
           "score": -20.0,
           "signal": "BEARISH",
-          "reason": "RSI is 40.7; MACD is below its signal line.",
+          "reason": "RSI is 44.1; MACD is below its signal line.",
           "details": {
-            "rsi": 40.71494895513421,
-            "macd": -10.193239066466504,
-            "signal_line": 12.471630469676677,
+            "rsi": 44.06802128558778,
+            "macd": -3.110919042771002,
+            "signal_line": 18.137847853712472,
             "cross_up": false,
             "cross_down": false
           },
@@ -2339,10 +2326,10 @@
           "signal": "NEUTRAL",
           "reason": "Mixed EMA structure; no fresh 50/200 cross.",
           "details": {
-            "ema9": 2497.4625003792453,
-            "ema21": 2522.6496051385448,
-            "ema50": 2482.400879966674,
-            "ema200": 2484.5115409292143,
+            "ema9": 2513.728149888119,
+            "ema21": 2531.6745754180242,
+            "ema50": 2484.441736196181,
+            "ema200": 2485.0352759903744,
             "golden_cross": false,
             "death_cross": false
           },
@@ -2353,10 +2340,10 @@
           "signal": "BEARISH",
           "reason": "Close is below the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 2432.39990234375,
-            "vwap_approx": 2576.185249081725,
-            "volume": 2119049.0,
-            "average_volume": 3225738.05,
+            "close": 2470.699951171875,
+            "vwap_approx": 2581.1159475692184,
+            "volume": 2253976.0,
+            "average_volume": 3379582.25,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -2368,9 +2355,9 @@
           "reason": "No confirmed daily range breakout/retest. Opening range and retest are daily-bar approximations, not intraday confirmation.",
           "details": {
             "proxy_high": 2743.0,
-            "proxy_low": 2448.0,
-            "close": 2432.39990234375,
-            "rsi": 40.71494895513421,
+            "proxy_low": 2456.89990234375,
+            "close": 2470.699951171875,
+            "rsi": 44.06802128558778,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -2382,22 +2369,22 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.12107015497796272,
+            "bandwidth": 0.11373593880571703,
             "squeeze_threshold": 0.10775436182581535,
             "prior_squeeze": false,
-            "upper": 2713.2941607169505,
-            "lower": 2403.545853931487,
-            "close": 2432.39990234375
+            "upper": 2714.095091226566,
+            "lower": 2422.014942953121,
+            "close": 2470.699951171875
           },
           "direction": "NEUTRAL"
         },
         "rsi_divergence": {
-          "score": -30.0,
+          "score": -65.0,
           "signal": "BEARISH",
-          "reason": "RSI divergence: hidden bullish, regular bearish.",
+          "reason": "RSI divergence: regular bearish.",
           "details": {
             "regular_bullish": false,
-            "hidden_bullish": true,
+            "hidden_bullish": false,
             "regular_bearish": true,
             "hidden_bearish": false
           },
@@ -2406,22 +2393,22 @@
         "adx_trend": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "ADX 16.3: weak/sideways trend; DI direction is negative.",
+          "reason": "ADX 17.2: weak/sideways trend; DI direction is negative.",
           "details": {
-            "adx": 16.322625691703024,
-            "plus_di": 17.82458346172508,
-            "minus_di": 19.881033733453133
+            "adx": 17.158676696349,
+            "plus_di": 17.616110490470138,
+            "minus_di": 21.70214555250225
           },
           "direction": "NEUTRAL"
         },
         "parabolic_sar": {
           "score": -25.0,
           "signal": "BEARISH",
-          "reason": "SAR direction is down without a fresh confirmed flip; RSI 40.7.",
+          "reason": "SAR direction is down without a fresh confirmed flip; RSI 44.1.",
           "details": {
-            "close": 2432.39990234375,
-            "sar": 2611.3409198826985,
-            "rsi": 40.71494895513421,
+            "close": 2470.699951171875,
+            "sar": 2634.0374222743735,
+            "rsi": 44.06802128558778,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -2442,14 +2429,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 72.6% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 73.8% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 2432.39990234375,
+            "close": 2470.699951171875,
             "high_52w": 3350.0,
-            "proximity": 0.7260895230876866,
-            "atr": 67.75660291145377,
+            "proximity": 0.7375223734841417,
+            "atr": 66.84556485416175,
             "volume_spike": false,
-            "suggested_atr_stop": 2296.8866965208426
+            "suggested_atr_stop": 2337.0088214635516
           },
           "direction": "NEUTRAL"
         },
@@ -2458,55 +2445,55 @@
           "signal": "BEARISH",
           "reason": "Supertrend is bearish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 2669.784341539455,
+            "supertrend": 2663.4547968059915,
             "atr_period": 10,
             "multiplier": 3
           },
           "direction": "BEARISH"
         },
         "ichimoku": {
-          "score": -70.0,
-          "signal": "BEARISH",
-          "reason": "Price is below the Ichimoku cloud; Tenkan is below Kijun.",
+          "score": 0.0,
+          "signal": "NEUTRAL",
+          "reason": "Price is inside the Ichimoku cloud; Tenkan is above Kijun.",
           "details": {
-            "tenkan": 2496.199951171875,
-            "kijun": 2572.0,
-            "cloud_top": 2534.0999755859375,
-            "cloud_bottom": 2504.300048828125
+            "tenkan": 2533.0999755859375,
+            "kijun": 2530.0,
+            "cloud_top": 2531.5499877929688,
+            "cloud_bottom": 2449.0
           },
-          "direction": "BEARISH"
+          "direction": "NEUTRAL"
         },
         "stochastic_rsi": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Stochastic RSI %K is 2.9 and %D is 3.3; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 2.9 and %D is 4.7; no extreme confirmed cross.",
           "details": {
             "k": 2.915809306891854,
-            "d": 3.3087502165525096,
+            "d": 4.7466228345810055,
             "bullish_cross": false,
             "bearish_cross": false
           },
           "direction": "NEUTRAL"
         },
         "donchian_breakout": {
-          "score": -80.0,
-          "signal": "BEARISH",
-          "reason": "Close is below the prior Donchian channel.",
+          "score": 0.0,
+          "signal": "NEUTRAL",
+          "reason": "Close is inside the prior Donchian channel.",
           "details": {
             "upper": 2743.0,
-            "lower": 2444.89990234375,
-            "close": 2432.39990234375,
+            "lower": 2448.0,
+            "close": 2470.699951171875,
             "lookback": 20
           },
-          "direction": "BEARISH"
+          "direction": "NEUTRAL"
         },
         "obv_volume": {
           "score": -65.0,
           "signal": "BEARISH",
           "reason": "OBV and price trends are both falling; volume participation confirms direction.",
           "details": {
-            "obv_fast": -168073525.8,
-            "obv_slow": -166259866.95,
+            "obv_fast": -166851882.3,
+            "obv_slow": -166055874.3,
             "price_trend_up": false,
             "obv_trend_up": false
           },
@@ -2515,30 +2502,30 @@
       },
       "strategy_counts": {
         "bullish": 0,
-        "bearish": 8,
-        "neutral": 7,
+        "bearish": 6,
+        "neutral": 9,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.290816+00:00",
-      "day_change_pct": -1.55,
-      "last_close": 2432.39990234375
+      "date": "2026-12-30T23:04:54.503929+00:00",
+      "day_change_pct": -0.871,
+      "last_close": 2470.699951171875
     },
     {
       "symbol": "INFY",
-      "orbit_score": 33.75,
-      "weighted_average": -32.5,
+      "orbit_score": 26.07,
+      "weighted_average": -47.86,
       "signal": "AVOID",
-      "reason": "Score 33.75; bullish 2, bearish 6, neutral 7, no-data 0.",
+      "reason": "Score 26.07; bullish 1, bearish 6, neutral 8, no-data 0.",
       "leading_strategy": "ema_stack",
       "strategy_breakdown": {
         "rsi_macd_combo": {
           "score": 5.0,
           "signal": "BULLISH",
-          "reason": "RSI is 39.7; MACD is below its signal line.",
+          "reason": "RSI is 39.8; MACD is below its signal line.",
           "details": {
-            "rsi": 39.67376074074233,
-            "macd": -17.644919168640172,
-            "signal_line": -7.980194649828734,
+            "rsi": 39.75960935802941,
+            "macd": -16.372849969757,
+            "signal_line": -5.564013520125874,
             "cross_up": false,
             "cross_down": false
           },
@@ -2549,10 +2536,10 @@
           "signal": "BEARISH",
           "reason": "Bearish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 1106.175446384867,
-            "ema21": 1128.712632026194,
-            "ema50": 1132.2527581805523,
-            "ema200": 1187.1982828063494,
+            "ema9": 1110.7193079810836,
+            "ema21": 1132.7838952288132,
+            "ema50": 1134.0589932083299,
+            "ema200": 1188.1952504727449,
             "golden_cross": false,
             "death_cross": false
           },
@@ -2563,10 +2550,10 @@
           "signal": "BEARISH",
           "reason": "Close is below the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 1088.0,
-            "vwap_approx": 1168.8188513184707,
-            "volume": 4599992.0,
-            "average_volume": 9632975.9,
+            "close": 1088.5,
+            "vwap_approx": 1170.8741133168865,
+            "volume": 4099265.0,
+            "average_volume": 10460337.5,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -2579,8 +2566,8 @@
           "details": {
             "proxy_high": 1261.5,
             "proxy_low": 1079.0,
-            "close": 1088.0,
-            "rsi": 39.67376074074233,
+            "close": 1088.5,
+            "rsi": 39.75960935802941,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -2592,12 +2579,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.1886214494081037,
-            "squeeze_threshold": 0.1085482286138243,
+            "bandwidth": 0.1824293689663009,
+            "squeeze_threshold": 0.09784373777703843,
             "prior_squeeze": false,
-            "upper": 1257.4888777690962,
-            "lower": 1040.7411393207476,
-            "close": 1088.0
+            "upper": 1258.7707059457841,
+            "lower": 1048.3293062612472,
+            "close": 1088.5
           },
           "direction": "NEUTRAL"
         },
@@ -2616,22 +2603,22 @@
         "adx_trend": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "ADX 17.5: weak/sideways trend; DI direction is negative.",
+          "reason": "ADX 17.9: weak/sideways trend; DI direction is negative.",
           "details": {
-            "adx": 17.503113310763908,
-            "plus_di": 20.58766531818554,
-            "minus_di": 26.691336493506704
+            "adx": 17.85643752215757,
+            "plus_di": 18.81107888821927,
+            "minus_di": 28.13262669242406
           },
           "direction": "NEUTRAL"
         },
         "parabolic_sar": {
           "score": -25.0,
           "signal": "BEARISH",
-          "reason": "SAR direction is down without a fresh confirmed flip; RSI 39.7.",
+          "reason": "SAR direction is down without a fresh confirmed flip; RSI 39.8.",
           "details": {
-            "close": 1088.0,
-            "sar": 1183.1724419320049,
-            "rsi": 39.67376074074233,
+            "close": 1088.5,
+            "sar": 1194.9582715260124,
+            "rsi": 39.75960935802941,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -2654,12 +2641,12 @@
           "signal": "NEUTRAL",
           "reason": "Price is 63.0% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 1088.0,
+            "close": 1088.5,
             "high_52w": 1728.0,
-            "proximity": 0.6296296296296297,
-            "atr": 29.975695899878907,
+            "proximity": 0.6299189814814815,
+            "atr": 30.6276725075619,
             "volume_spike": false,
-            "suggested_atr_stop": 1028.0486082002421
+            "suggested_atr_stop": 1027.2446549848762
           },
           "direction": "NEUTRAL"
         },
@@ -2668,7 +2655,7 @@
           "signal": "BEARISH",
           "reason": "Supertrend is bearish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 1178.0268156999787,
+            "supertrend": 1171.829783015167,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -2679,24 +2666,24 @@
           "signal": "BEARISH",
           "reason": "Price is below the Ichimoku cloud; Tenkan is below Kijun.",
           "details": {
-            "tenkan": 1105.0,
+            "tenkan": 1116.2999877929688,
             "kijun": 1169.2999877929688,
-            "cloud_top": 1149.7750244140625,
-            "cloud_bottom": 1137.1499938964844
+            "cloud_top": 1144.25,
+            "cloud_bottom": 1142.7999877929688
           },
           "direction": "BEARISH"
         },
         "stochastic_rsi": {
-          "score": 75.0,
-          "signal": "BULLISH",
-          "reason": "Stochastic RSI %K is 6.4 and %D is 5.5; oversold bullish cross.",
+          "score": 0.0,
+          "signal": "NEUTRAL",
+          "reason": "Stochastic RSI %K is 4.4 and %D is 6.3; no extreme confirmed cross.",
           "details": {
-            "k": 6.409302047893134,
-            "d": 5.532585136113375,
-            "bullish_cross": true,
+            "k": 4.369287303529404,
+            "d": 6.287340385514344,
+            "bullish_cross": false,
             "bearish_cross": false
           },
-          "direction": "BULLISH"
+          "direction": "NEUTRAL"
         },
         "donchian_breakout": {
           "score": 0.0,
@@ -2704,8 +2691,8 @@
           "reason": "Close is inside the prior Donchian channel.",
           "details": {
             "upper": 1261.5,
-            "lower": 1077.0999755859375,
-            "close": 1088.0,
+            "lower": 1079.0,
+            "close": 1088.5,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -2715,8 +2702,8 @@
           "signal": "BEARISH",
           "reason": "OBV and price trends are both falling; volume participation confirms direction.",
           "details": {
-            "obv_fast": -191157034.3,
-            "obv_slow": -178502135.6,
+            "obv_fast": -189672793.6,
+            "obv_slow": -177536842.35,
             "price_trend_up": false,
             "obv_trend_up": false
           },
@@ -2724,31 +2711,31 @@
         }
       },
       "strategy_counts": {
-        "bullish": 2,
+        "bullish": 1,
         "bearish": 6,
-        "neutral": 7,
+        "neutral": 8,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.306261+00:00",
-      "day_change_pct": -0.046,
-      "last_close": 1088.0
+      "date": "2026-12-30T23:04:54.514371+00:00",
+      "day_change_pct": -0.439,
+      "last_close": 1088.5
     },
     {
       "symbol": "HDFCBANK",
-      "orbit_score": 37.5,
-      "weighted_average": -25.0,
+      "orbit_score": 44.29,
+      "weighted_average": -11.43,
       "signal": "AVOID",
-      "reason": "Score 37.50; bullish 2, bearish 8, neutral 5, no-data 0.",
+      "reason": "Score 44.29; bullish 2, bearish 5, neutral 8, no-data 0.",
       "leading_strategy": "bollinger_squeeze",
       "strategy_breakdown": {
         "rsi_macd_combo": {
           "score": -20.0,
           "signal": "BEARISH",
-          "reason": "RSI is 41.8; MACD is below its signal line.",
+          "reason": "RSI is 51.0; MACD is below its signal line.",
           "details": {
-            "rsi": 41.847003992723344,
-            "macd": 8.917156039551173,
-            "signal_line": 16.870573951467026,
+            "rsi": 50.99609173292887,
+            "macd": 12.28242388578235,
+            "signal_line": 18.85892842944599,
             "cross_up": false,
             "cross_down": false
           },
@@ -2759,10 +2746,10 @@
           "signal": "BULLISH",
           "reason": "Bullish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 856.1345621752489,
-            "ema21": 854.0553197988677,
-            "ema50": 822.2488999862431,
-            "ema200": 802.82921631234,
+            "ema9": 862.2182057708189,
+            "ema21": 856.2808529994576,
+            "ema50": 821.8590596676012,
+            "ema200": 802.5380527798714,
             "golden_cross": false,
             "death_cross": false
           },
@@ -2773,10 +2760,10 @@
           "signal": "BEARISH",
           "reason": "Close is below the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 831.7999877929688,
-            "vwap_approx": 864.6502666796714,
-            "volume": 23820428.0,
-            "average_volume": 23290844.15,
+            "close": 850.75,
+            "vwap_approx": 866.2065138421735,
+            "volume": 23532295.0,
+            "average_volume": 24232439.45,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -2789,8 +2776,8 @@
           "details": {
             "proxy_high": 886.2999877929688,
             "proxy_low": 846.0,
-            "close": 831.7999877929688,
-            "rsi": 41.847003992723344,
+            "close": 850.75,
+            "rsi": 50.99609173292887,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -2802,12 +2789,12 @@
           "signal": "BEARISH",
           "reason": "Downside breakout after a volatility squeeze.",
           "details": {
-            "bandwidth": 0.04971122098265939,
-            "squeeze_threshold": 0.03786492719180862,
+            "bandwidth": 0.03553292479914974,
+            "squeeze_threshold": 0.05778948635476379,
             "prior_squeeze": true,
-            "upper": 886.013299787628,
-            "lower": 843.0367063158877,
-            "close": 831.7999877929688
+            "upper": 881.7292557250685,
+            "lower": 850.9457503784472,
+            "close": 850.75
           },
           "direction": "BEARISH"
         },
@@ -2826,26 +2813,26 @@
         "adx_trend": {
           "score": -55.0,
           "signal": "BEARISH",
-          "reason": "ADX 27.4: strong trend; DI direction is negative.",
+          "reason": "ADX 27.8: strong trend; DI direction is negative.",
           "details": {
-            "adx": 27.421407569762177,
-            "plus_di": 15.983090447244491,
-            "minus_di": 25.448972689634868
+            "adx": 27.773303868171816,
+            "plus_di": 17.86183813134513,
+            "minus_di": 21.579556697703914
           },
           "direction": "BEARISH"
         },
         "parabolic_sar": {
-          "score": -25.0,
-          "signal": "BEARISH",
-          "reason": "SAR direction is down without a fresh confirmed flip; RSI 41.8.",
+          "score": 0.0,
+          "signal": "NEUTRAL",
+          "reason": "SAR direction is down without a fresh confirmed flip; RSI 51.0.",
           "details": {
-            "close": 831.7999877929688,
-            "sar": 881.2954774388282,
-            "rsi": 41.847003992723344,
+            "close": 850.75,
+            "sar": 883.5994433046876,
+            "rsi": 50.99609173292887,
             "bullish_flip": false,
             "bearish_flip": false
           },
-          "direction": "BEARISH"
+          "direction": "NEUTRAL"
         },
         "insider_form4": {
           "score": 0.0,
@@ -2862,14 +2849,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 82.7% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 84.5% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 831.7999877929688,
+            "close": 850.75,
             "high_52w": 1006.4000244140624,
-            "proximity": 0.8265103016837189,
-            "atr": 16.637793884928897,
+            "proximity": 0.8453398046123025,
+            "atr": 16.033008799154196,
             "volume_spike": false,
-            "suggested_atr_stop": 798.524400023111
+            "suggested_atr_stop": 818.6839824016917
           },
           "direction": "NEUTRAL"
         },
@@ -2878,7 +2865,7 @@
           "signal": "BULLISH",
           "reason": "Supertrend is bullish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 794.0978768055134,
+            "supertrend": 807.6642804349453,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -2889,9 +2876,9 @@
           "signal": "NEUTRAL",
           "reason": "Price is inside the Ichimoku cloud; Tenkan is above Kijun.",
           "details": {
-            "tenkan": 856.875,
+            "tenkan": 864.0249938964844,
             "kijun": 850.1749877929688,
-            "cloud_top": 853.5249938964844,
+            "cloud_top": 857.0999908447266,
             "cloud_bottom": 777.75
           },
           "direction": "NEUTRAL"
@@ -2899,66 +2886,66 @@
         "stochastic_rsi": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Stochastic RSI %K is 0.0 and %D is 0.1; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 0.0 and %D is 0.3; no extreme confirmed cross.",
           "details": {
             "k": 0.0,
-            "d": 0.13119051237407078,
+            "d": 0.26238102474814157,
             "bullish_cross": false,
             "bearish_cross": false
           },
           "direction": "NEUTRAL"
         },
         "donchian_breakout": {
-          "score": -80.0,
-          "signal": "BEARISH",
-          "reason": "Close is below the prior Donchian channel.",
+          "score": 0.0,
+          "signal": "NEUTRAL",
+          "reason": "Close is inside the prior Donchian channel.",
           "details": {
             "upper": 886.2999877929688,
-            "lower": 845.2000122070312,
-            "close": 831.7999877929688,
+            "lower": 846.0,
+            "close": 850.75,
             "lookback": 20
           },
-          "direction": "BEARISH"
+          "direction": "NEUTRAL"
         },
         "obv_volume": {
-          "score": -65.0,
-          "signal": "BEARISH",
-          "reason": "OBV and price trends are both falling; volume participation confirms direction.",
+          "score": 0.0,
+          "signal": "NEUTRAL",
+          "reason": "OBV and price trends are diverging; volume participation does not confirm direction.",
           "details": {
-            "obv_fast": -801987373.7,
-            "obv_slow": -773182346.75,
-            "price_trend_up": false,
+            "obv_fast": -788861515.7,
+            "obv_slow": -768888044.9,
+            "price_trend_up": true,
             "obv_trend_up": false
           },
-          "direction": "BEARISH"
+          "direction": "NEUTRAL"
         }
       },
       "strategy_counts": {
         "bullish": 2,
-        "bearish": 8,
-        "neutral": 5,
+        "bearish": 5,
+        "neutral": 8,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.321685+00:00",
-      "day_change_pct": -2.227,
-      "last_close": 831.7999877929688
+      "date": "2026-12-30T23:04:54.524787+00:00",
+      "day_change_pct": -0.793,
+      "last_close": 850.75
     },
     {
       "symbol": "SBIN",
-      "orbit_score": 35.42,
-      "weighted_average": -29.17,
+      "orbit_score": 32.5,
+      "weighted_average": -35.0,
       "signal": "AVOID",
-      "reason": "Score 35.42; bullish 1, bearish 5, neutral 9, no-data 0.",
+      "reason": "Score 32.50; bullish 1, bearish 5, neutral 9, no-data 0.",
       "leading_strategy": "supertrend",
       "strategy_breakdown": {
         "rsi_macd_combo": {
           "score": -20.0,
           "signal": "BEARISH",
-          "reason": "RSI is 43.4; MACD is below its signal line.",
+          "reason": "RSI is 46.6; MACD is below its signal line.",
           "details": {
-            "rsi": 43.3722527795019,
-            "macd": -1.2332357817892898,
-            "signal_line": 5.824924793282343,
+            "rsi": 46.6319186610484,
+            "macd": 1.0033587007471851,
+            "signal_line": 7.58946493705025,
             "cross_up": false,
             "cross_down": false
           },
@@ -2969,10 +2956,10 @@
           "signal": "NEUTRAL",
           "reason": "Mixed EMA structure; no fresh 50/200 cross.",
           "details": {
-            "ema9": 1091.15722645309,
-            "ema21": 1097.8161541404938,
-            "ema50": 1078.3328098072095,
-            "ema200": 1032.066907061991,
+            "ema9": 1096.0215452733937,
+            "ema21": 1100.4277744373558,
+            "ema50": 1078.6035387311006,
+            "ema200": 1031.6685850106355,
             "golden_cross": false,
             "death_cross": false
           },
@@ -2983,10 +2970,10 @@
           "signal": "BEARISH",
           "reason": "Close is below the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 1071.699951171875,
-            "vwap_approx": 1108.4813047550251,
-            "volume": 6919375.0,
-            "average_volume": 9828395.65,
+            "close": 1085.0999755859375,
+            "vwap_approx": 1111.3922425968328,
+            "volume": 6778784.0,
+            "average_volume": 10198863.5,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -2999,8 +2986,8 @@
           "details": {
             "proxy_high": 1164.5,
             "proxy_low": 1061.9000244140625,
-            "close": 1071.699951171875,
-            "rsi": 43.3722527795019,
+            "close": 1085.0999755859375,
+            "rsi": 46.6319186610484,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -3012,12 +2999,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.07978317326824451,
+            "bandwidth": 0.07641361248170675,
             "squeeze_threshold": 0.07343355921934928,
             "prior_squeeze": false,
-            "upper": 1152.2050825261363,
-            "lower": 1063.8049272394887,
-            "close": 1071.699951171875
+            "upper": 1153.6605991982367,
+            "lower": 1068.7494105673884,
+            "close": 1085.0999755859375
           },
           "direction": "NEUTRAL"
         },
@@ -3034,24 +3021,24 @@
           "direction": "BULLISH"
         },
         "adx_trend": {
-          "score": -20.0,
+          "score": -55.0,
           "signal": "BEARISH",
-          "reason": "ADX 24.2: developing trend; DI direction is negative.",
+          "reason": "ADX 25.6: strong trend; DI direction is negative.",
           "details": {
-            "adx": 24.20204036374476,
-            "plus_di": 17.19122644973409,
-            "minus_di": 19.639097647309015
+            "adx": 25.55247830292621,
+            "plus_di": 18.365639890415714,
+            "minus_di": 18.931279849389202
           },
           "direction": "BEARISH"
         },
         "parabolic_sar": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 43.4.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 46.6.",
           "details": {
-            "close": 1071.699951171875,
-            "sar": 1064.2861048828127,
-            "rsi": 43.3722527795019,
+            "close": 1085.0999755859375,
+            "sar": 1062.6980249023438,
+            "rsi": 46.6319186610484,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -3072,14 +3059,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 86.8% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 87.9% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 1071.699951171875,
+            "close": 1085.0999755859375,
             "high_52w": 1234.699951171875,
-            "proximity": 0.8679841204777777,
-            "atr": 23.457207556850243,
+            "proximity": 0.8788369794264999,
+            "atr": 23.6462235227618,
             "volume_spike": false,
-            "suggested_atr_stop": 1024.7855360581746
+            "suggested_atr_stop": 1037.8075285404138
           },
           "direction": "NEUTRAL"
         },
@@ -3088,7 +3075,7 @@
           "signal": "BEARISH",
           "reason": "Supertrend is bearish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 1151.4371746845236,
+            "supertrend": 1160.1302605544186,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -3099,20 +3086,20 @@
           "signal": "NEUTRAL",
           "reason": "Price is inside the Ichimoku cloud; Tenkan is below Kijun.",
           "details": {
-            "tenkan": 1086.9500122070312,
+            "tenkan": 1091.75,
             "kijun": 1121.75,
-            "cloud_top": 1104.3500061035156,
-            "cloud_bottom": 1062.5
+            "cloud_top": 1106.75,
+            "cloud_bottom": 1060.0999755859375
           },
           "direction": "NEUTRAL"
         },
         "stochastic_rsi": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Stochastic RSI %K is 21.3 and %D is 28.1; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 30.0 and %D is 29.6; no extreme confirmed cross.",
           "details": {
-            "k": 21.31323722092055,
-            "d": 28.097985504702205,
+            "k": 30.01015463410523,
+            "d": 29.579470803329368,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -3123,9 +3110,9 @@
           "signal": "NEUTRAL",
           "reason": "Close is inside the prior Donchian channel.",
           "details": {
-            "upper": 1148.300048828125,
+            "upper": 1164.5,
             "lower": 1061.9000244140625,
-            "close": 1071.699951171875,
+            "close": 1085.0999755859375,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -3135,8 +3122,8 @@
           "signal": "BEARISH",
           "reason": "OBV and price trends are both falling; volume participation confirms direction.",
           "details": {
-            "obv_fast": 448110798.6,
-            "obv_slow": 455992527.75,
+            "obv_fast": 447616722.6,
+            "obv_slow": 457153674.95,
             "price_trend_up": false,
             "obv_trend_up": false
           },
@@ -3149,26 +3136,26 @@
         "neutral": 9,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.337168+00:00",
-      "day_change_pct": -1.235,
-      "last_close": 1071.699951171875
+      "date": "2026-12-30T23:04:54.535342+00:00",
+      "day_change_pct": -1.516,
+      "last_close": 1085.0999755859375
     },
     {
       "symbol": "BTC-USD",
-      "orbit_score": 50.83,
-      "weighted_average": 1.67,
+      "orbit_score": 50.31,
+      "weighted_average": 0.62,
       "signal": "WATCH",
-      "reason": "Score 50.83; bullish 5, bearish 4, neutral 6, no-data 0. Crypto is watch-only.",
+      "reason": "Score 50.31; bullish 4, bearish 4, neutral 7, no-data 0. Crypto is watch-only.",
       "leading_strategy": "ema_stack",
       "strategy_breakdown": {
         "rsi_macd_combo": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "RSI is 45.9; MACD is above its signal line.",
+          "reason": "RSI is 49.6; MACD is above its signal line.",
           "details": {
-            "rsi": 45.858787701164324,
-            "macd": -1330.3797089216387,
-            "signal_line": -2203.7100744629224,
+            "rsi": 49.57930994352017,
+            "macd": -1236.2399297193551,
+            "signal_line": -2184.882118622466,
             "cross_up": false,
             "cross_down": false
           },
@@ -3179,10 +3166,10 @@
           "signal": "BEARISH",
           "reason": "Bearish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 48344.19047339457,
-            "ema21": 48793.76172931578,
-            "ema50": 54432.73532312978,
-            "ema200": 67213.30522030739,
+            "ema9": 48580.212348394576,
+            "ema21": 48901.044399770326,
+            "ema50": 54479.01412214939,
+            "ema200": 67225.04760214819,
             "golden_cross": false,
             "death_cross": false
           },
@@ -3193,9 +3180,9 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 48510.01171875,
-            "vwap_approx": 46941.396182397424,
-            "volume": 20165103616.0,
+            "close": 49690.12109375,
+            "vwap_approx": 46975.41952765148,
+            "volume": 21764366336.0,
             "average_volume": 23625620227.9,
             "volume_spike": false,
             "daily_vwap_approximation": true
@@ -3209,8 +3196,8 @@
           "details": {
             "proxy_high": 51023.44921875,
             "proxy_low": 42477.92578125,
-            "close": 48510.01171875,
-            "rsi": 45.858787701164324,
+            "close": 49690.12109375,
+            "rsi": 49.57930994352017,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -3218,18 +3205,18 @@
           "direction": "NEUTRAL"
         },
         "bollinger_squeeze": {
-          "score": 10.0,
-          "signal": "BULLISH",
-          "reason": "Upside breakout after a volatility squeeze.",
+          "score": 0.0,
+          "signal": "NEUTRAL",
+          "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.14831941898577924,
+            "bandwidth": 0.15352502193451478,
             "squeeze_threshold": 0.14889108338450413,
             "prior_squeeze": true,
-            "upper": 50647.67173399559,
-            "lower": 43654.26732850441,
-            "close": 48510.01171875
+            "upper": 50833.931223701446,
+            "lower": 43586.01877629855,
+            "close": 49690.12109375
           },
-          "direction": "BULLISH"
+          "direction": "NEUTRAL"
         },
         "rsi_divergence": {
           "score": -35.0,
@@ -3246,22 +3233,22 @@
         "adx_trend": {
           "score": -55.0,
           "signal": "BEARISH",
-          "reason": "ADX 25.9: strong trend; DI direction is negative.",
+          "reason": "ADX 25.6: strong trend; DI direction is negative.",
           "details": {
-            "adx": 25.936549577376468,
-            "plus_di": 19.80131049281627,
-            "minus_di": 23.48760430146751
+            "adx": 25.647465640396206,
+            "plus_di": 21.03859787616148,
+            "minus_di": 23.006712151977695
           },
           "direction": "BEARISH"
         },
         "parabolic_sar": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 45.9.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 49.6.",
           "details": {
-            "close": 48510.01171875,
+            "close": 49690.12109375,
             "sar": 43974.34691001678,
-            "rsi": 45.858787701164324,
+            "rsi": 49.57930994352017,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -3282,14 +3269,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 55.5% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 56.9% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 48510.01171875,
+            "close": 49690.12109375,
             "high_52w": 87363.7578125,
-            "proximity": 0.555264710829657,
-            "atr": 2391.1145411778175,
+            "proximity": 0.5687727077902817,
+            "atr": 2438.4479675171033,
             "volume_spike": false,
-            "suggested_atr_stop": 43727.78263639437
+            "suggested_atr_stop": 44813.225158715795
           },
           "direction": "NEUTRAL"
         },
@@ -3298,7 +3285,7 @@
           "signal": "BULLISH",
           "reason": "Supertrend is bullish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 41814.985431091314,
+            "supertrend": 41947.51902484132,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -3319,10 +3306,10 @@
         "stochastic_rsi": {
           "score": -20.0,
           "signal": "BEARISH",
-          "reason": "Stochastic RSI %K is 83.1 and %D is 87.1; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 88.9 and %D is 89.0; no extreme confirmed cross.",
           "details": {
-            "k": 83.09757360978598,
-            "d": 87.12409292297697,
+            "k": 88.85443384864512,
+            "d": 89.04304633593001,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -3335,7 +3322,7 @@
           "details": {
             "upper": 50651.15625,
             "lower": 42477.92578125,
-            "close": 48510.01171875,
+            "close": 49690.12109375,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -3345,8 +3332,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": -1607168457673.0,
-            "obv_slow": -1608326077553.95,
+            "obv_fast": -1607008531401.0,
+            "obv_slow": -1608246114417.95,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -3354,14 +3341,14 @@
         }
       },
       "strategy_counts": {
-        "bullish": 5,
+        "bullish": 4,
         "bearish": 4,
-        "neutral": 6,
+        "neutral": 7,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.358019+00:00",
-      "day_change_pct": 0.993,
-      "last_close": 48510.01171875,
+      "date": "2026-12-30T23:04:54.548231+00:00",
+      "day_change_pct": 3.45,
+      "last_close": 49690.12109375,
       "watch_only": true
     },
     {
@@ -3375,11 +3362,11 @@
         "rsi_macd_combo": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "RSI is 50.7; MACD is above its signal line.",
+          "reason": "RSI is 52.7; MACD is above its signal line.",
           "details": {
-            "rsi": 50.73047839615292,
-            "macd": -8.690801322661855,
-            "signal_line": -28.223397172381603,
+            "rsi": 52.692545617050115,
+            "macd": -7.105730487102619,
+            "signal_line": -27.906383005269756,
             "cross_up": false,
             "cross_down": false
           },
@@ -3390,10 +3377,10 @@
           "signal": "NEUTRAL",
           "reason": "Mixed EMA structure; no fresh 50/200 cross.",
           "details": {
-            "ema9": 1551.1016953971116,
-            "ema21": 1541.4672736785842,
-            "ema50": 1662.026511918969,
-            "ema200": 2024.3264069351246,
+            "ema9": 1555.075694420549,
+            "ema21": 1543.273636871056,
+            "ema50": 1662.8057274137605,
+            "ema200": 2024.5241183293256,
             "golden_cross": false,
             "death_cross": false
           },
@@ -3404,9 +3391,9 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 1562.3699951171875,
-            "vwap_approx": 1496.9574281763087,
-            "volume": 7350162432.0,
+            "close": 1582.239990234375,
+            "vwap_approx": 1497.4419629591844,
+            "volume": 7832540160.0,
             "average_volume": 8694523986.3,
             "volume_spike": false,
             "daily_vwap_approximation": true
@@ -3420,8 +3407,8 @@
           "details": {
             "proxy_high": 1623.674560546875,
             "proxy_low": 1303.3399658203125,
-            "close": 1562.3699951171875,
-            "rsi": 50.73047839615292,
+            "close": 1582.239990234375,
+            "rsi": 52.692545617050115,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -3433,12 +3420,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.18789685221681315,
+            "bandwidth": 0.1902882700270941,
             "squeeze_threshold": 0.18454718116950575,
             "prior_squeeze": false,
-            "upper": 1645.3537445660295,
-            "lower": 1362.7473784808453,
-            "close": 1562.3699951171875
+            "upper": 1648.2401766469914,
+            "lower": 1361.8479459116022,
+            "close": 1582.239990234375
           },
           "direction": "NEUTRAL"
         },
@@ -3468,11 +3455,11 @@
         "parabolic_sar": {
           "score": 25.0,
           "signal": "BULLISH",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 50.7.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 52.7.",
           "details": {
-            "close": 1562.3699951171875,
+            "close": 1582.239990234375,
             "sar": 1430.6053936065105,
-            "rsi": 50.73047839615292,
+            "rsi": 52.692545617050115,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -3493,14 +3480,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 55.7% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 56.4% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 1562.3699951171875,
+            "close": 1582.239990234375,
             "high_52w": 2805.4990234375,
-            "proximity": 0.5568955761755564,
+            "proximity": 0.5639780933859319,
             "atr": 81.96129910719459,
             "volume_spike": false,
-            "suggested_atr_stop": 1398.4473969027983
+            "suggested_atr_stop": 1418.3173920199858
           },
           "direction": "NEUTRAL"
         },
@@ -3530,10 +3517,10 @@
         "stochastic_rsi": {
           "score": -20.0,
           "signal": "BEARISH",
-          "reason": "Stochastic RSI %K is 84.5 and %D is 89.5; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 89.0 and %D is 91.0; no extreme confirmed cross.",
           "details": {
-            "k": 84.50287751904595,
-            "d": 89.53887279523,
+            "k": 88.99706609132939,
+            "d": 91.03693565265782,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -3546,7 +3533,7 @@
           "details": {
             "upper": 1623.674560546875,
             "lower": 1303.3399658203125,
-            "close": 1562.3699951171875,
+            "close": 1582.239990234375,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -3556,8 +3543,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": -625551747521.9,
-            "obv_slow": -628882812463.65,
+            "obv_fast": -625503509749.1,
+            "obv_slow": -628858693577.25,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -3570,29 +3557,29 @@
         "neutral": 8,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.377410+00:00",
-      "day_change_pct": 1.701,
-      "last_close": 1562.3699951171875,
+      "date": "2026-12-30T23:04:54.561147+00:00",
+      "day_change_pct": 2.995,
+      "last_close": 1582.239990234375,
       "watch_only": true
     }
   ],
   "top_signals": [
     {
       "symbol": "META",
-      "orbit_score": 71.56,
-      "weighted_average": 43.12,
+      "orbit_score": 69.38,
+      "weighted_average": 38.75,
       "signal": "BUY",
-      "reason": "Score 71.56; bullish 7, bearish 1, neutral 7, no-data 0.",
+      "reason": "Score 69.38; bullish 7, bearish 1, neutral 7, no-data 0.",
       "leading_strategy": "ema_stack",
       "strategy_breakdown": {
         "rsi_macd_combo": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "RSI is 56.8; MACD is above its signal line.",
+          "reason": "RSI is 57.0; MACD is above its signal line.",
           "details": {
-            "rsi": 56.753991125752115,
-            "macd": 23.205524672745128,
-            "signal_line": 20.32629516224513,
+            "rsi": 56.968564142761664,
+            "macd": 23.25897060290015,
+            "signal_line": 20.336984348276136,
             "cross_up": false,
             "cross_down": false
           },
@@ -3603,10 +3590,10 @@
           "signal": "BULLISH",
           "reason": "Bullish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 712.7606567162675,
-            "ema21": 689.6799507839678,
-            "ema50": 668.2529780583199,
-            "ema200": 647.2836757690702,
+            "ema9": 712.8946532982987,
+            "ema21": 689.7408583212548,
+            "ema50": 668.2792518866169,
+            "ema200": 647.2521197158835,
             "golden_cross": false,
             "death_cross": false
           },
@@ -3617,10 +3604,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 704.52001953125,
-            "vwap_approx": 681.1482492925345,
-            "volume": 4545441.0,
-            "average_volume": 13386660.0,
+            "close": 705.1900024414062,
+            "vwap_approx": 681.7508164837092,
+            "volume": 10554135.0,
+            "average_volume": 13387310.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -3633,8 +3620,8 @@
           "details": {
             "proxy_high": 744.6400146484375,
             "proxy_low": 621.7999877929688,
-            "close": 704.52001953125,
-            "rsi": 56.753991125752115,
+            "close": 705.1900024414062,
+            "rsi": 56.968564142761664,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -3646,12 +3633,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.21530406196506435,
-            "squeeze_threshold": 0.1411291444249616,
+            "bandwidth": 0.21540241003307112,
+            "squeeze_threshold": 0.14112914442496188,
             "prior_squeeze": false,
-            "upper": 758.0188955685899,
-            "lower": 610.6760995485977,
-            "close": 704.52001953125
+            "upper": 758.089654739551,
+            "lower": 610.6723386686522,
+            "close": 705.1900024414062
           },
           "direction": "NEUTRAL"
         },
@@ -3668,24 +3655,24 @@
           "direction": "NEUTRAL"
         },
         "adx_trend": {
-          "score": 55.0,
+          "score": 20.0,
           "signal": "BULLISH",
-          "reason": "ADX 25.2: strong trend; DI direction is positive.",
+          "reason": "ADX 24.9: developing trend; DI direction is positive.",
           "details": {
-            "adx": 25.233043038684297,
-            "plus_di": 26.769302776995428,
-            "minus_di": 18.66956346178859
+            "adx": 24.926865376589006,
+            "plus_di": 26.31782782073368,
+            "minus_di": 20.041233676165348
           },
           "direction": "BULLISH"
         },
         "parabolic_sar": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "SAR direction is down without a fresh confirmed flip; RSI 56.8.",
+          "reason": "SAR direction is down without a fresh confirmed flip; RSI 57.0.",
           "details": {
-            "close": 704.52001953125,
+            "close": 705.1900024414062,
             "sar": 744.6400146484375,
-            "rsi": 56.753991125752115,
+            "rsi": 56.968564142761664,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -3759,14 +3746,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 90.3% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 90.4% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 704.52001953125,
+            "close": 705.1900024414062,
             "high_52w": 779.8200073242188,
-            "proximity": 0.9034392717733107,
-            "atr": 21.401918096838536,
+            "proximity": 0.9042984224797092,
+            "atr": 21.76906200029836,
             "volume_spike": false,
-            "suggested_atr_stop": 661.7161833375729
+            "suggested_atr_stop": 661.6518784408096
           },
           "direction": "NEUTRAL"
         },
@@ -3775,7 +3762,7 @@
           "signal": "BULLISH",
           "reason": "Supertrend is bullish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 652.1522019947084,
+            "supertrend": 648.0401902759585,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -3796,10 +3783,10 @@
         "stochastic_rsi": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Stochastic RSI %K is 53.1 and %D is 75.1; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 53.6 and %D is 75.3; no extreme confirmed cross.",
           "details": {
-            "k": 53.14923659332633,
-            "d": 75.14875476748904,
+            "k": 53.638499109927785,
+            "d": 75.31184227302285,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -3812,7 +3799,7 @@
           "details": {
             "upper": 744.6400146484375,
             "lower": 622.4500122070312,
-            "close": 704.52001953125,
+            "close": 705.1900024414062,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -3822,8 +3809,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": 92355535.9,
-            "obv_slow": 72764852.95,
+            "obv_fast": 97771566.5,
+            "obv_slow": 78482618.25,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -3836,9 +3823,9 @@
         "neutral": 7,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.212725+00:00",
-      "day_change_pct": -2.431,
-      "last_close": 704.52001953125
+      "date": "2026-12-30T23:04:54.451050+00:00",
+      "day_change_pct": -2.338,
+      "last_close": 705.1900024414062
     },
     {
       "symbol": "AMZN",
@@ -3851,11 +3838,11 @@
         "rsi_macd_combo": {
           "score": -5.0,
           "signal": "BEARISH",
-          "reason": "RSI is 60.8; MACD is above its signal line.",
+          "reason": "RSI is 60.4; MACD is above its signal line.",
           "details": {
-            "rsi": 60.797344904022125,
-            "macd": 4.596150986556722,
-            "signal_line": 2.876968061367838,
+            "rsi": 60.41607876310894,
+            "macd": 4.573366962674072,
+            "signal_line": 2.872411256591308,
             "cross_up": false,
             "cross_down": false
           },
@@ -3866,10 +3853,10 @@
           "signal": "BULLISH",
           "reason": "Bullish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 269.60949747019885,
-            "ema21": 264.4102378323304,
-            "ema50": 260.24602161866716,
-            "ema200": 250.91932993894335,
+            "ema9": 269.5523746674645,
+            "ema21": 264.38427292199657,
+            "ema50": 260.23482106533913,
+            "ema200": 250.9037470906669,
             "golden_cross": false,
             "death_cross": false
           },
@@ -3880,10 +3867,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 272.1256103515625,
-            "vwap_approx": 260.52741624585155,
-            "volume": 8503020.0,
-            "average_volume": 38475055.0,
+            "close": 271.8399963378906,
+            "vwap_approx": 260.77261577937253,
+            "volume": 24244334.0,
+            "average_volume": 38476995.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -3896,8 +3883,8 @@
           "details": {
             "proxy_high": 275.6000061035156,
             "proxy_low": 245.55999755859372,
-            "close": 272.1256103515625,
-            "rsi": 60.797344904022125,
+            "close": 271.8399963378906,
+            "rsi": 60.41607876310894,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -3909,12 +3896,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.1352440220525993,
+            "bandwidth": 0.13500342056432357,
             "squeeze_threshold": 0.08521774456189711,
             "prior_squeeze": false,
-            "upper": 279.64199501636176,
-            "lower": 244.2175585114703,
-            "close": 272.1256103515625
+            "upper": 279.5952399969014,
+            "lower": 244.2357521295634,
+            "close": 271.8399963378906
           },
           "direction": "NEUTRAL"
         },
@@ -3933,22 +3920,22 @@
         "adx_trend": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "ADX 13.5: weak/sideways trend; DI direction is positive.",
+          "reason": "ADX 13.0: weak/sideways trend; DI direction is positive.",
           "details": {
-            "adx": 13.527855604569012,
-            "plus_di": 31.75272666904838,
-            "minus_di": 20.363102226700633
+            "adx": 12.993272769368362,
+            "plus_di": 30.142695578384203,
+            "minus_di": 22.56801658171219
           },
           "direction": "NEUTRAL"
         },
         "parabolic_sar": {
           "score": 25.0,
           "signal": "BULLISH",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 60.8.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 60.4.",
           "details": {
-            "close": 272.1256103515625,
+            "close": 271.8399963378906,
             "sar": 258.3757105125755,
-            "rsi": 60.797344904022125,
+            "rsi": 60.41607876310894,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -3969,14 +3956,14 @@
         "momentum_breakout": {
           "score": 25.0,
           "signal": "BULLISH",
-          "reason": "Price is 94.8% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 94.7% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 272.1256103515625,
+            "close": 271.8399963378906,
             "high_52w": 287.20001220703125,
-            "proximity": 0.9475125305893016,
-            "atr": 6.3440169172163685,
+            "proximity": 0.9465180528680891,
+            "atr": 6.493302369922842,
             "volume_spike": false,
-            "suggested_atr_stop": 259.43757651712974
+            "suggested_atr_stop": 258.85339159804494
           },
           "direction": "BULLISH"
         },
@@ -3985,7 +3972,7 @@
           "signal": "BULLISH",
           "reason": "Supertrend is bullish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 256.87884031483196,
+            "supertrend": 255.20684324451946,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -4006,10 +3993,10 @@
         "stochastic_rsi": {
           "score": -20.0,
           "signal": "BEARISH",
-          "reason": "Stochastic RSI %K is 94.1 and %D is 97.6; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 93.4 and %D is 97.4; no extreme confirmed cross.",
           "details": {
-            "k": 94.09014230778007,
-            "d": 97.61562378330042,
+            "k": 93.42625928028802,
+            "d": 97.39432944080302,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -4022,7 +4009,7 @@
           "details": {
             "upper": 275.6000061035156,
             "lower": 245.55999755859372,
-            "close": 272.1256103515625,
+            "close": 271.8399963378906,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -4032,8 +4019,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": 673754988.0,
-            "obv_slow": 612907564.0,
+            "obv_fast": 696992796.6,
+            "obv_slow": 636936318.3,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -4046,9 +4033,9 @@
         "neutral": 6,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.181320+00:00",
-      "day_change_pct": -0.68,
-      "last_close": 272.1256103515625
+      "date": "2026-12-30T23:04:54.429734+00:00",
+      "day_change_pct": -0.785,
+      "last_close": 271.8399963378906
     },
     {
       "symbol": "MSFT",
@@ -4061,11 +4048,11 @@
         "rsi_macd_combo": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "RSI is 47.4; MACD is above its signal line.",
+          "reason": "RSI is 47.7; MACD is above its signal line.",
           "details": {
-            "rsi": 47.3717150129121,
-            "macd": -7.7236896490159666,
-            "signal_line": -12.381800037916454,
+            "rsi": 47.66891917802637,
+            "macd": -7.679015044648963,
+            "signal_line": -12.372865117043053,
             "cross_up": false,
             "cross_down": false
           },
@@ -4076,10 +4063,10 @@
           "signal": "NEUTRAL",
           "reason": "Mixed EMA structure; no fresh 50/200 cross.",
           "details": {
-            "ema9": 458.276324836694,
-            "ema21": 461.97790616350704,
-            "ema50": 478.0802155476086,
-            "ema200": 469.5193616529471,
+            "ema9": 458.3883304519284,
+            "ema21": 462.0288178067954,
+            "ema50": 478.10217742637195,
+            "ema200": 469.50272098061055,
             "golden_cross": false,
             "death_cross": false
           },
@@ -4090,10 +4077,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 461.6099853515625,
-            "vwap_approx": 450.38960954378956,
-            "volume": 5037071.0,
-            "average_volume": 25602625.0,
+            "close": 462.1700134277344,
+            "vwap_approx": 450.6197493393082,
+            "volume": 14652285.0,
+            "average_volume": 25603385.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -4106,8 +4093,8 @@
           "details": {
             "proxy_high": 495.8999938964844,
             "proxy_low": 418.6700134277344,
-            "close": 461.6099853515625,
-            "rsi": 47.3717150129121,
+            "close": 462.1700134277344,
+            "rsi": 47.66891917802637,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -4119,12 +4106,12 @@
           "signal": "BULLISH",
           "reason": "Upside breakout after a volatility squeeze.",
           "details": {
-            "bandwidth": 0.1389136301820112,
-            "squeeze_threshold": 0.1734460660211936,
+            "bandwidth": 0.13904096545327949,
+            "squeeze_threshold": 0.17344606602119456,
             "prior_squeeze": true,
-            "upper": 484.69387306244863,
-            "lower": 421.7361318203638,
-            "close": 461.6099853515625
+            "upper": 484.7526762650064,
+            "lower": 421.7333314254233,
+            "close": 462.1700134277344
           },
           "direction": "BULLISH"
         },
@@ -4145,20 +4132,20 @@
           "signal": "NEUTRAL",
           "reason": "ADX 19.0: weak/sideways trend; DI direction is negative.",
           "details": {
-            "adx": 18.99395394893722,
-            "plus_di": 26.706253260088772,
-            "minus_di": 27.697280772603346
+            "adx": 18.993953948937236,
+            "plus_di": 26.41604249641795,
+            "minus_di": 27.39630073896326
           },
           "direction": "NEUTRAL"
         },
         "parabolic_sar": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 47.4.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 47.7.",
           "details": {
-            "close": 461.6099853515625,
+            "close": 462.1700134277344,
             "sar": 433.36467934575177,
-            "rsi": 47.3717150129121,
+            "rsi": 47.66891917802637,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -4179,14 +4166,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 82.6% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 82.7% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 461.6099853515625,
+            "close": 462.1700134277344,
             "high_52w": 559.1500244140625,
-            "proximity": 0.8255565862404943,
-            "atr": 12.149793531928081,
+            "proximity": 0.8265581565735346,
+            "atr": 12.283273058992808,
             "volume_spike": false,
-            "suggested_atr_stop": 437.31039828770633
+            "suggested_atr_stop": 437.60346730974874
           },
           "direction": "NEUTRAL"
         },
@@ -4195,7 +4182,7 @@
           "signal": "BULLISH",
           "reason": "Supertrend is bullish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 430.06914535678703,
+            "supertrend": 428.57417465366206,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -4216,10 +4203,10 @@
         "stochastic_rsi": {
           "score": -20.0,
           "signal": "BEARISH",
-          "reason": "Stochastic RSI %K is 91.0 and %D is 94.5; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 91.5 and %D is 94.7; no extreme confirmed cross.",
           "details": {
-            "k": 91.01579610414018,
-            "d": 94.52222374972182,
+            "k": 91.4670859476667,
+            "d": 94.672653697564,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -4232,7 +4219,7 @@
           "details": {
             "upper": 484.7999877929688,
             "lower": 418.6700134277344,
-            "close": 461.6099853515625,
+            "close": 462.1700134277344,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -4242,8 +4229,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": 264073222.9,
-            "obv_slow": 234230721.45,
+            "obv_fast": 279285618.5,
+            "obv_slow": 248460169.25,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -4256,9 +4243,9 @@
         "neutral": 9,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.150102+00:00",
-      "day_change_pct": -0.05,
-      "last_close": 461.6099853515625
+      "date": "2026-12-30T23:04:54.408230+00:00",
+      "day_change_pct": 0.071,
+      "last_close": 462.1700134277344
     },
     {
       "symbol": "AMD",
@@ -4273,9 +4260,9 @@
           "signal": "BULLISH",
           "reason": "RSI is 50.3; MACD is above its signal line.",
           "details": {
-            "rsi": 50.27966664253355,
-            "macd": 2.27082878265054,
-            "signal_line": -2.676743449684175,
+            "rsi": 50.32077720880799,
+            "macd": 2.287580237756515,
+            "signal_line": -2.67339315866298,
             "cross_up": false,
             "cross_down": false
           },
@@ -4286,10 +4273,10 @@
           "signal": "NEUTRAL",
           "reason": "Mixed EMA structure; no fresh 50/200 cross.",
           "details": {
-            "ema9": 476.1604994199822,
-            "ema21": 470.11255882639597,
-            "ema50": 482.67262980107563,
-            "ema200": 447.5995248074043,
+            "ema9": 476.2024977109978,
+            "ema21": 470.13164895867584,
+            "ema50": 482.6808647568393,
+            "ema200": 447.590607733524,
             "golden_cross": false,
             "death_cross": false
           },
@@ -4300,10 +4287,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 472.8399963378906,
-            "vwap_approx": 457.30913817994644,
-            "volume": 6681800.0,
-            "average_volume": 23582955.0,
+            "close": 473.0499877929688,
+            "vwap_approx": 457.56103534145257,
+            "volume": 12925713.0,
+            "average_volume": 23584335.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -4316,8 +4303,8 @@
           "details": {
             "proxy_high": 515.6400146484375,
             "proxy_low": 402.6900024414063,
-            "close": 472.8399963378906,
-            "rsi": 50.27966664253355,
+            "close": 473.0499877929688,
+            "rsi": 50.32077720880799,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -4329,12 +4316,12 @@
           "signal": "BULLISH",
           "reason": "Upside breakout after a volatility squeeze.",
           "details": {
-            "bandwidth": 0.2929011080675582,
+            "bandwidth": 0.29293027327758986,
             "squeeze_threshold": 0.29630731736513705,
             "prior_squeeze": true,
-            "upper": 527.0537058070706,
-            "lower": 392.3993032261327,
-            "close": 472.8399963378906
+            "upper": 527.0724472112132,
+            "lower": 392.40156096749786,
+            "close": 473.0499877929688
           },
           "direction": "BULLISH"
         },
@@ -4353,11 +4340,11 @@
         "adx_trend": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "ADX 13.7: weak/sideways trend; DI direction is positive.",
+          "reason": "ADX 13.4: weak/sideways trend; DI direction is positive.",
           "details": {
-            "adx": 13.697461351385153,
-            "plus_di": 26.161650143443655,
-            "minus_di": 22.788185441351512
+            "adx": 13.357183027113967,
+            "plus_di": 24.93918962820905,
+            "minus_di": 23.899998779119024
           },
           "direction": "NEUTRAL"
         },
@@ -4366,9 +4353,9 @@
           "signal": "BULLISH",
           "reason": "SAR direction is up without a fresh confirmed flip; RSI 50.3.",
           "details": {
-            "close": 472.8399963378906,
+            "close": 473.0499877929688,
             "sar": 426.1811997572811,
-            "rsi": 50.27966664253355,
+            "rsi": 50.32077720880799,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -4391,12 +4378,12 @@
           "signal": "NEUTRAL",
           "reason": "Price is 71.8% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 472.8399963378906,
+            "close": 473.0499877929688,
             "high_52w": 658.52001953125,
-            "proximity": 0.7180343532676033,
-            "atr": 29.728808042467524,
+            "proximity": 0.7183532372025635,
+            "atr": 29.971664749359263,
             "volume_spike": false,
-            "suggested_atr_stop": 413.38238025295556
+            "suggested_atr_stop": 413.1066582942503
           },
           "direction": "NEUTRAL"
         },
@@ -4405,7 +4392,7 @@
           "signal": "BULLISH",
           "reason": "Supertrend is bullish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 398.77268848881596,
+            "supertrend": 396.0526933716285,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -4426,10 +4413,10 @@
         "stochastic_rsi": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Stochastic RSI %K is 61.7 and %D is 65.3; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 61.8 and %D is 65.3; no extreme confirmed cross.",
           "details": {
-            "k": 61.69339704421902,
-            "d": 65.30570394671766,
+            "k": 61.77600010610041,
+            "d": 65.33323830067813,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -4442,7 +4429,7 @@
           "details": {
             "upper": 515.6400146484375,
             "lower": 402.6900024414063,
-            "close": 472.8399963378906,
+            "close": 473.0499877929688,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -4452,8 +4439,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": 2035397340.0,
-            "obv_slow": 2004786390.0,
+            "obv_fast": 2064970828.7,
+            "obv_slow": 2034674834.35,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -4466,9 +4453,9 @@
         "neutral": 8,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.244438+00:00",
-      "day_change_pct": -0.862,
-      "last_close": 472.8399963378906
+      "date": "2026-12-30T23:04:54.472312+00:00",
+      "day_change_pct": -0.818,
+      "last_close": 473.0499877929688
     },
     {
       "symbol": "TSLA",
@@ -4481,11 +4468,11 @@
         "rsi_macd_combo": {
           "score": 20.0,
           "signal": "BULLISH",
-          "reason": "RSI is 50.4; MACD is above its signal line.",
+          "reason": "RSI is 52.4; MACD is above its signal line.",
           "details": {
-            "rsi": 50.394421068286405,
-            "macd": 1.22019413160848,
-            "signal_line": 0.015932460285243588,
+            "rsi": 52.352821659707935,
+            "macd": 1.5432725153557953,
+            "signal_line": 0.0805481370347067,
             "cross_up": false,
             "cross_down": false
           },
@@ -4496,10 +4483,10 @@
           "signal": "BULLISH",
           "reason": "Bullish EMA stack; no fresh 50/200 cross.",
           "details": {
-            "ema9": 384.8361329554174,
-            "ema21": 383.05366625886666,
-            "ema50": 381.029368623886,
-            "ema200": 380.8979287584286,
+            "ema9": 385.64613661752674,
+            "ema21": 383.42184974164365,
+            "ema50": 381.1881928445569,
+            "ema200": 380.8477070207242,
             "golden_cross": false,
             "death_cross": false
           },
@@ -4510,10 +4497,10 @@
           "signal": "BULLISH",
           "reason": "Close is above the 20-bar VWAP approximation; volume does not confirm a spike.",
           "details": {
-            "close": 383.489990234375,
-            "vwap_approx": 377.72074284444636,
-            "volume": 10008071.0,
-            "average_volume": 31988830.0,
+            "close": 387.5400085449219,
+            "vwap_approx": 377.87661858739426,
+            "volume": 19469277.0,
+            "average_volume": 31991960.0,
             "volume_spike": false,
             "daily_vwap_approximation": true
           },
@@ -4526,8 +4513,8 @@
           "details": {
             "proxy_high": 430.5,
             "proxy_low": 343.6000061035156,
-            "close": 383.489990234375,
-            "rsi": 50.394421068286405,
+            "close": 387.5400085449219,
+            "rsi": 52.352821659707935,
             "bullish_retest": false,
             "bearish_retest": false,
             "daily_approximation": true
@@ -4539,12 +4526,12 @@
           "signal": "NEUTRAL",
           "reason": "No confirmed squeeze breakout.",
           "details": {
-            "bandwidth": 0.23341578612219724,
+            "bandwidth": 0.23368725854906716,
             "squeeze_threshold": 0.21493792775382756,
             "prior_squeeze": false,
-            "upper": 425.7644235505426,
-            "lower": 336.77057095629334,
-            "close": 383.489990234375
+            "upper": 426.0423372143546,
+            "lower": 336.8976591235361,
+            "close": 387.5400085449219
           },
           "direction": "NEUTRAL"
         },
@@ -4565,20 +4552,20 @@
           "signal": "NEUTRAL",
           "reason": "ADX 10.0: weak/sideways trend; DI direction is negative.",
           "details": {
-            "adx": 9.999819730069474,
-            "plus_di": 28.37688588803757,
-            "minus_di": 28.454380656062987
+            "adx": 9.999819730069476,
+            "plus_di": 28.27527334143673,
+            "minus_di": 28.352490614575697
           },
           "direction": "NEUTRAL"
         },
         "parabolic_sar": {
           "score": 25.0,
           "signal": "BULLISH",
-          "reason": "SAR direction is up without a fresh confirmed flip; RSI 50.4.",
+          "reason": "SAR direction is up without a fresh confirmed flip; RSI 52.4.",
           "details": {
-            "close": 383.489990234375,
+            "close": 387.5400085449219,
             "sar": 357.9855717375682,
-            "rsi": 50.394421068286405,
+            "rsi": 52.352821659707935,
             "bullish_flip": false,
             "bearish_flip": false
           },
@@ -4599,14 +4586,14 @@
         "momentum_breakout": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is 82.8% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
+          "reason": "Price is 83.7% of its observed 52-week high; volume breakout not confirmed. ATR provides a volatility-based stop reference.",
           "details": {
-            "close": 383.489990234375,
+            "close": 387.5400085449219,
             "high_52w": 463.1199951171875,
-            "proximity": 0.8280575105320965,
-            "atr": 14.907084182219092,
+            "proximity": 0.8368025838462428,
+            "atr": 14.960655610790521,
             "volume_spike": false,
-            "suggested_atr_stop": 353.67582186993684
+            "suggested_atr_stop": 357.6186973233408
           },
           "direction": "NEUTRAL"
         },
@@ -4615,7 +4602,7 @@
           "signal": "BEARISH",
           "reason": "Supertrend is bearish using 10-period ATR and 3x multiplier.",
           "details": {
-            "supertrend": 428.2099771274455,
+            "supertrend": 428.05997712744545,
             "atr_period": 10,
             "multiplier": 3
           },
@@ -4624,7 +4611,7 @@
         "ichimoku": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Price is below the Ichimoku cloud; Tenkan is above Kijun.",
+          "reason": "Price is inside the Ichimoku cloud; Tenkan is above Kijun.",
           "details": {
             "tenkan": 388.63999938964844,
             "kijun": 387.0500030517578,
@@ -4636,10 +4623,10 @@
         "stochastic_rsi": {
           "score": 0.0,
           "signal": "NEUTRAL",
-          "reason": "Stochastic RSI %K is 73.5 and %D is 82.1; no extreme confirmed cross.",
+          "reason": "Stochastic RSI %K is 77.3 and %D is 83.4; no extreme confirmed cross.",
           "details": {
-            "k": 73.54507672823426,
-            "d": 82.11979725437085,
+            "k": 77.28766065089737,
+            "d": 83.36732522859192,
             "bullish_cross": false,
             "bearish_cross": false
           },
@@ -4652,7 +4639,7 @@
           "details": {
             "upper": 430.5,
             "lower": 343.6000061035156,
-            "close": 383.489990234375,
+            "close": 387.5400085449219,
             "lookback": 20
           },
           "direction": "NEUTRAL"
@@ -4662,8 +4649,8 @@
           "signal": "BULLISH",
           "reason": "OBV and price trends are both rising; volume participation confirms direction.",
           "details": {
-            "obv_fast": 1231835242.9,
-            "obv_slow": 1215476441.45,
+            "obv_fast": 1311595557.7,
+            "obv_slow": 1293769148.85,
             "price_trend_up": true,
             "obv_trend_up": true
           },
@@ -4676,9 +4663,9 @@
         "neutral": 9,
         "no_data": 0
       },
-      "date": "2026-12-30T17:51:54.228478+00:00",
-      "day_change_pct": -0.195,
-      "last_close": 383.489990234375
+      "date": "2026-12-30T23:04:54.461624+00:00",
+      "day_change_pct": 0.859,
+      "last_close": 387.5400085449219
     }
   ],
   "insiders": [
@@ -6012,11 +5999,11 @@
       "symbols": {
         "AAPL": {
           "buy": 0,
-          "sell": 2,
+          "sell": 1,
           "buy_cluster": false,
           "sell_cluster": false,
           "buy_insiders": 0,
-          "sell_insiders": 2
+          "sell_insiders": 1
         },
         "META": {
           "buy": 0,
@@ -6032,9 +6019,9 @@
       "top_bullish": "AMZN",
       "counts": {
         "AAPL": {
-          "bullish": 2,
-          "bearish": 4,
-          "neutral": 9,
+          "bullish": 3,
+          "bearish": 2,
+          "neutral": 10,
           "no_data": 0
         },
         "MSFT": {
@@ -6086,27 +6073,27 @@
           "no_data": 0
         },
         "RELIANCE": {
-          "bullish": 2,
+          "bullish": 3,
           "bearish": 6,
-          "neutral": 7,
+          "neutral": 6,
           "no_data": 0
         },
         "TCS": {
           "bullish": 0,
-          "bearish": 8,
-          "neutral": 7,
+          "bearish": 6,
+          "neutral": 9,
           "no_data": 0
         },
         "INFY": {
-          "bullish": 2,
+          "bullish": 1,
           "bearish": 6,
-          "neutral": 7,
+          "neutral": 8,
           "no_data": 0
         },
         "HDFCBANK": {
           "bullish": 2,
-          "bearish": 8,
-          "neutral": 5,
+          "bearish": 5,
+          "neutral": 8,
           "no_data": 0
         },
         "SBIN": {
@@ -6116,9 +6103,9 @@
           "no_data": 0
         },
         "BTC-USD": {
-          "bullish": 5,
+          "bullish": 4,
           "bearish": 4,
-          "neutral": 6,
+          "neutral": 7,
           "no_data": 0
         },
         "ETH-USD": {
@@ -6133,7 +6120,7 @@
       "top5": [
         {
           "symbol": "META",
-          "score": 71.56,
+          "score": 69.38,
           "signal": "BUY"
         },
         {
@@ -6162,10 +6149,7 @@
       "max_positions": 10,
       "max_allocation_pct": 10.0,
       "risk_per_trade_pct": 1.0,
-      "approved_entries": [
-        "MSFT",
-        "TSLA"
-      ],
+      "approved_entries": [],
       "duplicate_blocks": [
         {
           "symbol": "META",
@@ -6176,7 +6160,15 @@
           "reason": "DUPLICATE_BLOCK: already open"
         },
         {
+          "symbol": "MSFT",
+          "reason": "DUPLICATE_BLOCK: already open"
+        },
+        {
           "symbol": "AMD",
+          "reason": "DUPLICATE_BLOCK: already open"
+        },
+        {
+          "symbol": "TSLA",
           "reason": "DUPLICATE_BLOCK: already open"
         }
       ],
@@ -6192,28 +6184,7 @@
     },
     "trader": {
       "mode": "BUY",
-      "opened": [
-        {
-          "date": "2026-12-30T17:51:22.312443+00:00",
-          "symbol": "MSFT",
-          "entry": 461.6099853515625,
-          "exit": "",
-          "qty": 21.572904959686976,
-          "pnl": 0.0,
-          "strategy_name": "supertrend",
-          "reason": "Virtual entry: Score 65.00; bullish 5, bearish 1, neutral 9, no-data 0."
-        },
-        {
-          "date": "2026-12-30T17:51:22.312443+00:00",
-          "symbol": "TSLA",
-          "entry": 383.489990234375,
-          "exit": "",
-          "qty": 25.96747919377407,
-          "pnl": 0.0,
-          "strategy_name": "ema_stack",
-          "reason": "Virtual entry: Score 62.50; bullish 5, bearish 1, neutral 9, no-data 0."
-        }
-      ],
+      "opened": [],
       "closed": []
     }
   },
@@ -6227,7 +6198,15 @@
       "reason": "DUPLICATE_BLOCK: already open"
     },
     {
+      "symbol": "MSFT",
+      "reason": "DUPLICATE_BLOCK: already open"
+    },
+    {
       "symbol": "AMD",
+      "reason": "DUPLICATE_BLOCK: already open"
+    },
+    {
+      "symbol": "TSLA",
       "reason": "DUPLICATE_BLOCK: already open"
     }
   ],
@@ -6260,8 +6239,8 @@
       "obv_volume"
     ],
     "insider_records": 111,
-    "new_form4_records": 51,
-    "virtual_entries_this_run": 2,
+    "new_form4_records": 49,
+    "virtual_entries_this_run": 0,
     "duplicate_blocks": [
       {
         "symbol": "META",
@@ -6272,12 +6251,20 @@
         "reason": "DUPLICATE_BLOCK: already open"
       },
       {
+        "symbol": "MSFT",
+        "reason": "DUPLICATE_BLOCK: already open"
+      },
+      {
         "symbol": "AMD",
+        "reason": "DUPLICATE_BLOCK: already open"
+      },
+      {
+        "symbol": "TSLA",
         "reason": "DUPLICATE_BLOCK: already open"
       }
     ],
-    "run_started_utc": "2026-12-30T17:51:22.312443+00:00",
-    "run_finished_utc": "2026-12-30T17:51:54.484392+00:00",
+    "run_started_utc": "2026-12-30T23:04:24.808908+00:00",
+    "run_finished_utc": "2026-12-30T23:04:54.632454+00:00",
     "data_sources": {
       "AAPL": "yahoo",
       "MSFT": "yahoo",
@@ -6324,11 +6311,11 @@
         "symbols": {
           "AAPL": {
             "buy": 0,
-            "sell": 2,
+            "sell": 1,
             "buy_cluster": false,
             "sell_cluster": false,
             "buy_insiders": 0,
-            "sell_insiders": 2
+            "sell_insiders": 1
           },
           "META": {
             "buy": 0,
@@ -6344,9 +6331,9 @@
         "top_bullish": "AMZN",
         "counts": {
           "AAPL": {
-            "bullish": 2,
-            "bearish": 4,
-            "neutral": 9,
+            "bullish": 3,
+            "bearish": 2,
+            "neutral": 10,
             "no_data": 0
           },
           "MSFT": {
@@ -6398,27 +6385,27 @@
             "no_data": 0
           },
           "RELIANCE": {
-            "bullish": 2,
+            "bullish": 3,
             "bearish": 6,
-            "neutral": 7,
+            "neutral": 6,
             "no_data": 0
           },
           "TCS": {
             "bullish": 0,
-            "bearish": 8,
-            "neutral": 7,
+            "bearish": 6,
+            "neutral": 9,
             "no_data": 0
           },
           "INFY": {
-            "bullish": 2,
+            "bullish": 1,
             "bearish": 6,
-            "neutral": 7,
+            "neutral": 8,
             "no_data": 0
           },
           "HDFCBANK": {
             "bullish": 2,
-            "bearish": 8,
-            "neutral": 5,
+            "bearish": 5,
+            "neutral": 8,
             "no_data": 0
           },
           "SBIN": {
@@ -6428,9 +6415,9 @@
             "no_data": 0
           },
           "BTC-USD": {
-            "bullish": 5,
+            "bullish": 4,
             "bearish": 4,
-            "neutral": 6,
+            "neutral": 7,
             "no_data": 0
           },
           "ETH-USD": {
@@ -6445,7 +6432,7 @@
         "top5": [
           {
             "symbol": "META",
-            "score": 71.56,
+            "score": 69.38,
             "signal": "BUY"
           },
           {
@@ -6474,10 +6461,7 @@
         "max_positions": 10,
         "max_allocation_pct": 10.0,
         "risk_per_trade_pct": 1.0,
-        "approved_entries": [
-          "MSFT",
-          "TSLA"
-        ],
+        "approved_entries": [],
         "duplicate_blocks": [
           {
             "symbol": "META",
@@ -6488,7 +6472,15 @@
             "reason": "DUPLICATE_BLOCK: already open"
           },
           {
+            "symbol": "MSFT",
+            "reason": "DUPLICATE_BLOCK: already open"
+          },
+          {
             "symbol": "AMD",
+            "reason": "DUPLICATE_BLOCK: already open"
+          },
+          {
+            "symbol": "TSLA",
             "reason": "DUPLICATE_BLOCK: already open"
           }
         ],
@@ -6504,28 +6496,7 @@
       },
       "trader": {
         "mode": "BUY",
-        "opened": [
-          {
-            "date": "2026-12-30T17:51:22.312443+00:00",
-            "symbol": "MSFT",
-            "entry": 461.6099853515625,
-            "exit": "",
-            "qty": 21.572904959686976,
-            "pnl": 0.0,
-            "strategy_name": "supertrend",
-            "reason": "Virtual entry: Score 65.00; bullish 5, bearish 1, neutral 9, no-data 0."
-          },
-          {
-            "date": "2026-12-30T17:51:22.312443+00:00",
-            "symbol": "TSLA",
-            "entry": 383.489990234375,
-            "exit": "",
-            "qty": 25.96747919377407,
-            "pnl": 0.0,
-            "strategy_name": "ema_stack",
-            "reason": "Virtual entry: Score 62.50; bullish 5, bearish 1, neutral 9, no-data 0."
-          }
-        ],
+        "opened": [],
         "closed": []
       }
     }
@@ -6533,17 +6504,17 @@
   "backtest": {
     "period_days": 365,
     "initial_capital": 100000.0,
-    "total_return_pct": -79.16,
-    "max_drawdown_pct": -83.47,
-    "sharpe_approx": -1.96,
-    "win_rate_pct": 24.73,
-    "profit_factor": 0.72,
-    "total_trades": 93,
+    "total_return_pct": -82.02,
+    "max_drawdown_pct": -85.69,
+    "sharpe_approx": -2.2,
+    "win_rate_pct": 24.21,
+    "profit_factor": 0.69,
+    "total_trades": 95,
     "method": "EMA50/EMA200 trend + RSI>52 entry; EMA/RSI/8% stop/20% target exit; equal-weight trade compounding; 0.1% slippage per side. This is a benchmark, not a strategy-module portfolio backtest."
   },
   "report_text": {
-    "daily": "# OrbitTrade Daily Report\nGenerated: 2026-12-30T23:21:54.484442+05:30 IST | 2026-12-30T17:51:54.484442+00:00 UTC\n\n- Portfolio value: USD 99,582.68\n- Cash: USD 40,092.34\n- Unrealized P&L: USD -417.32\n- Realized P&L: USD 0.00\n- Total return: -0.42%\n- Open positions: 6\n- Total P&L: USD -417.32\n\n## Latest signals\n| Symbol | Score | Signal | Bullish | Bearish | Neutral |\n|---|---:|---|---:|---:|---:|\n| AAPL | 32.92 | AVOID | 2 | 4 | 9 |\n| MSFT | 65.0 | BUY | 5 | 1 | 9 |\n| NVDA | 40.75 | AVOID | 5 | 5 | 5 |\n| AMZN | 68.89 | BUY | 7 | 2 | 6 |\n| GOOGL | 51.88 | WATCH | 3 | 1 | 11 |\n| META | 71.56 | BUY | 7 | 1 | 7 |\n| TSLA | 62.5 | BUY | 5 | 1 | 9 |\n| AMD | 63.57 | BUY | 6 | 1 | 8 |\n| NFLX | 57.92 | WATCH | 5 | 1 | 9 |\n| RELIANCE | 35.62 | AVOID | 2 | 6 | 7 |\n| TCS | 25.31 | AVOID | 0 | 8 | 7 |\n| INFY | 33.75 | AVOID | 2 | 6 | 7 |\n| HDFCBANK | 37.5 | AVOID | 2 | 8 | 5 |\n| SBIN | 35.42 | AVOID | 1 | 5 | 9 |\n| BTC-USD | 50.83 | WATCH | 5 | 4 | 6 |\n| ETH-USD | 61.43 | WATCH | 5 | 2 | 8 |\n\n## Open positions\n| Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| AMZN | 36.93444 | 270.75 | 272.13 | 255.19 | 324.90 | 10050.81 | +50.81 |\n| META | 13.73400 | 728.12 | 704.52 | 679.71 | 873.74 | 9675.88 | -324.12 |\n| NFLX | 158.36522 | 63.07 | 62.71 | 59.09 | 75.68 | 9930.29 | -57.80 |\n| AMD | 20.97290 | 476.95 | 472.84 | 438.79 | 572.34 | 9916.83 | -86.20 |\n| MSFT | 21.57290 | 461.61 | 461.61 | 437.31 | 553.93 | 9958.27 | +0.00 |\n| TSLA | 25.96748 | 383.49 | 383.49 | 353.68 | 460.19 | 9958.27 | +0.00 |\n\n## Top daily gainers\n- ETH-USD: +1.70%\n- BTC-USD: +0.99%\n- RELIANCE: -0.03%\n- INFY: -0.05%\n- MSFT: -0.05%\n\n## Top daily losers\n- NVDA: -2.57%\n- META: -2.43%\n- HDFCBANK: -2.23%\n- TCS: -1.55%\n- GOOGL: -1.45%\n\n## Insider warning flags\n- WARNING: META cluster selling (4 sells, 0 buys); position unchanged by warning-only rule.\n\n## Recent Form 4 activity\n| Symbol | Insider | Side | Shares | Price | Filing |\n|---|---|---|---:|---:|---|\n| AAPL | Borders Ben | SELL | 114.0 | 326.64 | 2026-12-17 |\n| AAPL | Newstead Jennifer | SELL | 2398.0 | 332.42 | 2026-12-17 |\n| AAPL | Newstead Jennifer | SELL | 2398.0 | 350.37 | 2026-12-10 |\n| AAPL | Newstead Jennifer | SELL | 2398.0 | 350.93 | 2026-12-03 |\n| AAPL | Khan Sabih | SELL | 55000.0 | 349.38 | 2026-11-30 |\n| AAPL | Khan Sabih | SELL | 55000.0 | 356.26 | 2026-11-30 |\n| AAPL | Newstead Jennifer | SELL | 2398.0 | 347.56 | 2026-11-25 |\n| NVDA | Teter Timothy S. | SELL | 9134.0 | 129.1612 | 2026-12-16 |\n| NVDA | Kress Colette | SELL | 899.0 | 132.2792 | 2026-12-11 |\n| NVDA | Dabiri John | SELL | 439.0 | 129.72 | 2026-12-09 |\n| NVDA | Teter Timothy S. | SELL | 1410.0 | 157.4947 | 2026-11-23 |\n| AMZN | Herrington Douglas J | SELL | 1000.0 | 254.52 | 2026-12-03 |\n| AMZN | Jassy Andrew R | SELL | 196.0 | 260.0294 | 2026-11-24 |\n| AMZN | Garman Matthew S | SELL | 264.0 | 260.68 | 2026-11-24 |\n| AMZN | Herrington Douglas J | SELL | 120.0 | 260.47 | 2026-11-24 |\n| AMZN | Zapolsky David | SELL | 147.0 | 260.2563 | 2026-11-24 |\n| AMZN | Zapolsky David | SELL | 9258.0 | 252.23 | 2026-11-24 |\n| AMZN | Olsavsky Brian T | SELL | 6172.0 | 260.0 | 2026-11-24 |\n| AMZN | Reynolds Shelley | SELL | 40.0 | 261.52 | 2026-11-24 |\n| GOOGL | ARNOLD FRANCES | SELL | 82.0 | 291.67 | 2026-12-02 |\n| META | Olivan Javier | SELL | 408.0 | 686.82 | 2026-12-16 |\n| META | Olivan Javier | SELL | 408.0 | 638.48 | 2026-12-09 |\n| META | Olivan Javier | SELL | 408.0 | 630.99 | 2026-12-02 |\n| META | Olivan Javier | SELL | 408.0 | 600.0 | 2026-11-25 |\n| TSLA | Zhu Xiaotong | SELL | 13000.0 | 366.149 | 2026-12-16 |\n| TSLA | Taneja Vaibhav | SELL | 2897.5 | 364.722 | 2026-12-08 |\n| AMD | Su Lisa T | SELL | 32080.0 | 411.08 | 2026-12-17 |\n| AMD | Norrod Forrest Eugene | SELL | 200.0 | 419.68 | 2026-12-17 |\n| AMD | GRASBY PAUL DARREN | SELL | 7500.0 | 422.79 | 2026-12-15 |\n| NVDA | Teter Timothy S. | SELL | 4629.0 | 127.2796 | 2026-12-16 |\n",
-    "weekly": "# OrbitTrade Weekly Report\nGenerated: 2026-12-30T23:21:54.484442+05:30\n\n- Closed trades, 7d: 0\n- Win rate: n/a\n- Realized P&L: USD 0.00\n- Best: n/a\n- Worst: n/a\n\n## Strategy leaderboard\n| Strategy | Trades | Win rate | P&L |\n|---|---:|---:|---:|\n| No closed trades yet | 0 | n/a | USD 0 |\n",
-    "backtest": "# OrbitTrade Backtest Report\n\n- Period: 365 days\n- Total return: -79.16%\n- Max drawdown: -83.47%\n- Approx. Sharpe: -1.96\n- Win rate: 24.73%\n- Profit factor: 0.72\n- Trades: 93\n\nMethod: EMA50/EMA200 trend + RSI>52 entry; EMA/RSI/8% stop/20% target exit; equal-weight trade compounding; 0.1% slippage per side. This is a benchmark, not a strategy-module portfolio backtest.\n\nSimplified historical research only; excludes taxes, market impact, dividends, survivorship bias and execution constraints.\n"
+    "daily": "# OrbitTrade Daily Report\nGenerated: 2026-12-31T04:34:54.632486+05:30 IST | 2026-12-30T23:04:54.632486+00:00 UTC\n\n- Portfolio value: USD 99,635.68\n- Cash: USD 40,092.34\n- Unrealized P&L: USD -364.32\n- Realized P&L: USD 0.00\n- Total return: -0.36%\n- Open positions: 6\n- Total P&L: USD -364.32\n\n## Latest signals\n| Symbol | Score | Signal | Bullish | Bearish | Neutral |\n|---|---:|---|---:|---:|---:|\n| AAPL | 43.5 | AVOID | 3 | 2 | 10 |\n| MSFT | 65.0 | BUY | 5 | 1 | 9 |\n| NVDA | 40.75 | AVOID | 5 | 5 | 5 |\n| AMZN | 68.89 | BUY | 7 | 2 | 6 |\n| GOOGL | 51.88 | WATCH | 3 | 1 | 11 |\n| META | 69.38 | BUY | 7 | 1 | 7 |\n| TSLA | 62.5 | BUY | 5 | 1 | 9 |\n| AMD | 63.57 | BUY | 6 | 1 | 8 |\n| NFLX | 57.92 | WATCH | 5 | 1 | 9 |\n| RELIANCE | 38.33 | AVOID | 3 | 6 | 6 |\n| TCS | 26.67 | AVOID | 0 | 6 | 9 |\n| INFY | 26.07 | AVOID | 1 | 6 | 8 |\n| HDFCBANK | 44.29 | AVOID | 2 | 5 | 8 |\n| SBIN | 32.5 | AVOID | 1 | 5 | 9 |\n| BTC-USD | 50.31 | WATCH | 4 | 4 | 7 |\n| ETH-USD | 61.43 | WATCH | 5 | 2 | 8 |\n\n## Open positions\n| Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| AMZN | 36.93444 | 270.75 | 271.84 | 255.19 | 324.90 | 10040.26 | +40.26 |\n| META | 13.73400 | 728.12 | 705.19 | 679.71 | 873.74 | 9685.08 | -314.92 |\n| NFLX | 158.36522 | 63.07 | 62.28 | 59.09 | 75.68 | 9862.99 | -125.11 |\n| AMD | 20.97290 | 476.95 | 473.05 | 438.79 | 572.34 | 9921.23 | -81.79 |\n| MSFT | 21.57290 | 461.61 | 462.17 | 437.31 | 553.93 | 9970.35 | +12.08 |\n| TSLA | 25.96748 | 383.49 | 387.54 | 353.68 | 460.19 | 10063.44 | +105.17 |\n\n## Top daily gainers\n- BTC-USD: +3.45%\n- ETH-USD: +3.00%\n- TSLA: +0.86%\n- MSFT: +0.07%\n- INFY: -0.44%\n\n## Top daily losers\n- NVDA: -2.46%\n- META: -2.34%\n- SBIN: -1.52%\n- GOOGL: -1.23%\n- NFLX: -1.19%\n\n## Insider warning flags\n- WARNING: META cluster selling (4 sells, 0 buys); position unchanged by warning-only rule.\n\n## Recent Form 4 activity\n| Symbol | Insider | Side | Shares | Price | Filing |\n|---|---|---|---:|---:|---|\n| AAPL | Borders Ben | SELL | 114.0 | 326.64 | 2026-12-17 |\n| AAPL | Newstead Jennifer | SELL | 2398.0 | 332.42 | 2026-12-17 |\n| AAPL | Newstead Jennifer | SELL | 2398.0 | 350.37 | 2026-12-10 |\n| AAPL | Newstead Jennifer | SELL | 2398.0 | 350.93 | 2026-12-03 |\n| AAPL | Khan Sabih | SELL | 55000.0 | 349.38 | 2026-11-30 |\n| AAPL | Khan Sabih | SELL | 55000.0 | 356.26 | 2026-11-30 |\n| AAPL | Newstead Jennifer | SELL | 2398.0 | 347.56 | 2026-11-25 |\n| NVDA | Teter Timothy S. | SELL | 9134.0 | 129.1612 | 2026-12-16 |\n| NVDA | Kress Colette | SELL | 899.0 | 132.2792 | 2026-12-11 |\n| NVDA | Dabiri John | SELL | 439.0 | 129.72 | 2026-12-09 |\n| NVDA | Teter Timothy S. | SELL | 1410.0 | 157.4947 | 2026-11-23 |\n| AMZN | Herrington Douglas J | SELL | 1000.0 | 254.52 | 2026-12-03 |\n| AMZN | Jassy Andrew R | SELL | 196.0 | 260.0294 | 2026-11-24 |\n| AMZN | Garman Matthew S | SELL | 264.0 | 260.68 | 2026-11-24 |\n| AMZN | Herrington Douglas J | SELL | 120.0 | 260.47 | 2026-11-24 |\n| AMZN | Zapolsky David | SELL | 147.0 | 260.2563 | 2026-11-24 |\n| AMZN | Zapolsky David | SELL | 9258.0 | 252.23 | 2026-11-24 |\n| AMZN | Olsavsky Brian T | SELL | 6172.0 | 260.0 | 2026-11-24 |\n| AMZN | Reynolds Shelley | SELL | 40.0 | 261.52 | 2026-11-24 |\n| GOOGL | ARNOLD FRANCES | SELL | 82.0 | 291.67 | 2026-12-02 |\n| META | Olivan Javier | SELL | 408.0 | 686.82 | 2026-12-16 |\n| META | Olivan Javier | SELL | 408.0 | 638.48 | 2026-12-09 |\n| META | Olivan Javier | SELL | 408.0 | 630.99 | 2026-12-02 |\n| META | Olivan Javier | SELL | 408.0 | 600.0 | 2026-11-25 |\n| TSLA | Zhu Xiaotong | SELL | 13000.0 | 366.149 | 2026-12-16 |\n| TSLA | Taneja Vaibhav | SELL | 2897.5 | 364.722 | 2026-12-08 |\n| AMD | Su Lisa T | SELL | 32080.0 | 411.08 | 2026-12-17 |\n| AMD | Norrod Forrest Eugene | SELL | 200.0 | 419.68 | 2026-12-17 |\n| AMD | GRASBY PAUL DARREN | SELL | 7500.0 | 422.79 | 2026-12-15 |\n| NVDA | Teter Timothy S. | SELL | 4629.0 | 127.2796 | 2026-12-16 |\n",
+    "weekly": "# OrbitTrade Weekly Report\nGenerated: 2026-12-31T04:34:54.632486+05:30\n\n- Closed trades, 7d: 0\n- Win rate: n/a\n- Realized P&L: USD 0.00\n- Best: n/a\n- Worst: n/a\n\n## Strategy leaderboard\n| Strategy | Trades | Win rate | P&L |\n|---|---:|---:|---:|\n| No closed trades yet | 0 | n/a | USD 0 |\n",
+    "backtest": "# OrbitTrade Backtest Report\n\n- Period: 365 days\n- Total return: -82.02%\n- Max drawdown: -85.69%\n- Approx. Sharpe: -2.20\n- Win rate: 24.21%\n- Profit factor: 0.69\n- Trades: 95\n\nMethod: EMA50/EMA200 trend + RSI>52 entry; EMA/RSI/8% stop/20% target exit; equal-weight trade compounding; 0.1% slippage per side. This is a benchmark, not a strategy-module portfolio backtest.\n\nSimplified historical research only; excludes taxes, market impact, dividends, survivorship bias and execution constraints.\n"
   }
 }
