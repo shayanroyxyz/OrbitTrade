@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-30T08:30:04.238065+05:30 IST | 2026-12-30T03:00:04.238065+00:00 UTC
+Generated: 2026-12-30T15:53:28.087400+05:30 IST | 2026-12-30T10:23:28.087400+00:00 UTC
 
 - Portfolio value: USD 100,030.24
 - Cash: USD 60,008.88
@@ -21,13 +21,13 @@ Generated: 2026-12-30T08:30:04.238065+05:30 IST | 2026-12-30T03:00:04.238065+00:
 | TSLA | 50.94 | WATCH | 5 | 3 | 7 |
 | AMD | 63.57 | BUY | 6 | 1 | 8 |
 | NFLX | 57.92 | WATCH | 5 | 1 | 9 |
-| RELIANCE | 38.33 | AVOID | 3 | 6 | 6 |
-| TCS | 26.67 | AVOID | 0 | 6 | 9 |
-| INFY | 26.07 | AVOID | 1 | 6 | 8 |
-| HDFCBANK | 44.29 | AVOID | 2 | 5 | 8 |
-| SBIN | 32.5 | AVOID | 1 | 5 | 9 |
+| RELIANCE | 35.62 | AVOID | 2 | 6 | 7 |
+| TCS | 25.31 | AVOID | 0 | 8 | 7 |
+| INFY | 33.75 | AVOID | 2 | 6 | 7 |
+| HDFCBANK | 37.5 | AVOID | 2 | 8 | 5 |
+| SBIN | 35.42 | AVOID | 1 | 5 | 9 |
 | BTC-USD | 50.83 | WATCH | 5 | 4 | 6 |
-| ETH-USD | 58.21 | WATCH | 4 | 3 | 8 |
+| ETH-USD | 61.43 | WATCH | 5 | 2 | 8 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
@@ -38,18 +38,18 @@ Generated: 2026-12-30T08:30:04.238065+05:30 IST | 2026-12-30T03:00:04.238065+00:
 | AMD | 20.97290 | 476.95 | 476.95 | 438.79 | 572.34 | 10003.02 | +0.00 |
 
 ## Top daily gainers
+- ETH-USD: +2.45%
+- BTC-USD: +1.21%
 - AMZN: -0.02%
-- AAPL: -0.10%
-- MSFT: -0.41%
-- TSLA: -0.41%
-- INFY: -0.44%
+- RELIANCE: -0.03%
+- INFY: -0.05%
 
 ## Top daily losers
 - NFLX: -2.43%
-- ETH-USD: -1.90%
-- BTC-USD: -1.64%
+- HDFCBANK: -2.23%
 - GOOGL: -1.59%
-- SBIN: -1.52%
+- TCS: -1.55%
+- AMD: -1.48%
 
 ## Insider warning flags
 - WARNING: META cluster selling (4 sells, 0 buys); position unchanged by warning-only rule.
