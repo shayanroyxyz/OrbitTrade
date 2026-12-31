@@ -1441,5 +1441,70 @@
     "price": 725.0,
     "accession": "0000950103-26-019780",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/ownership.xml"
+  },
+  {
+    "symbol": "AAPL",
+    "issuer": "Apple Inc.",
+    "insider": "Newstead Jennifer",
+    "filing_date": "2026-12-30",
+    "transaction_date": "2026-12-29",
+    "transaction_code": "S",
+    "side": "SELL",
+    "shares": 2480.0,
+    "price": 344.24,
+    "accession": "0001140361-26-049908",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049908/form4.xml"
+  },
+  {
+    "symbol": "META",
+    "issuer": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "filing_date": "2026-12-30",
+    "transaction_date": "2026-12-28",
+    "transaction_code": "S",
+    "side": "SELL",
+    "shares": 837.0,
+    "price": 725.77,
+    "accession": "0000950103-26-020033",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+  },
+  {
+    "symbol": "META",
+    "issuer": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "filing_date": "2026-12-30",
+    "transaction_date": "2026-12-28",
+    "transaction_code": "S",
+    "side": "SELL",
+    "shares": 82.0,
+    "price": 725.77,
+    "accession": "0000950103-26-020033",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+  },
+  {
+    "symbol": "META",
+    "issuer": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "filing_date": "2026-12-30",
+    "transaction_date": "2026-12-28",
+    "transaction_code": "S",
+    "side": "SELL",
+    "shares": 57.0,
+    "price": 725.77,
+    "accession": "0000950103-26-020033",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+  },
+  {
+    "symbol": "META",
+    "issuer": "Meta Platforms, Inc.",
+    "insider": "Olivan Javier",
+    "filing_date": "2026-12-30",
+    "transaction_date": "2026-12-28",
+    "transaction_code": "S",
+    "side": "SELL",
+    "shares": 408.0,
+    "price": 725.77,
+    "accession": "0000950103-26-020033",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
   }
 ]

@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-31T04:34:54.632486+05:30 IST | 2026-12-30T23:04:54.632486+00:00 UTC
+Generated: 2026-12-31T09:11:24.799198+05:30 IST | 2026-12-31T03:41:24.799198+00:00 UTC
 
 - Portfolio value: USD 99,635.68
 - Cash: USD 40,092.34
@@ -17,17 +17,17 @@ Generated: 2026-12-31T04:34:54.632486+05:30 IST | 2026-12-30T23:04:54.632486+00:
 | NVDA | 40.75 | AVOID | 5 | 5 | 5 |
 | AMZN | 68.89 | BUY | 7 | 2 | 6 |
 | GOOGL | 51.88 | WATCH | 3 | 1 | 11 |
-| META | 69.38 | BUY | 7 | 1 | 7 |
+| META | 67.5 | BUY | 7 | 1 | 7 |
 | TSLA | 62.5 | BUY | 5 | 1 | 9 |
 | AMD | 63.57 | BUY | 6 | 1 | 8 |
 | NFLX | 57.92 | WATCH | 5 | 1 | 9 |
-| RELIANCE | 38.33 | AVOID | 3 | 6 | 6 |
-| TCS | 26.67 | AVOID | 0 | 6 | 9 |
-| INFY | 26.07 | AVOID | 1 | 6 | 8 |
-| HDFCBANK | 44.29 | AVOID | 2 | 5 | 8 |
-| SBIN | 32.5 | AVOID | 1 | 5 | 9 |
-| BTC-USD | 50.31 | WATCH | 4 | 4 | 7 |
-| ETH-USD | 61.43 | WATCH | 5 | 2 | 8 |
+| RELIANCE | 35.62 | AVOID | 2 | 6 | 7 |
+| TCS | 27.5 | AVOID | 0 | 7 | 8 |
+| INFY | 30.31 | AVOID | 2 | 6 | 7 |
+| HDFCBANK | 38.57 | AVOID | 1 | 6 | 8 |
+| SBIN | 35.42 | AVOID | 1 | 5 | 9 |
+| BTC-USD | 61.0 | WATCH | 7 | 3 | 5 |
+| ETH-USD | 64.44 | WATCH | 7 | 2 | 6 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
@@ -40,21 +40,21 @@ Generated: 2026-12-31T04:34:54.632486+05:30 IST | 2026-12-30T23:04:54.632486+00:
 | TSLA | 25.96748 | 383.49 | 387.54 | 353.68 | 460.19 | 10063.44 | +105.17 |
 
 ## Top daily gainers
-- BTC-USD: +3.45%
-- ETH-USD: +3.00%
+- ETH-USD: +7.07%
+- BTC-USD: +6.21%
 - TSLA: +0.86%
 - MSFT: +0.07%
-- INFY: -0.44%
+- RELIANCE: +0.00%
 
 ## Top daily losers
 - NVDA: -2.46%
 - META: -2.34%
-- SBIN: -1.52%
 - GOOGL: -1.23%
 - NFLX: -1.19%
+- AAPL: -1.00%
 
 ## Insider warning flags
-- WARNING: META cluster selling (4 sells, 0 buys); position unchanged by warning-only rule.
+- WARNING: META cluster selling (8 sells, 0 buys); position unchanged by warning-only rule.
 
 ## Recent Form 4 activity
 | Symbol | Insider | Side | Shares | Price | Filing |
