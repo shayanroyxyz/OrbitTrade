@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2026-12-31T09:11:24.799198+05:30 IST | 2026-12-31T03:41:24.799198+00:00 UTC
+Generated: 2026-12-31T17:05:23.773655+05:30 IST | 2026-12-31T11:35:23.773655+00:00 UTC
 
 - Portfolio value: USD 99,635.68
 - Cash: USD 40,092.34
@@ -21,13 +21,13 @@ Generated: 2026-12-31T09:11:24.799198+05:30 IST | 2026-12-31T03:41:24.799198+00:
 | TSLA | 62.5 | BUY | 5 | 1 | 9 |
 | AMD | 63.57 | BUY | 6 | 1 | 8 |
 | NFLX | 57.92 | WATCH | 5 | 1 | 9 |
-| RELIANCE | 35.62 | AVOID | 2 | 6 | 7 |
-| TCS | 27.5 | AVOID | 0 | 7 | 8 |
+| RELIANCE | 40.28 | AVOID | 3 | 6 | 6 |
+| TCS | 35.0 | AVOID | 1 | 7 | 7 |
 | INFY | 30.31 | AVOID | 2 | 6 | 7 |
-| HDFCBANK | 38.57 | AVOID | 1 | 6 | 8 |
+| HDFCBANK | 50.94 | WATCH | 3 | 5 | 7 |
 | SBIN | 35.42 | AVOID | 1 | 5 | 9 |
-| BTC-USD | 61.0 | WATCH | 7 | 3 | 5 |
-| ETH-USD | 64.44 | WATCH | 7 | 2 | 6 |
+| BTC-USD | 61.39 | WATCH | 7 | 2 | 6 |
+| ETH-USD | 68.57 | WATCH | 6 | 1 | 8 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
@@ -40,11 +40,11 @@ Generated: 2026-12-31T09:11:24.799198+05:30 IST | 2026-12-31T03:41:24.799198+00:
 | TSLA | 25.96748 | 383.49 | 387.54 | 353.68 | 460.19 | 10063.44 | +105.17 |
 
 ## Top daily gainers
-- ETH-USD: +7.07%
-- BTC-USD: +6.21%
-- TSLA: +0.86%
-- MSFT: +0.07%
-- RELIANCE: +0.00%
+- TCS: +3.56%
+- ETH-USD: +2.86%
+- BTC-USD: +2.18%
+- HDFCBANK: +1.94%
+- SBIN: +1.05%
 
 ## Top daily losers
 - NVDA: -2.46%
