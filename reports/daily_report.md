@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2027-01-01T12:13:02.955169+05:30 IST | 2027-01-01T06:43:02.955169+00:00 UTC
+Generated: 2027-01-01T20:55:18.293562+05:30 IST | 2027-01-01T15:25:18.293562+00:00 UTC
 
 - Portfolio value: USD 99,368.35
 - Cash: USD 40,092.34
@@ -22,11 +22,11 @@ Generated: 2027-01-01T12:13:02.955169+05:30 IST | 2027-01-01T06:43:02.955169+00:
 | AMD | 65.5 | BUY | 4 | 1 | 10 |
 | NFLX | 57.92 | WATCH | 5 | 1 | 9 |
 | RELIANCE | 34.38 | AVOID | 2 | 6 | 7 |
-| TCS | 39.69 | AVOID | 2 | 6 | 7 |
-| INFY | 26.07 | AVOID | 1 | 6 | 8 |
+| TCS | 32.14 | AVOID | 1 | 6 | 8 |
+| INFY | 23.61 | AVOID | 1 | 8 | 6 |
 | HDFCBANK | 41.25 | AVOID | 2 | 6 | 7 |
-| SBIN | 29.0 | AVOID | 0 | 5 | 10 |
-| BTC-USD | 54.29 | WATCH | 4 | 3 | 8 |
+| SBIN | 25.83 | AVOID | 0 | 6 | 9 |
+| BTC-USD | 57.14 | WATCH | 5 | 2 | 8 |
 | ETH-USD | 65.0 | WATCH | 5 | 1 | 9 |
 
 ## Open positions
@@ -40,17 +40,17 @@ Generated: 2027-01-01T12:13:02.955169+05:30 IST | 2027-01-01T06:43:02.955169+00:
 | TSLA | 25.96748 | 383.49 | 389.99 | 353.68 | 460.19 | 10127.06 | +168.79 |
 
 ## Top daily gainers
+- ETH-USD: +1.11%
 - TSLA: +0.63%
-- ETH-USD: +0.40%
 - NFLX: +0.10%
+- RELIANCE: -0.02%
 - GOOGL: -0.28%
-- META: -0.29%
 
 ## Top daily losers
 - AMD: -1.41%
 - NVDA: -1.33%
-- BTC-USD: -1.22%
-- SBIN: -1.15%
+- SBIN: -1.20%
+- INFY: -1.14%
 - MSFT: -1.05%
 
 ## Insider warning flags
