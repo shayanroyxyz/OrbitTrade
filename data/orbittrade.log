@@ -2637,3 +2637,60 @@ UnboundLocalError: cannot access local variable 'atomic_write_json' where it is 
 2027-01-01 20:55:18 | INFO | src.engine.portfolio | DUPLICATE_BLOCK TSLA already has an open virtual position
 2027-01-01 20:55:18 | INFO | src.engine.report | Reports and dashboard JSON generated
 2027-01-01 20:55:18 | INFO | orbittrade.main | Run complete: fetched=16 failed=0 signals=16 positions=6
+2027-01-02 03:15:15 | INFO | orbittrade.main | OrbitTrade multi-agent run started; virtual-only; symbols=16
+2027-01-02 03:15:15 | WARNING | src.fetchers.price_fetcher | AAPL fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="QQUunBpSFj1-bdw2p-1T2Q">']
+2027-01-02 03:15:15 | INFO | src.fetchers.price_fetcher | Fetched AAPL: 501 bars from yahoo
+2027-01-02 03:15:16 | WARNING | src.fetchers.price_fetcher | MSFT fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="XjDgQCFGesaci83h3pil-w">']
+2027-01-02 03:15:16 | INFO | src.fetchers.price_fetcher | Fetched MSFT: 501 bars from yahoo
+2027-01-02 03:15:16 | WARNING | src.fetchers.price_fetcher | NVDA fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="DVx4ab-LkKTyQrwDzvhyzw">']
+2027-01-02 03:15:16 | INFO | src.fetchers.price_fetcher | Fetched NVDA: 501 bars from yahoo
+2027-01-02 03:15:17 | WARNING | src.fetchers.price_fetcher | AMZN fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="dFVFL9aH1QHhokjW82WLtA">']
+2027-01-02 03:15:17 | INFO | src.fetchers.price_fetcher | Fetched AMZN: 501 bars from yahoo
+2027-01-02 03:15:17 | WARNING | src.fetchers.price_fetcher | GOOGL fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="iRDLRmDTldJBMYZWioG_nw">']
+2027-01-02 03:15:17 | INFO | src.fetchers.price_fetcher | Fetched GOOGL: 501 bars from yahoo
+2027-01-02 03:15:17 | WARNING | src.fetchers.price_fetcher | META fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="Zvb4M8pUX79kdozEBVhSQg">']
+2027-01-02 03:15:18 | INFO | src.fetchers.price_fetcher | Fetched META: 501 bars from yahoo
+2027-01-02 03:15:18 | WARNING | src.fetchers.price_fetcher | TSLA fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="u6Y-v_VcgUh1TPB44x6R3Q">']
+2027-01-02 03:15:18 | INFO | src.fetchers.price_fetcher | Fetched TSLA: 501 bars from yahoo
+2027-01-02 03:15:18 | WARNING | src.fetchers.price_fetcher | AMD fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="TP7aWZE_kdAcZGcERDOlSg">']
+2027-01-02 03:15:19 | INFO | src.fetchers.price_fetcher | Fetched AMD: 501 bars from yahoo
+2027-01-02 03:15:19 | WARNING | src.fetchers.price_fetcher | NFLX fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="11uXYDyKOW4QLOXB56cFhQ">']
+2027-01-02 03:15:19 | INFO | src.fetchers.price_fetcher | Fetched NFLX: 501 bars from yahoo
+2027-01-02 03:15:19 | WARNING | src.fetchers.price_fetcher | RELIANCE fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="s4V1bkxfH_uxJroB3Vb05Q">']
+2027-01-02 03:15:19 | INFO | src.fetchers.price_fetcher | Fetched RELIANCE: 495 bars from yahoo
+2027-01-02 03:15:20 | WARNING | src.fetchers.price_fetcher | TCS fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="6VYppmvec8XN5ki5hdIiVA">']
+2027-01-02 03:15:20 | INFO | src.fetchers.price_fetcher | Fetched TCS: 495 bars from yahoo
+2027-01-02 03:15:20 | WARNING | src.fetchers.price_fetcher | INFY fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="2WrqdCZfESRx1lJRutbAqQ">']
+2027-01-02 03:15:20 | INFO | src.fetchers.price_fetcher | Fetched INFY: 495 bars from yahoo
+2027-01-02 03:15:20 | WARNING | src.fetchers.price_fetcher | HDFCBANK fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="gUF_RebPTcktpBMaPV_OLw">']
+2027-01-02 03:15:21 | INFO | src.fetchers.price_fetcher | Fetched HDFCBANK: 495 bars from yahoo
+2027-01-02 03:15:21 | WARNING | src.fetchers.price_fetcher | SBIN fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="qP7bm26KEGPfGH4f0Y_Ydw">']
+2027-01-02 03:15:21 | INFO | src.fetchers.price_fetcher | Fetched SBIN: 495 bars from yahoo
+2027-01-02 03:15:21 | WARNING | src.fetchers.price_fetcher | BTC-USD fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="hZvifE6QOemDiLMb_sp1Ew">']
+2027-01-02 03:15:22 | INFO | src.fetchers.price_fetcher | Fetched BTC-USD: 731 bars from yahoo
+2027-01-02 03:15:22 | WARNING | src.fetchers.price_fetcher | ETH-USD fetch failed: stooq response lacks OHLC columns; received ['<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex', 'nofollow"></head><body><noscript>This site requires JavaScript to verify your browser. Please enable JavaScript and reload.</noscript><script nonce="tFXkMiAVflUU-3Hk8t3YxQ">']
+2027-01-02 03:15:22 | INFO | src.fetchers.price_fetcher | Fetched ETH-USD: 731 bars from yahoo
+2027-01-02 03:15:24 | INFO | src.fetchers.sec_fetcher | SEC Form 4: AAPL returned 6 open-market records
+2027-01-02 03:15:29 | INFO | src.fetchers.sec_fetcher | SEC Form 4: MSFT returned 0 open-market records
+2027-01-02 03:15:32 | INFO | src.fetchers.sec_fetcher | SEC Form 4: NVDA returned 7 open-market records
+2027-01-02 03:15:33 | INFO | src.fetchers.sec_fetcher | SEC Form 4: AMZN returned 1 open-market records
+2027-01-02 03:15:37 | INFO | src.fetchers.sec_fetcher | SEC Form 4: GOOGL returned 1 open-market records
+2027-01-02 03:15:38 | INFO | src.fetchers.sec_fetcher | SEC Form 4: META returned 20 open-market records
+2027-01-02 03:15:39 | INFO | src.fetchers.sec_fetcher | SEC Form 4: TSLA returned 3 open-market records
+2027-01-02 03:15:40 | INFO | src.fetchers.sec_fetcher | SEC Form 4: AMD returned 12 open-market records
+2027-01-02 03:15:40 | INFO | src.fetchers.sec_fetcher | SEC Form 4: NFLX returned 0 open-market records
+2027-01-02 03:15:40 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for RELIANCE
+2027-01-02 03:15:40 | INFO | src.fetchers.sec_fetcher | SEC Form 4: RELIANCE returned 0 open-market records
+2027-01-02 03:15:40 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for TCS
+2027-01-02 03:15:40 | INFO | src.fetchers.sec_fetcher | SEC Form 4: TCS returned 0 open-market records
+2027-01-02 03:15:40 | INFO | src.fetchers.sec_fetcher | SEC Form 4: INFY returned 0 open-market records
+2027-01-02 03:15:40 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for HDFCBANK
+2027-01-02 03:15:40 | INFO | src.fetchers.sec_fetcher | SEC Form 4: HDFCBANK returned 0 open-market records
+2027-01-02 03:15:40 | INFO | src.fetchers.sec_fetcher | No SEC ticker-to-CIK mapping for SBIN
+2027-01-02 03:15:40 | INFO | src.fetchers.sec_fetcher | SEC Form 4: SBIN returned 0 open-market records
+2027-01-02 03:15:41 | INFO | src.engine.portfolio | DUPLICATE_BLOCK AMZN already has an open virtual position
+2027-01-02 03:15:41 | INFO | src.engine.portfolio | DUPLICATE_BLOCK META already has an open virtual position
+2027-01-02 03:15:41 | INFO | src.engine.portfolio | DUPLICATE_BLOCK AMD already has an open virtual position
+2027-01-02 03:15:41 | INFO | src.engine.portfolio | DUPLICATE_BLOCK TSLA already has an open virtual position
+2027-01-02 03:15:41 | INFO | src.engine.report | Reports and dashboard JSON generated
+2027-01-02 03:15:41 | INFO | orbittrade.main | Run complete: fetched=16 failed=0 signals=16 positions=6
