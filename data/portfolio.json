@@ -4,9 +4,9 @@
   "positions": {
     "AMZN": {
       "entry_price": 270.75,
-      "last_price": 268.42999267578125,
+      "last_price": 270.0199890136719,
       "qty": 36.93444136657433,
-      "position_value": 9914.31,
+      "position_value": 9973.04,
       "allocation_pct": 10.0,
       "risk_budget": 1000.0,
       "stop_price": 255.1917541678097,
@@ -22,9 +22,9 @@
     },
     "META": {
       "entry_price": 728.1199951171875,
-      "last_price": 696.0700073242188,
+      "last_price": 703.1300048828125,
       "qty": 13.733999982228955,
-      "position_value": 9559.83,
+      "position_value": 9656.79,
       "allocation_pct": 10.0,
       "risk_budget": 1000.0,
       "stop_price": 679.7050795391052,
@@ -40,9 +40,9 @@
     },
     "NFLX": {
       "entry_price": 63.06999969482422,
-      "last_price": 61.775001525878906,
+      "last_price": 62.34000015258789,
       "qty": 158.36521626326876,
-      "position_value": 9783.01,
+      "position_value": 9872.49,
       "allocation_pct": 10.0,
       "risk_budget": 998.81,
       "stop_price": 59.09081406123374,
@@ -59,9 +59,9 @@
     },
     "AMD": {
       "entry_price": 476.9500122070313,
-      "last_price": 461.0700073242188,
+      "last_price": 466.3699951171875,
       "qty": 20.972898497388023,
-      "position_value": 9669.97,
+      "position_value": 9781.13,
       "allocation_pct": 10.0,
       "risk_budget": 1000.3,
       "stop_price": 438.7940112304688,
@@ -78,9 +78,9 @@
     },
     "MSFT": {
       "entry_price": 461.6099853515625,
-      "last_price": 454.8500061035156,
+      "last_price": 457.30999755859375,
       "qty": 21.572904959686976,
-      "position_value": 9812.44,
+      "position_value": 9865.51,
       "allocation_pct": 10.0,
       "risk_budget": 995.83,
       "stop_price": 437.31039828770633,
@@ -97,15 +97,15 @@
     },
     "TSLA": {
       "entry_price": 383.489990234375,
-      "last_price": 386.5799865722656,
+      "last_price": 389.989990234375,
       "qty": 25.96747919377407,
-      "position_value": 10038.51,
+      "position_value": 10127.06,
       "allocation_pct": 10.0,
       "risk_budget": 995.83,
       "stop_price": 353.67582186993684,
       "initial_stop_price": 353.67582186993684,
       "target_price": 460.18798828125,
-      "high_watermark": 387.5400085449219,
+      "high_watermark": 389.989990234375,
       "trailing_active": false,
       "atr": 14.907084182219092,
       "opened_at": "2026-12-30T17:51:22.312443+00:00",
@@ -284,6 +284,10 @@
     {
       "time": "2026-12-31T18:59:55.785901+00:00",
       "equity": 98870.41
+    },
+    {
+      "time": "2027-01-01T00:03:56.302729+00:00",
+      "equity": 99368.35
     }
   ],
   "created_at": "2026-12-22T14:24:49.801420+00:00",

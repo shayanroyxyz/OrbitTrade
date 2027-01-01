@@ -1506,5 +1506,18 @@
     "price": 725.77,
     "accession": "0000950103-26-020033",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/ownership.xml"
+  },
+  {
+    "symbol": "GOOGL",
+    "issuer": "Alphabet Inc.",
+    "insider": "ARNOLD FRANCES",
+    "filing_date": "2026-12-31",
+    "transaction_date": "2026-12-31",
+    "transaction_code": "S",
+    "side": "SELL",
+    "shares": 82.0,
+    "price": 277.24,
+    "accession": "0001193125-26-516472",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526516472/ownership.xml"
   }
 ]
