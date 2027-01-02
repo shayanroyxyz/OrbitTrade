@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2027-01-02T07:55:22.453633+05:30 IST | 2027-01-02T02:25:22.453633+00:00 UTC
+Generated: 2027-01-02T14:39:51.643591+05:30 IST | 2027-01-02T09:09:51.643591+00:00 UTC
 
 - Portfolio value: USD 99,368.35
 - Cash: USD 40,092.34
@@ -21,13 +21,13 @@ Generated: 2027-01-02T07:55:22.453633+05:30 IST | 2027-01-02T02:25:22.453633+00:
 | TSLA | 64.38 | BUY | 7 | 1 | 7 |
 | AMD | 65.5 | BUY | 4 | 1 | 10 |
 | NFLX | 57.92 | WATCH | 5 | 1 | 9 |
-| RELIANCE | 40.28 | AVOID | 3 | 6 | 6 |
-| TCS | 35.0 | AVOID | 1 | 7 | 7 |
-| INFY | 30.31 | AVOID | 2 | 6 | 7 |
-| HDFCBANK | 50.94 | WATCH | 3 | 5 | 7 |
-| SBIN | 35.42 | AVOID | 1 | 5 | 9 |
-| BTC-USD | 49.06 | AVOID | 4 | 4 | 7 |
-| ETH-USD | 56.67 | WATCH | 4 | 2 | 9 |
+| RELIANCE | 34.38 | AVOID | 2 | 6 | 7 |
+| TCS | 32.14 | AVOID | 1 | 6 | 8 |
+| INFY | 23.61 | AVOID | 1 | 8 | 6 |
+| HDFCBANK | 41.25 | AVOID | 2 | 6 | 7 |
+| SBIN | 25.83 | AVOID | 0 | 6 | 9 |
+| BTC-USD | 49.29 | AVOID | 3 | 4 | 8 |
+| ETH-USD | 65.5 | WATCH | 4 | 1 | 10 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
@@ -40,18 +40,18 @@ Generated: 2027-01-02T07:55:22.453633+05:30 IST | 2027-01-02T02:25:22.453633+00:
 | TSLA | 25.96748 | 383.49 | 389.99 | 353.68 | 460.19 | 10127.06 | +168.79 |
 
 ## Top daily gainers
-- TCS: +3.56%
-- HDFCBANK: +1.94%
-- SBIN: +1.05%
-- RELIANCE: +0.84%
 - TSLA: +0.63%
+- NFLX: +0.10%
+- RELIANCE: -0.02%
+- GOOGL: -0.28%
+- META: -0.29%
 
 ## Top daily losers
-- BTC-USD: -4.16%
-- ETH-USD: -3.17%
+- ETH-USD: -1.53%
 - AMD: -1.41%
 - NVDA: -1.33%
-- MSFT: -1.05%
+- SBIN: -1.20%
+- INFY: -1.14%
 
 ## Insider warning flags
 - WARNING: META cluster selling (8 sells, 0 buys); position unchanged by warning-only rule.
