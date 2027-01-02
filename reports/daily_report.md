@@ -1,5 +1,5 @@
 # OrbitTrade Daily Report
-Generated: 2027-01-02T03:15:41.347324+05:30 IST | 2027-01-01T21:45:41.347324+00:00 UTC
+Generated: 2027-01-02T07:55:22.453633+05:30 IST | 2027-01-02T02:25:22.453633+00:00 UTC
 
 - Portfolio value: USD 99,368.35
 - Cash: USD 40,092.34
@@ -27,7 +27,7 @@ Generated: 2027-01-02T03:15:41.347324+05:30 IST | 2027-01-01T21:45:41.347324+00:
 | HDFCBANK | 50.94 | WATCH | 3 | 5 | 7 |
 | SBIN | 35.42 | AVOID | 1 | 5 | 9 |
 | BTC-USD | 49.06 | AVOID | 4 | 4 | 7 |
-| ETH-USD | 57.5 | WATCH | 5 | 2 | 8 |
+| ETH-USD | 56.67 | WATCH | 4 | 2 | 9 |
 
 ## Open positions
 | Symbol | Qty | Entry | Last | Stop | Target | Value | P&L |
@@ -47,8 +47,8 @@ Generated: 2027-01-02T03:15:41.347324+05:30 IST | 2027-01-01T21:45:41.347324+00:
 - TSLA: +0.63%
 
 ## Top daily losers
-- BTC-USD: -3.52%
-- ETH-USD: -2.09%
+- BTC-USD: -4.16%
+- ETH-USD: -3.17%
 - AMD: -1.41%
 - NVDA: -1.33%
 - MSFT: -1.05%
